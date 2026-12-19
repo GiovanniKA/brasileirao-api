@@ -1,0 +1,36 @@
+name: Testes
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - run: python -m unittest discover -s tests -t .
+
+  imagem:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t brasileirao-api .
+      - run: |
+          docker run -d --name api -p 8000:8000 brasileirao-api
+          for i in $(seq 1 20); do curl -fs localhost:8000/saude && exit 0; sleep 1; done
+          docker logs api; exit 1
+
+  vistoria:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: GiovanniKA/vistoria-publica@main
