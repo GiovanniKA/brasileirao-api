@@ -53,4 +53,8 @@ No GitHub, cada envio roda os testes, constrói a imagem Docker, sobe o contêin
 
 Formato dos arquivos e o que entra ou não: [docs/contrato-dados.md](docs/contrato-dados.md). Hoje só existe a temporada 2026, extraída do recap do projeto; gerar as demais direto do banco é o próximo passo.
 
+## Licença
+
+MIT, veja [LICENSE](LICENSE).
+
 Feito com o [Claude Code](https://claude.com/claude-code): as decisões e as regras são minhas, e o código foi escrito com a IA.
