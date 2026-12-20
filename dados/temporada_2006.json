@@ -1,0 +1,192 @@
+{
+ "temporada": 2006,
+ "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
+ "rodadas": 38,
+ "tabelaFinal": [
+  {
+   "posicao": 1,
+   "clube": "São Paulo",
+   "pontos": 78,
+   "vitorias": 22,
+   "empates": 12,
+   "derrotas": 4,
+   "saldoGols": 34
+  },
+  {
+   "posicao": 2,
+   "clube": "Internacional",
+   "pontos": 69,
+   "vitorias": 20,
+   "empates": 9,
+   "derrotas": 9,
+   "saldoGols": 16
+  },
+  {
+   "posicao": 3,
+   "clube": "Grêmio",
+   "pontos": 67,
+   "vitorias": 20,
+   "empates": 7,
+   "derrotas": 11,
+   "saldoGols": 19
+  },
+  {
+   "posicao": 4,
+   "clube": "Santos",
+   "pontos": 64,
+   "vitorias": 18,
+   "empates": 10,
+   "derrotas": 10,
+   "saldoGols": 22
+  },
+  {
+   "posicao": 5,
+   "clube": "Paraná",
+   "pontos": 60,
+   "vitorias": 18,
+   "empates": 6,
+   "derrotas": 14,
+   "saldoGols": 7
+  },
+  {
+   "posicao": 6,
+   "clube": "Vasco",
+   "pontos": 59,
+   "vitorias": 15,
+   "empates": 14,
+   "derrotas": 9,
+   "saldoGols": 7
+  },
+  {
+   "posicao": 7,
+   "clube": "Figueirense",
+   "pontos": 57,
+   "vitorias": 15,
+   "empates": 12,
+   "derrotas": 11,
+   "saldoGols": 8
+  },
+  {
+   "posicao": 8,
+   "clube": "Goiás",
+   "pontos": 55,
+   "vitorias": 15,
+   "empates": 10,
+   "derrotas": 13,
+   "saldoGols": 14
+  },
+  {
+   "posicao": 9,
+   "clube": "Corinthians",
+   "pontos": 53,
+   "vitorias": 15,
+   "empates": 8,
+   "derrotas": 15,
+   "saldoGols": -5
+  },
+  {
+   "posicao": 10,
+   "clube": "Cruzeiro",
+   "pontos": 53,
+   "vitorias": 14,
+   "empates": 11,
+   "derrotas": 13,
+   "saldoGols": 7
+  },
+  {
+   "posicao": 11,
+   "clube": "Flamengo",
+   "pontos": 52,
+   "vitorias": 15,
+   "empates": 7,
+   "derrotas": 16,
+   "saldoGols": -4
+  },
+  {
+   "posicao": 12,
+   "clube": "Botafogo",
+   "pontos": 51,
+   "vitorias": 13,
+   "empates": 12,
+   "derrotas": 13,
+   "saldoGols": 2
+  },
+  {
+   "posicao": 13,
+   "clube": "Athletico-PR",
+   "pontos": 48,
+   "vitorias": 13,
+   "empates": 9,
+   "derrotas": 16,
+   "saldoGols": -1
+  },
+  {
+   "posicao": 14,
+   "clube": "Juventude",
+   "pontos": 47,
+   "vitorias": 13,
+   "empates": 8,
+   "derrotas": 17,
+   "saldoGols": -10
+  },
+  {
+   "posicao": 15,
+   "clube": "Fluminense",
+   "pontos": 45,
+   "vitorias": 11,
+   "empates": 12,
+   "derrotas": 15,
+   "saldoGols": -10
+  },
+  {
+   "posicao": 16,
+   "clube": "Palmeiras",
+   "pontos": 44,
+   "vitorias": 12,
+   "empates": 8,
+   "derrotas": 18,
+   "saldoGols": -12
+  },
+  {
+   "posicao": 17,
+   "clube": "Ponte Preta",
+   "pontos": 39,
+   "vitorias": 10,
+   "empates": 9,
+   "derrotas": 19,
+   "saldoGols": -20
+  },
+  {
+   "posicao": 18,
+   "clube": "Fortaleza",
+   "pontos": 38,
+   "vitorias": 8,
+   "empates": 14,
+   "derrotas": 16,
+   "saldoGols": -23
+  },
+  {
+   "posicao": 19,
+   "clube": "São Caetano",
+   "pontos": 36,
+   "vitorias": 9,
+   "empates": 9,
+   "derrotas": 20,
+   "saldoGols": -16
+  },
+  {
+   "posicao": 20,
+   "clube": "Santa Cruz",
+   "pontos": 28,
+   "vitorias": 7,
+   "empates": 7,
+   "derrotas": 24,
+   "saldoGols": -35
+  }
+ ],
+ "chances": {
+  "descricao": "Não calculado para esta temporada.",
+  "series": []
+ },
+ "avaliacaoModelo": []
+}

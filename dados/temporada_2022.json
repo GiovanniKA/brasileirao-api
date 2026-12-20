@@ -1,0 +1,192 @@
+{
+ "temporada": 2022,
+ "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
+ "rodadas": 38,
+ "tabelaFinal": [
+  {
+   "posicao": 1,
+   "clube": "Palmeiras",
+   "pontos": 81,
+   "vitorias": 23,
+   "empates": 12,
+   "derrotas": 3,
+   "saldoGols": 39
+  },
+  {
+   "posicao": 2,
+   "clube": "Internacional",
+   "pontos": 73,
+   "vitorias": 20,
+   "empates": 13,
+   "derrotas": 5,
+   "saldoGols": 27
+  },
+  {
+   "posicao": 3,
+   "clube": "Fluminense",
+   "pontos": 70,
+   "vitorias": 21,
+   "empates": 7,
+   "derrotas": 10,
+   "saldoGols": 22
+  },
+  {
+   "posicao": 4,
+   "clube": "Corinthians",
+   "pontos": 65,
+   "vitorias": 18,
+   "empates": 11,
+   "derrotas": 9,
+   "saldoGols": 8
+  },
+  {
+   "posicao": 5,
+   "clube": "Flamengo",
+   "pontos": 62,
+   "vitorias": 18,
+   "empates": 8,
+   "derrotas": 12,
+   "saldoGols": 21
+  },
+  {
+   "posicao": 6,
+   "clube": "Athletico-PR",
+   "pontos": 58,
+   "vitorias": 16,
+   "empates": 10,
+   "derrotas": 12,
+   "saldoGols": 0
+  },
+  {
+   "posicao": 7,
+   "clube": "Atlético-MG",
+   "pontos": 58,
+   "vitorias": 15,
+   "empates": 13,
+   "derrotas": 10,
+   "saldoGols": 8
+  },
+  {
+   "posicao": 8,
+   "clube": "Fortaleza",
+   "pontos": 55,
+   "vitorias": 15,
+   "empates": 10,
+   "derrotas": 13,
+   "saldoGols": 7
+  },
+  {
+   "posicao": 9,
+   "clube": "São Paulo",
+   "pontos": 54,
+   "vitorias": 13,
+   "empates": 15,
+   "derrotas": 10,
+   "saldoGols": 13
+  },
+  {
+   "posicao": 10,
+   "clube": "América-MG",
+   "pontos": 53,
+   "vitorias": 15,
+   "empates": 8,
+   "derrotas": 15,
+   "saldoGols": 0
+  },
+  {
+   "posicao": 11,
+   "clube": "Botafogo",
+   "pontos": 53,
+   "vitorias": 15,
+   "empates": 8,
+   "derrotas": 15,
+   "saldoGols": -2
+  },
+  {
+   "posicao": 12,
+   "clube": "Santos",
+   "pontos": 47,
+   "vitorias": 12,
+   "empates": 11,
+   "derrotas": 15,
+   "saldoGols": 3
+  },
+  {
+   "posicao": 13,
+   "clube": "Goiás",
+   "pontos": 46,
+   "vitorias": 11,
+   "empates": 13,
+   "derrotas": 14,
+   "saldoGols": -13
+  },
+  {
+   "posicao": 14,
+   "clube": "Bragantino",
+   "pontos": 44,
+   "vitorias": 11,
+   "empates": 11,
+   "derrotas": 16,
+   "saldoGols": -10
+  },
+  {
+   "posicao": 15,
+   "clube": "Coritiba",
+   "pontos": 42,
+   "vitorias": 12,
+   "empates": 6,
+   "derrotas": 20,
+   "saldoGols": -21
+  },
+  {
+   "posicao": 16,
+   "clube": "Cuiabá",
+   "pontos": 41,
+   "vitorias": 10,
+   "empates": 11,
+   "derrotas": 17,
+   "saldoGols": -11
+  },
+  {
+   "posicao": 17,
+   "clube": "Ceará",
+   "pontos": 37,
+   "vitorias": 7,
+   "empates": 16,
+   "derrotas": 15,
+   "saldoGols": -7
+  },
+  {
+   "posicao": 18,
+   "clube": "Atlético-GO",
+   "pontos": 36,
+   "vitorias": 8,
+   "empates": 12,
+   "derrotas": 18,
+   "saldoGols": -18
+  },
+  {
+   "posicao": 19,
+   "clube": "Avaí",
+   "pontos": 35,
+   "vitorias": 9,
+   "empates": 8,
+   "derrotas": 21,
+   "saldoGols": -26
+  },
+  {
+   "posicao": 20,
+   "clube": "Juventude",
+   "pontos": 22,
+   "vitorias": 3,
+   "empates": 13,
+   "derrotas": 22,
+   "saldoGols": -40
+  }
+ ],
+ "chances": {
+  "descricao": "Não calculado para esta temporada.",
+  "series": []
+ },
+ "avaliacaoModelo": []
+}

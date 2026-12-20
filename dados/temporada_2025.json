@@ -1,0 +1,192 @@
+{
+ "temporada": 2025,
+ "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
+ "rodadas": 38,
+ "tabelaFinal": [
+  {
+   "posicao": 1,
+   "clube": "Flamengo",
+   "pontos": 79,
+   "vitorias": 23,
+   "empates": 10,
+   "derrotas": 5,
+   "saldoGols": 51
+  },
+  {
+   "posicao": 2,
+   "clube": "Palmeiras",
+   "pontos": 76,
+   "vitorias": 23,
+   "empates": 7,
+   "derrotas": 8,
+   "saldoGols": 33
+  },
+  {
+   "posicao": 3,
+   "clube": "Cruzeiro",
+   "pontos": 70,
+   "vitorias": 19,
+   "empates": 13,
+   "derrotas": 6,
+   "saldoGols": 24
+  },
+  {
+   "posicao": 4,
+   "clube": "Mirassol",
+   "pontos": 67,
+   "vitorias": 18,
+   "empates": 13,
+   "derrotas": 7,
+   "saldoGols": 24
+  },
+  {
+   "posicao": 5,
+   "clube": "Fluminense",
+   "pontos": 64,
+   "vitorias": 19,
+   "empates": 7,
+   "derrotas": 12,
+   "saldoGols": 11
+  },
+  {
+   "posicao": 6,
+   "clube": "Botafogo",
+   "pontos": 63,
+   "vitorias": 17,
+   "empates": 12,
+   "derrotas": 9,
+   "saldoGols": 20
+  },
+  {
+   "posicao": 7,
+   "clube": "Bahia",
+   "pontos": 60,
+   "vitorias": 17,
+   "empates": 9,
+   "derrotas": 12,
+   "saldoGols": 4
+  },
+  {
+   "posicao": 8,
+   "clube": "São Paulo",
+   "pontos": 51,
+   "vitorias": 14,
+   "empates": 9,
+   "derrotas": 15,
+   "saldoGols": -4
+  },
+  {
+   "posicao": 9,
+   "clube": "Grêmio",
+   "pontos": 49,
+   "vitorias": 13,
+   "empates": 10,
+   "derrotas": 15,
+   "saldoGols": -3
+  },
+  {
+   "posicao": 10,
+   "clube": "Bragantino",
+   "pontos": 48,
+   "vitorias": 14,
+   "empates": 6,
+   "derrotas": 18,
+   "saldoGols": -12
+  },
+  {
+   "posicao": 11,
+   "clube": "Atlético-MG",
+   "pontos": 48,
+   "vitorias": 12,
+   "empates": 12,
+   "derrotas": 14,
+   "saldoGols": -1
+  },
+  {
+   "posicao": 12,
+   "clube": "Santos",
+   "pontos": 47,
+   "vitorias": 12,
+   "empates": 11,
+   "derrotas": 15,
+   "saldoGols": -5
+  },
+  {
+   "posicao": 13,
+   "clube": "Corinthians",
+   "pontos": 47,
+   "vitorias": 12,
+   "empates": 11,
+   "derrotas": 15,
+   "saldoGols": -5
+  },
+  {
+   "posicao": 14,
+   "clube": "Vasco",
+   "pontos": 45,
+   "vitorias": 13,
+   "empates": 6,
+   "derrotas": 19,
+   "saldoGols": -5
+  },
+  {
+   "posicao": 15,
+   "clube": "Vitória",
+   "pontos": 45,
+   "vitorias": 11,
+   "empates": 12,
+   "derrotas": 15,
+   "saldoGols": -17
+  },
+  {
+   "posicao": 16,
+   "clube": "Internacional",
+   "pontos": 44,
+   "vitorias": 11,
+   "empates": 11,
+   "derrotas": 16,
+   "saldoGols": -13
+  },
+  {
+   "posicao": 17,
+   "clube": "Ceará",
+   "pontos": 43,
+   "vitorias": 11,
+   "empates": 10,
+   "derrotas": 17,
+   "saldoGols": -6
+  },
+  {
+   "posicao": 18,
+   "clube": "Fortaleza",
+   "pontos": 43,
+   "vitorias": 11,
+   "empates": 10,
+   "derrotas": 17,
+   "saldoGols": -15
+  },
+  {
+   "posicao": 19,
+   "clube": "Juventude",
+   "pontos": 35,
+   "vitorias": 9,
+   "empates": 8,
+   "derrotas": 21,
+   "saldoGols": -34
+  },
+  {
+   "posicao": 20,
+   "clube": "Sport",
+   "pontos": 17,
+   "vitorias": 2,
+   "empates": 11,
+   "derrotas": 25,
+   "saldoGols": -47
+  }
+ ],
+ "chances": {
+  "descricao": "Não calculado para esta temporada.",
+  "series": []
+ },
+ "avaliacaoModelo": []
+}

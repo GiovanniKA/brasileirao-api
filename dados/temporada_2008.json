@@ -1,0 +1,192 @@
+{
+ "temporada": 2008,
+ "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
+ "rodadas": 38,
+ "tabelaFinal": [
+  {
+   "posicao": 1,
+   "clube": "São Paulo",
+   "pontos": 75,
+   "vitorias": 21,
+   "empates": 12,
+   "derrotas": 5,
+   "saldoGols": 30
+  },
+  {
+   "posicao": 2,
+   "clube": "Grêmio",
+   "pontos": 72,
+   "vitorias": 21,
+   "empates": 9,
+   "derrotas": 8,
+   "saldoGols": 24
+  },
+  {
+   "posicao": 3,
+   "clube": "Cruzeiro",
+   "pontos": 67,
+   "vitorias": 21,
+   "empates": 4,
+   "derrotas": 13,
+   "saldoGols": 15
+  },
+  {
+   "posicao": 4,
+   "clube": "Palmeiras",
+   "pontos": 65,
+   "vitorias": 19,
+   "empates": 8,
+   "derrotas": 11,
+   "saldoGols": 10
+  },
+  {
+   "posicao": 5,
+   "clube": "Flamengo",
+   "pontos": 64,
+   "vitorias": 18,
+   "empates": 10,
+   "derrotas": 10,
+   "saldoGols": 19
+  },
+  {
+   "posicao": 6,
+   "clube": "Internacional",
+   "pontos": 54,
+   "vitorias": 15,
+   "empates": 9,
+   "derrotas": 14,
+   "saldoGols": 1
+  },
+  {
+   "posicao": 7,
+   "clube": "Botafogo",
+   "pontos": 53,
+   "vitorias": 15,
+   "empates": 8,
+   "derrotas": 15,
+   "saldoGols": 7
+  },
+  {
+   "posicao": 8,
+   "clube": "Goiás",
+   "pontos": 53,
+   "vitorias": 14,
+   "empates": 11,
+   "derrotas": 13,
+   "saldoGols": 10
+  },
+  {
+   "posicao": 9,
+   "clube": "Coritiba",
+   "pontos": 53,
+   "vitorias": 14,
+   "empates": 11,
+   "derrotas": 13,
+   "saldoGols": 7
+  },
+  {
+   "posicao": 10,
+   "clube": "Vitória",
+   "pontos": 52,
+   "vitorias": 15,
+   "empates": 7,
+   "derrotas": 16,
+   "saldoGols": 4
+  },
+  {
+   "posicao": 11,
+   "clube": "Sport",
+   "pontos": 52,
+   "vitorias": 14,
+   "empates": 10,
+   "derrotas": 14,
+   "saldoGols": 3
+  },
+  {
+   "posicao": 12,
+   "clube": "Atlético-MG",
+   "pontos": 48,
+   "vitorias": 12,
+   "empates": 12,
+   "derrotas": 14,
+   "saldoGols": -11
+  },
+  {
+   "posicao": 13,
+   "clube": "Athletico-PR",
+   "pontos": 45,
+   "vitorias": 12,
+   "empates": 9,
+   "derrotas": 17,
+   "saldoGols": -9
+  },
+  {
+   "posicao": 14,
+   "clube": "Fluminense",
+   "pontos": 45,
+   "vitorias": 11,
+   "empates": 12,
+   "derrotas": 15,
+   "saldoGols": 1
+  },
+  {
+   "posicao": 15,
+   "clube": "Santos",
+   "pontos": 45,
+   "vitorias": 11,
+   "empates": 12,
+   "derrotas": 15,
+   "saldoGols": -9
+  },
+  {
+   "posicao": 16,
+   "clube": "Náutico",
+   "pontos": 44,
+   "vitorias": 11,
+   "empates": 11,
+   "derrotas": 16,
+   "saldoGols": -10
+  },
+  {
+   "posicao": 17,
+   "clube": "Figueirense",
+   "pontos": 44,
+   "vitorias": 11,
+   "empates": 11,
+   "derrotas": 16,
+   "saldoGols": -24
+  },
+  {
+   "posicao": 18,
+   "clube": "Vasco",
+   "pontos": 40,
+   "vitorias": 11,
+   "empates": 7,
+   "derrotas": 20,
+   "saldoGols": -16
+  },
+  {
+   "posicao": 19,
+   "clube": "Portuguesa",
+   "pontos": 38,
+   "vitorias": 9,
+   "empates": 11,
+   "derrotas": 18,
+   "saldoGols": -22
+  },
+  {
+   "posicao": 20,
+   "clube": "Ipatinga",
+   "pontos": 35,
+   "vitorias": 9,
+   "empates": 8,
+   "derrotas": 21,
+   "saldoGols": -30
+  }
+ ],
+ "chances": {
+  "descricao": "Não calculado para esta temporada.",
+  "series": []
+ },
+ "avaliacaoModelo": []
+}

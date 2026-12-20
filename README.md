@@ -30,7 +30,7 @@ A pasta de dados troca com `BRASILEIRAO_DADOS` e os arquivos mudam sem reiniciar
 
 ## Dados
 
-Formato dos arquivos e o que entra ou não: [docs/contrato-dados.md](docs/contrato-dados.md). Hoje só existe a temporada 2026; gerar as demais direto do banco do projeto é o próximo passo.
+Formato dos arquivos e o que entra ou não: [docs/contrato-dados.md](docs/contrato-dados.md). A tabela final vai de 2003 a 2026; chances e avaliação do modelo existem só em 2026. As demais temporadas saem de `scripts/gerar_temporadas.py`.
 
 ## Licença
 

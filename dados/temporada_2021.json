@@ -1,0 +1,192 @@
+{
+ "temporada": 2021,
+ "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
+ "rodadas": 38,
+ "tabelaFinal": [
+  {
+   "posicao": 1,
+   "clube": "Atlético-MG",
+   "pontos": 84,
+   "vitorias": 26,
+   "empates": 6,
+   "derrotas": 6,
+   "saldoGols": 33
+  },
+  {
+   "posicao": 2,
+   "clube": "Flamengo",
+   "pontos": 71,
+   "vitorias": 21,
+   "empates": 8,
+   "derrotas": 9,
+   "saldoGols": 33
+  },
+  {
+   "posicao": 3,
+   "clube": "Palmeiras",
+   "pontos": 66,
+   "vitorias": 20,
+   "empates": 6,
+   "derrotas": 12,
+   "saldoGols": 15
+  },
+  {
+   "posicao": 4,
+   "clube": "Fortaleza",
+   "pontos": 58,
+   "vitorias": 17,
+   "empates": 7,
+   "derrotas": 14,
+   "saldoGols": -1
+  },
+  {
+   "posicao": 5,
+   "clube": "Corinthians",
+   "pontos": 57,
+   "vitorias": 15,
+   "empates": 12,
+   "derrotas": 11,
+   "saldoGols": 4
+  },
+  {
+   "posicao": 6,
+   "clube": "Bragantino",
+   "pontos": 56,
+   "vitorias": 14,
+   "empates": 14,
+   "derrotas": 10,
+   "saldoGols": 9
+  },
+  {
+   "posicao": 7,
+   "clube": "Fluminense",
+   "pontos": 54,
+   "vitorias": 15,
+   "empates": 9,
+   "derrotas": 14,
+   "saldoGols": 0
+  },
+  {
+   "posicao": 8,
+   "clube": "América-MG",
+   "pontos": 53,
+   "vitorias": 13,
+   "empates": 14,
+   "derrotas": 11,
+   "saldoGols": 4
+  },
+  {
+   "posicao": 9,
+   "clube": "Atlético-GO",
+   "pontos": 53,
+   "vitorias": 13,
+   "empates": 14,
+   "derrotas": 11,
+   "saldoGols": -3
+  },
+  {
+   "posicao": 10,
+   "clube": "Santos",
+   "pontos": 50,
+   "vitorias": 12,
+   "empates": 14,
+   "derrotas": 12,
+   "saldoGols": -5
+  },
+  {
+   "posicao": 11,
+   "clube": "Ceará",
+   "pontos": 50,
+   "vitorias": 11,
+   "empates": 17,
+   "derrotas": 10,
+   "saldoGols": 1
+  },
+  {
+   "posicao": 12,
+   "clube": "Internacional",
+   "pontos": 48,
+   "vitorias": 12,
+   "empates": 12,
+   "derrotas": 14,
+   "saldoGols": 2
+  },
+  {
+   "posicao": 13,
+   "clube": "São Paulo",
+   "pontos": 48,
+   "vitorias": 11,
+   "empates": 15,
+   "derrotas": 12,
+   "saldoGols": -8
+  },
+  {
+   "posicao": 14,
+   "clube": "Athletico-PR",
+   "pontos": 47,
+   "vitorias": 13,
+   "empates": 8,
+   "derrotas": 17,
+   "saldoGols": -4
+  },
+  {
+   "posicao": 15,
+   "clube": "Cuiabá",
+   "pontos": 47,
+   "vitorias": 10,
+   "empates": 17,
+   "derrotas": 11,
+   "saldoGols": -3
+  },
+  {
+   "posicao": 16,
+   "clube": "Juventude",
+   "pontos": 46,
+   "vitorias": 11,
+   "empates": 13,
+   "derrotas": 14,
+   "saldoGols": -8
+  },
+  {
+   "posicao": 17,
+   "clube": "Grêmio",
+   "pontos": 43,
+   "vitorias": 12,
+   "empates": 7,
+   "derrotas": 19,
+   "saldoGols": -7
+  },
+  {
+   "posicao": 18,
+   "clube": "Bahia",
+   "pontos": 43,
+   "vitorias": 11,
+   "empates": 10,
+   "derrotas": 17,
+   "saldoGols": -9
+  },
+  {
+   "posicao": 19,
+   "clube": "Sport",
+   "pontos": 38,
+   "vitorias": 9,
+   "empates": 11,
+   "derrotas": 18,
+   "saldoGols": -13
+  },
+  {
+   "posicao": 20,
+   "clube": "Chapecoense",
+   "pontos": 15,
+   "vitorias": 1,
+   "empates": 12,
+   "derrotas": 25,
+   "saldoGols": -40
+  }
+ ],
+ "chances": {
+  "descricao": "Não calculado para esta temporada.",
+  "series": []
+ },
+ "avaliacaoModelo": []
+}

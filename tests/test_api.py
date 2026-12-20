@@ -13,9 +13,17 @@ cliente = TestClient(app)
 
 class Leitura(unittest.TestCase):
     def test_saude_e_temporadas(self):
-        self.assertEqual(cliente.get("/saude").json(), {"estado": "ok", "temporadas": [2026]})
-        t = cliente.get("/temporadas").json()
-        self.assertEqual((t[0]["temporada"], t[0]["campeao"], t[0]["rodadas"]), (2026, "Flamengo", 38))
+        self.assertEqual(cliente.get("/saude").json(), {"estado": "ok", "temporadas": list(range(2003, 2027))})
+        t = {x["temporada"]: x for x in cliente.get("/temporadas").json()}
+        self.assertEqual((t[2026]["campeao"], t[2026]["rodadas"]), ("Flamengo", 38))
+        self.assertEqual((t[2003]["campeao"], t[2003]["rodadas"]), ("Cruzeiro", 46))
+
+    def test_temporada_antiga_so_tem_tabela(self):
+        tabela = cliente.get("/temporadas/2016/tabela").json()
+        self.assertEqual((len(tabela), tabela[0]["clube"], tabela[0]["pontos"]), (20, "Palmeiras", 80))
+        self.assertTrue(all(l["pontos"] == 3 * l["vitorias"] + l["empates"] for l in tabela))
+        self.assertEqual(cliente.get("/temporadas/2016/chances").json(), [])
+        self.assertEqual(cliente.get("/temporadas/2016/avaliacao").json(), [])
 
     def test_tabela_completa_e_consistente(self):
         r = cliente.get("/temporadas/2026/tabela")

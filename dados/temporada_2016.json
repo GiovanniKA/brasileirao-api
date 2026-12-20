@@ -1,0 +1,192 @@
+{
+ "temporada": 2016,
+ "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
+ "rodadas": 38,
+ "tabelaFinal": [
+  {
+   "posicao": 1,
+   "clube": "Palmeiras",
+   "pontos": 80,
+   "vitorias": 24,
+   "empates": 8,
+   "derrotas": 6,
+   "saldoGols": 30
+  },
+  {
+   "posicao": 2,
+   "clube": "Santos",
+   "pontos": 71,
+   "vitorias": 22,
+   "empates": 5,
+   "derrotas": 11,
+   "saldoGols": 24
+  },
+  {
+   "posicao": 3,
+   "clube": "Flamengo",
+   "pontos": 71,
+   "vitorias": 20,
+   "empates": 11,
+   "derrotas": 7,
+   "saldoGols": 17
+  },
+  {
+   "posicao": 4,
+   "clube": "Atlético-MG",
+   "pontos": 62,
+   "vitorias": 17,
+   "empates": 11,
+   "derrotas": 9,
+   "saldoGols": 11
+  },
+  {
+   "posicao": 5,
+   "clube": "Botafogo",
+   "pontos": 59,
+   "vitorias": 17,
+   "empates": 8,
+   "derrotas": 13,
+   "saldoGols": 4
+  },
+  {
+   "posicao": 6,
+   "clube": "Athletico-PR",
+   "pontos": 57,
+   "vitorias": 17,
+   "empates": 6,
+   "derrotas": 15,
+   "saldoGols": 6
+  },
+  {
+   "posicao": 7,
+   "clube": "Corinthians",
+   "pontos": 55,
+   "vitorias": 15,
+   "empates": 10,
+   "derrotas": 13,
+   "saldoGols": 6
+  },
+  {
+   "posicao": 8,
+   "clube": "Ponte Preta",
+   "pontos": 53,
+   "vitorias": 15,
+   "empates": 8,
+   "derrotas": 15,
+   "saldoGols": -4
+  },
+  {
+   "posicao": 9,
+   "clube": "Grêmio",
+   "pontos": 53,
+   "vitorias": 14,
+   "empates": 11,
+   "derrotas": 13,
+   "saldoGols": -3
+  },
+  {
+   "posicao": 10,
+   "clube": "São Paulo",
+   "pontos": 52,
+   "vitorias": 14,
+   "empates": 10,
+   "derrotas": 14,
+   "saldoGols": 8
+  },
+  {
+   "posicao": 11,
+   "clube": "Chapecoense",
+   "pontos": 52,
+   "vitorias": 13,
+   "empates": 13,
+   "derrotas": 11,
+   "saldoGols": -4
+  },
+  {
+   "posicao": 12,
+   "clube": "Cruzeiro",
+   "pontos": 51,
+   "vitorias": 14,
+   "empates": 9,
+   "derrotas": 15,
+   "saldoGols": -1
+  },
+  {
+   "posicao": 13,
+   "clube": "Fluminense",
+   "pontos": 50,
+   "vitorias": 13,
+   "empates": 11,
+   "derrotas": 14,
+   "saldoGols": 0
+  },
+  {
+   "posicao": 14,
+   "clube": "Sport",
+   "pontos": 47,
+   "vitorias": 13,
+   "empates": 8,
+   "derrotas": 17,
+   "saldoGols": -6
+  },
+  {
+   "posicao": 15,
+   "clube": "Coritiba",
+   "pontos": 46,
+   "vitorias": 11,
+   "empates": 13,
+   "derrotas": 14,
+   "saldoGols": -1
+  },
+  {
+   "posicao": 16,
+   "clube": "Vitória",
+   "pontos": 45,
+   "vitorias": 12,
+   "empates": 9,
+   "derrotas": 17,
+   "saldoGols": -2
+  },
+  {
+   "posicao": 17,
+   "clube": "Internacional",
+   "pontos": 43,
+   "vitorias": 11,
+   "empates": 10,
+   "derrotas": 17,
+   "saldoGols": -6
+  },
+  {
+   "posicao": 18,
+   "clube": "Figueirense",
+   "pontos": 37,
+   "vitorias": 8,
+   "empates": 13,
+   "derrotas": 17,
+   "saldoGols": -20
+  },
+  {
+   "posicao": 19,
+   "clube": "Santa Cruz",
+   "pontos": 31,
+   "vitorias": 8,
+   "empates": 7,
+   "derrotas": 23,
+   "saldoGols": -24
+  },
+  {
+   "posicao": 20,
+   "clube": "América-MG",
+   "pontos": 28,
+   "vitorias": 7,
+   "empates": 7,
+   "derrotas": 24,
+   "saldoGols": -35
+  }
+ ],
+ "chances": {
+  "descricao": "Não calculado para esta temporada.",
+  "series": []
+ },
+ "avaliacaoModelo": []
+}

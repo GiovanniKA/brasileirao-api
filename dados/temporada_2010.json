@@ -1,0 +1,192 @@
+{
+ "temporada": 2010,
+ "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
+ "rodadas": 38,
+ "tabelaFinal": [
+  {
+   "posicao": 1,
+   "clube": "Fluminense",
+   "pontos": 71,
+   "vitorias": 20,
+   "empates": 11,
+   "derrotas": 7,
+   "saldoGols": 26
+  },
+  {
+   "posicao": 2,
+   "clube": "Cruzeiro",
+   "pontos": 69,
+   "vitorias": 20,
+   "empates": 9,
+   "derrotas": 9,
+   "saldoGols": 15
+  },
+  {
+   "posicao": 3,
+   "clube": "Corinthians",
+   "pontos": 68,
+   "vitorias": 19,
+   "empates": 11,
+   "derrotas": 8,
+   "saldoGols": 24
+  },
+  {
+   "posicao": 4,
+   "clube": "Grêmio",
+   "pontos": 63,
+   "vitorias": 17,
+   "empates": 12,
+   "derrotas": 9,
+   "saldoGols": 25
+  },
+  {
+   "posicao": 5,
+   "clube": "Athletico-PR",
+   "pontos": 60,
+   "vitorias": 17,
+   "empates": 9,
+   "derrotas": 12,
+   "saldoGols": -2
+  },
+  {
+   "posicao": 6,
+   "clube": "Botafogo",
+   "pontos": 59,
+   "vitorias": 14,
+   "empates": 17,
+   "derrotas": 7,
+   "saldoGols": 12
+  },
+  {
+   "posicao": 7,
+   "clube": "Internacional",
+   "pontos": 58,
+   "vitorias": 16,
+   "empates": 10,
+   "derrotas": 12,
+   "saldoGols": 7
+  },
+  {
+   "posicao": 8,
+   "clube": "Santos",
+   "pontos": 56,
+   "vitorias": 15,
+   "empates": 11,
+   "derrotas": 12,
+   "saldoGols": 13
+  },
+  {
+   "posicao": 9,
+   "clube": "São Paulo",
+   "pontos": 55,
+   "vitorias": 15,
+   "empates": 10,
+   "derrotas": 13,
+   "saldoGols": 0
+  },
+  {
+   "posicao": 10,
+   "clube": "Palmeiras",
+   "pontos": 50,
+   "vitorias": 12,
+   "empates": 14,
+   "derrotas": 12,
+   "saldoGols": -1
+  },
+  {
+   "posicao": 11,
+   "clube": "Vasco",
+   "pontos": 49,
+   "vitorias": 11,
+   "empates": 16,
+   "derrotas": 11,
+   "saldoGols": -2
+  },
+  {
+   "posicao": 12,
+   "clube": "Ceará",
+   "pontos": 47,
+   "vitorias": 10,
+   "empates": 17,
+   "derrotas": 11,
+   "saldoGols": -9
+  },
+  {
+   "posicao": 13,
+   "clube": "Atlético-MG",
+   "pontos": 45,
+   "vitorias": 13,
+   "empates": 6,
+   "derrotas": 19,
+   "saldoGols": -12
+  },
+  {
+   "posicao": 14,
+   "clube": "Flamengo",
+   "pontos": 44,
+   "vitorias": 9,
+   "empates": 17,
+   "derrotas": 12,
+   "saldoGols": -3
+  },
+  {
+   "posicao": 15,
+   "clube": "Avaí",
+   "pontos": 43,
+   "vitorias": 11,
+   "empates": 10,
+   "derrotas": 17,
+   "saldoGols": -9
+  },
+  {
+   "posicao": 16,
+   "clube": "Atlético-GO",
+   "pontos": 42,
+   "vitorias": 11,
+   "empates": 9,
+   "derrotas": 18,
+   "saldoGols": -6
+  },
+  {
+   "posicao": 17,
+   "clube": "Vitória",
+   "pontos": 42,
+   "vitorias": 9,
+   "empates": 15,
+   "derrotas": 14,
+   "saldoGols": -6
+  },
+  {
+   "posicao": 18,
+   "clube": "Guarani",
+   "pontos": 37,
+   "vitorias": 8,
+   "empates": 13,
+   "derrotas": 17,
+   "saldoGols": -20
+  },
+  {
+   "posicao": 19,
+   "clube": "Goiás",
+   "pontos": 33,
+   "vitorias": 8,
+   "empates": 9,
+   "derrotas": 21,
+   "saldoGols": -27
+  },
+  {
+   "posicao": 20,
+   "clube": "Grêmio Prudente",
+   "pontos": 31,
+   "vitorias": 7,
+   "empates": 10,
+   "derrotas": 21,
+   "saldoGols": -25
+  }
+ ],
+ "chances": {
+  "descricao": "Não calculado para esta temporada.",
+  "series": []
+ },
+ "avaliacaoModelo": []
+}

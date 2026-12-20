@@ -1,0 +1,192 @@
+{
+ "temporada": 2019,
+ "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
+ "rodadas": 38,
+ "tabelaFinal": [
+  {
+   "posicao": 1,
+   "clube": "Flamengo",
+   "pontos": 90,
+   "vitorias": 28,
+   "empates": 6,
+   "derrotas": 4,
+   "saldoGols": 49
+  },
+  {
+   "posicao": 2,
+   "clube": "Santos",
+   "pontos": 74,
+   "vitorias": 22,
+   "empates": 8,
+   "derrotas": 8,
+   "saldoGols": 27
+  },
+  {
+   "posicao": 3,
+   "clube": "Palmeiras",
+   "pontos": 74,
+   "vitorias": 21,
+   "empates": 11,
+   "derrotas": 6,
+   "saldoGols": 29
+  },
+  {
+   "posicao": 4,
+   "clube": "Grêmio",
+   "pontos": 65,
+   "vitorias": 19,
+   "empates": 8,
+   "derrotas": 11,
+   "saldoGols": 25
+  },
+  {
+   "posicao": 5,
+   "clube": "Athletico-PR",
+   "pontos": 64,
+   "vitorias": 18,
+   "empates": 10,
+   "derrotas": 10,
+   "saldoGols": 19
+  },
+  {
+   "posicao": 6,
+   "clube": "São Paulo",
+   "pontos": 63,
+   "vitorias": 17,
+   "empates": 12,
+   "derrotas": 9,
+   "saldoGols": 9
+  },
+  {
+   "posicao": 7,
+   "clube": "Internacional",
+   "pontos": 57,
+   "vitorias": 16,
+   "empates": 9,
+   "derrotas": 13,
+   "saldoGols": 5
+  },
+  {
+   "posicao": 8,
+   "clube": "Corinthians",
+   "pontos": 56,
+   "vitorias": 14,
+   "empates": 14,
+   "derrotas": 10,
+   "saldoGols": 8
+  },
+  {
+   "posicao": 9,
+   "clube": "Fortaleza",
+   "pontos": 53,
+   "vitorias": 15,
+   "empates": 8,
+   "derrotas": 15,
+   "saldoGols": 1
+  },
+  {
+   "posicao": 10,
+   "clube": "Goiás",
+   "pontos": 52,
+   "vitorias": 15,
+   "empates": 7,
+   "derrotas": 16,
+   "saldoGols": -18
+  },
+  {
+   "posicao": 11,
+   "clube": "Bahia",
+   "pontos": 49,
+   "vitorias": 12,
+   "empates": 13,
+   "derrotas": 13,
+   "saldoGols": 1
+  },
+  {
+   "posicao": 12,
+   "clube": "Vasco",
+   "pontos": 49,
+   "vitorias": 12,
+   "empates": 13,
+   "derrotas": 13,
+   "saldoGols": -6
+  },
+  {
+   "posicao": 13,
+   "clube": "Atlético-MG",
+   "pontos": 48,
+   "vitorias": 13,
+   "empates": 9,
+   "derrotas": 16,
+   "saldoGols": -4
+  },
+  {
+   "posicao": 14,
+   "clube": "Fluminense",
+   "pontos": 46,
+   "vitorias": 12,
+   "empates": 10,
+   "derrotas": 16,
+   "saldoGols": -8
+  },
+  {
+   "posicao": 15,
+   "clube": "Botafogo",
+   "pontos": 43,
+   "vitorias": 13,
+   "empates": 4,
+   "derrotas": 21,
+   "saldoGols": -14
+  },
+  {
+   "posicao": 16,
+   "clube": "Ceará",
+   "pontos": 39,
+   "vitorias": 10,
+   "empates": 9,
+   "derrotas": 19,
+   "saldoGols": -5
+  },
+  {
+   "posicao": 17,
+   "clube": "Cruzeiro",
+   "pontos": 36,
+   "vitorias": 7,
+   "empates": 15,
+   "derrotas": 16,
+   "saldoGols": -19
+  },
+  {
+   "posicao": 18,
+   "clube": "CSA",
+   "pontos": 32,
+   "vitorias": 8,
+   "empates": 8,
+   "derrotas": 22,
+   "saldoGols": -34
+  },
+  {
+   "posicao": 19,
+   "clube": "Chapecoense",
+   "pontos": 32,
+   "vitorias": 7,
+   "empates": 11,
+   "derrotas": 20,
+   "saldoGols": -21
+  },
+  {
+   "posicao": 20,
+   "clube": "Avaí",
+   "pontos": 20,
+   "vitorias": 3,
+   "empates": 11,
+   "derrotas": 24,
+   "saldoGols": -44
+  }
+ ],
+ "chances": {
+  "descricao": "Não calculado para esta temporada.",
+  "series": []
+ },
+ "avaliacaoModelo": []
+}

@@ -1,0 +1,192 @@
+{
+ "temporada": 2007,
+ "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
+ "rodadas": 38,
+ "tabelaFinal": [
+  {
+   "posicao": 1,
+   "clube": "São Paulo",
+   "pontos": 77,
+   "vitorias": 23,
+   "empates": 8,
+   "derrotas": 7,
+   "saldoGols": 36
+  },
+  {
+   "posicao": 2,
+   "clube": "Santos",
+   "pontos": 62,
+   "vitorias": 19,
+   "empates": 5,
+   "derrotas": 14,
+   "saldoGols": 10
+  },
+  {
+   "posicao": 3,
+   "clube": "Flamengo",
+   "pontos": 61,
+   "vitorias": 17,
+   "empates": 10,
+   "derrotas": 11,
+   "saldoGols": 6
+  },
+  {
+   "posicao": 4,
+   "clube": "Fluminense",
+   "pontos": 61,
+   "vitorias": 16,
+   "empates": 13,
+   "derrotas": 9,
+   "saldoGols": 18
+  },
+  {
+   "posicao": 5,
+   "clube": "Cruzeiro",
+   "pontos": 60,
+   "vitorias": 18,
+   "empates": 6,
+   "derrotas": 14,
+   "saldoGols": 15
+  },
+  {
+   "posicao": 6,
+   "clube": "Grêmio",
+   "pontos": 58,
+   "vitorias": 17,
+   "empates": 7,
+   "derrotas": 14,
+   "saldoGols": 1
+  },
+  {
+   "posicao": 7,
+   "clube": "Palmeiras",
+   "pontos": 58,
+   "vitorias": 16,
+   "empates": 10,
+   "derrotas": 12,
+   "saldoGols": 1
+  },
+  {
+   "posicao": 8,
+   "clube": "Atlético-MG",
+   "pontos": 55,
+   "vitorias": 15,
+   "empates": 10,
+   "derrotas": 13,
+   "saldoGols": 12
+  },
+  {
+   "posicao": 9,
+   "clube": "Botafogo",
+   "pontos": 55,
+   "vitorias": 14,
+   "empates": 13,
+   "derrotas": 11,
+   "saldoGols": 4
+  },
+  {
+   "posicao": 10,
+   "clube": "Vasco",
+   "pontos": 54,
+   "vitorias": 15,
+   "empates": 9,
+   "derrotas": 14,
+   "saldoGols": 11
+  },
+  {
+   "posicao": 11,
+   "clube": "Internacional",
+   "pontos": 54,
+   "vitorias": 15,
+   "empates": 9,
+   "derrotas": 14,
+   "saldoGols": 5
+  },
+  {
+   "posicao": 12,
+   "clube": "Athletico-PR",
+   "pontos": 54,
+   "vitorias": 14,
+   "empates": 12,
+   "derrotas": 12,
+   "saldoGols": 1
+  },
+  {
+   "posicao": 13,
+   "clube": "Figueirense",
+   "pontos": 53,
+   "vitorias": 14,
+   "empates": 11,
+   "derrotas": 13,
+   "saldoGols": 1
+  },
+  {
+   "posicao": 14,
+   "clube": "Sport",
+   "pontos": 51,
+   "vitorias": 14,
+   "empates": 9,
+   "derrotas": 15,
+   "saldoGols": -1
+  },
+  {
+   "posicao": 15,
+   "clube": "Náutico",
+   "pontos": 49,
+   "vitorias": 14,
+   "empates": 7,
+   "derrotas": 17,
+   "saldoGols": 3
+  },
+  {
+   "posicao": 16,
+   "clube": "Goiás",
+   "pontos": 45,
+   "vitorias": 13,
+   "empates": 6,
+   "derrotas": 19,
+   "saldoGols": -13
+  },
+  {
+   "posicao": 17,
+   "clube": "Corinthians",
+   "pontos": 44,
+   "vitorias": 10,
+   "empates": 14,
+   "derrotas": 14,
+   "saldoGols": -10
+  },
+  {
+   "posicao": 18,
+   "clube": "Juventude",
+   "pontos": 41,
+   "vitorias": 11,
+   "empates": 8,
+   "derrotas": 19,
+   "saldoGols": -22
+  },
+  {
+   "posicao": 19,
+   "clube": "Paraná",
+   "pontos": 41,
+   "vitorias": 11,
+   "empates": 8,
+   "derrotas": 19,
+   "saldoGols": -22
+  },
+  {
+   "posicao": 20,
+   "clube": "América-RN",
+   "pontos": 17,
+   "vitorias": 4,
+   "empates": 5,
+   "derrotas": 29,
+   "saldoGols": -56
+  }
+ ],
+ "chances": {
+  "descricao": "Não calculado para esta temporada.",
+  "series": []
+ },
+ "avaliacaoModelo": []
+}

@@ -32,4 +32,4 @@ Regras:
 
 Só entram resultados derivados: classificação, probabilidades do modelo e medidas de acerto. Bases brutas de terceiros (estatísticas por jogador, odds, valores de mercado) não entram: as fontes não permitem redistribuí-las.
 
-O arquivo de 2026 foi extraído do recap publicado da temporada. Gerar os arquivos de outras temporadas, direto do banco do projeto de estatística, é o próximo passo.
+O arquivo de 2026 foi extraído do recap publicado da temporada e é o único com chances e avaliação do modelo. As temporadas de 2003 a 2025 têm só a tabela final: `scripts/gerar_temporadas.py classificacao_hist.csv` as gera, e nelas `chances.series` e `avaliacaoModelo` ficam vazios.

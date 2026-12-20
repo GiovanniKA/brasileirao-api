@@ -1,0 +1,210 @@
+{
+ "temporada": 2005,
+ "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
+ "rodadas": 42,
+ "tabelaFinal": [
+  {
+   "posicao": 1,
+   "clube": "Corinthians",
+   "pontos": 81,
+   "vitorias": 24,
+   "empates": 9,
+   "derrotas": 9,
+   "saldoGols": 28
+  },
+  {
+   "posicao": 2,
+   "clube": "Internacional",
+   "pontos": 78,
+   "vitorias": 23,
+   "empates": 9,
+   "derrotas": 10,
+   "saldoGols": 23
+  },
+  {
+   "posicao": 3,
+   "clube": "Goiás",
+   "pontos": 74,
+   "vitorias": 22,
+   "empates": 8,
+   "derrotas": 12,
+   "saldoGols": 17
+  },
+  {
+   "posicao": 4,
+   "clube": "Palmeiras",
+   "pontos": 70,
+   "vitorias": 20,
+   "empates": 10,
+   "derrotas": 12,
+   "saldoGols": 16
+  },
+  {
+   "posicao": 5,
+   "clube": "Fluminense",
+   "pontos": 68,
+   "vitorias": 19,
+   "empates": 11,
+   "derrotas": 12,
+   "saldoGols": 9
+  },
+  {
+   "posicao": 6,
+   "clube": "Athletico-PR",
+   "pontos": 61,
+   "vitorias": 18,
+   "empates": 7,
+   "derrotas": 17,
+   "saldoGols": 9
+  },
+  {
+   "posicao": 7,
+   "clube": "Paraná",
+   "pontos": 61,
+   "vitorias": 17,
+   "empates": 10,
+   "derrotas": 15,
+   "saldoGols": 8
+  },
+  {
+   "posicao": 8,
+   "clube": "Cruzeiro",
+   "pontos": 60,
+   "vitorias": 17,
+   "empates": 9,
+   "derrotas": 16,
+   "saldoGols": 1
+  },
+  {
+   "posicao": 9,
+   "clube": "Botafogo",
+   "pontos": 59,
+   "vitorias": 17,
+   "empates": 8,
+   "derrotas": 17,
+   "saldoGols": 1
+  },
+  {
+   "posicao": 10,
+   "clube": "Santos",
+   "pontos": 59,
+   "vitorias": 16,
+   "empates": 11,
+   "derrotas": 15,
+   "saldoGols": -3
+  },
+  {
+   "posicao": 11,
+   "clube": "São Paulo",
+   "pontos": 58,
+   "vitorias": 16,
+   "empates": 10,
+   "derrotas": 16,
+   "saldoGols": 10
+  },
+  {
+   "posicao": 12,
+   "clube": "Fortaleza",
+   "pontos": 55,
+   "vitorias": 16,
+   "empates": 7,
+   "derrotas": 19,
+   "saldoGols": -6
+  },
+  {
+   "posicao": 13,
+   "clube": "Juventude",
+   "pontos": 55,
+   "vitorias": 15,
+   "empates": 10,
+   "derrotas": 17,
+   "saldoGols": -6
+  },
+  {
+   "posicao": 14,
+   "clube": "Flamengo",
+   "pontos": 55,
+   "vitorias": 14,
+   "empates": 13,
+   "derrotas": 15,
+   "saldoGols": -4
+  },
+  {
+   "posicao": 15,
+   "clube": "Vasco",
+   "pontos": 54,
+   "vitorias": 14,
+   "empates": 12,
+   "derrotas": 16,
+   "saldoGols": -11
+  },
+  {
+   "posicao": 16,
+   "clube": "Figueirense",
+   "pontos": 53,
+   "vitorias": 14,
+   "empates": 11,
+   "derrotas": 17,
+   "saldoGols": -7
+  },
+  {
+   "posicao": 17,
+   "clube": "São Caetano",
+   "pontos": 52,
+   "vitorias": 14,
+   "empates": 10,
+   "derrotas": 18,
+   "saldoGols": -6
+  },
+  {
+   "posicao": 18,
+   "clube": "Ponte Preta",
+   "pontos": 51,
+   "vitorias": 15,
+   "empates": 6,
+   "derrotas": 21,
+   "saldoGols": -17
+  },
+  {
+   "posicao": 19,
+   "clube": "Coritiba",
+   "pontos": 49,
+   "vitorias": 13,
+   "empates": 10,
+   "derrotas": 19,
+   "saldoGols": -9
+  },
+  {
+   "posicao": 20,
+   "clube": "Atlético-MG",
+   "pontos": 47,
+   "vitorias": 13,
+   "empates": 8,
+   "derrotas": 21,
+   "saldoGols": -5
+  },
+  {
+   "posicao": 21,
+   "clube": "Brasiliense",
+   "pontos": 42,
+   "vitorias": 10,
+   "empates": 12,
+   "derrotas": 20,
+   "saldoGols": -19
+  },
+  {
+   "posicao": 22,
+   "clube": "Paysandu",
+   "pontos": 41,
+   "vitorias": 12,
+   "empates": 5,
+   "derrotas": 25,
+   "saldoGols": -29
+  }
+ ],
+ "chances": {
+  "descricao": "Não calculado para esta temporada.",
+  "series": []
+ },
+ "avaliacaoModelo": []
+}

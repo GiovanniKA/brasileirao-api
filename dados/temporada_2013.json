@@ -1,0 +1,192 @@
+{
+ "temporada": 2013,
+ "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
+ "rodadas": 38,
+ "tabelaFinal": [
+  {
+   "posicao": 1,
+   "clube": "Cruzeiro",
+   "pontos": 76,
+   "vitorias": 23,
+   "empates": 7,
+   "derrotas": 8,
+   "saldoGols": 40
+  },
+  {
+   "posicao": 2,
+   "clube": "Grêmio",
+   "pontos": 65,
+   "vitorias": 18,
+   "empates": 11,
+   "derrotas": 9,
+   "saldoGols": 7
+  },
+  {
+   "posicao": 3,
+   "clube": "Athletico-PR",
+   "pontos": 64,
+   "vitorias": 18,
+   "empates": 10,
+   "derrotas": 10,
+   "saldoGols": 16
+  },
+  {
+   "posicao": 4,
+   "clube": "Botafogo",
+   "pontos": 61,
+   "vitorias": 17,
+   "empates": 10,
+   "derrotas": 11,
+   "saldoGols": 14
+  },
+  {
+   "posicao": 5,
+   "clube": "Vitória",
+   "pontos": 59,
+   "vitorias": 16,
+   "empates": 11,
+   "derrotas": 11,
+   "saldoGols": 6
+  },
+  {
+   "posicao": 6,
+   "clube": "Goiás",
+   "pontos": 59,
+   "vitorias": 16,
+   "empates": 11,
+   "derrotas": 11,
+   "saldoGols": 4
+  },
+  {
+   "posicao": 7,
+   "clube": "Santos",
+   "pontos": 57,
+   "vitorias": 15,
+   "empates": 12,
+   "derrotas": 11,
+   "saldoGols": 13
+  },
+  {
+   "posicao": 8,
+   "clube": "Atlético-MG",
+   "pontos": 57,
+   "vitorias": 15,
+   "empates": 12,
+   "derrotas": 11,
+   "saldoGols": 11
+  },
+  {
+   "posicao": 9,
+   "clube": "São Paulo",
+   "pontos": 50,
+   "vitorias": 14,
+   "empates": 8,
+   "derrotas": 16,
+   "saldoGols": -1
+  },
+  {
+   "posicao": 10,
+   "clube": "Corinthians",
+   "pontos": 50,
+   "vitorias": 11,
+   "empates": 17,
+   "derrotas": 10,
+   "saldoGols": 5
+  },
+  {
+   "posicao": 11,
+   "clube": "Flamengo",
+   "pontos": 49,
+   "vitorias": 12,
+   "empates": 13,
+   "derrotas": 13,
+   "saldoGols": -3
+  },
+  {
+   "posicao": 12,
+   "clube": "Portuguesa",
+   "pontos": 48,
+   "vitorias": 12,
+   "empates": 12,
+   "derrotas": 14,
+   "saldoGols": 4
+  },
+  {
+   "posicao": 13,
+   "clube": "Coritiba",
+   "pontos": 48,
+   "vitorias": 12,
+   "empates": 12,
+   "derrotas": 14,
+   "saldoGols": -3
+  },
+  {
+   "posicao": 14,
+   "clube": "Bahia",
+   "pontos": 48,
+   "vitorias": 12,
+   "empates": 12,
+   "derrotas": 14,
+   "saldoGols": -8
+  },
+  {
+   "posicao": 15,
+   "clube": "Internacional",
+   "pontos": 48,
+   "vitorias": 11,
+   "empates": 15,
+   "derrotas": 12,
+   "saldoGols": -1
+  },
+  {
+   "posicao": 16,
+   "clube": "Criciúma",
+   "pontos": 46,
+   "vitorias": 13,
+   "empates": 7,
+   "derrotas": 18,
+   "saldoGols": -14
+  },
+  {
+   "posicao": 17,
+   "clube": "Fluminense",
+   "pontos": 46,
+   "vitorias": 12,
+   "empates": 10,
+   "derrotas": 16,
+   "saldoGols": -4
+  },
+  {
+   "posicao": 18,
+   "clube": "Vasco",
+   "pontos": 44,
+   "vitorias": 11,
+   "empates": 11,
+   "derrotas": 16,
+   "saldoGols": -11
+  },
+  {
+   "posicao": 19,
+   "clube": "Ponte Preta",
+   "pontos": 37,
+   "vitorias": 9,
+   "empates": 10,
+   "derrotas": 19,
+   "saldoGols": -18
+  },
+  {
+   "posicao": 20,
+   "clube": "Náutico",
+   "pontos": 20,
+   "vitorias": 5,
+   "empates": 5,
+   "derrotas": 28,
+   "saldoGols": -57
+  }
+ ],
+ "chances": {
+  "descricao": "Não calculado para esta temporada.",
+  "series": []
+ },
+ "avaliacaoModelo": []
+}
