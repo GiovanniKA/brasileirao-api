@@ -1,4 +1,5 @@
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -13,7 +14,8 @@ cliente = TestClient(app)
 
 class Leitura(unittest.TestCase):
     def test_saude_e_temporadas(self):
-        self.assertEqual(cliente.get("/saude").json(), {"estado": "ok", "temporadas": list(range(2003, 2027))})
+        saude = cliente.get("/saude").json()
+        self.assertEqual((saude["estado"], saude["temporadas"]), ("ok", list(range(2003, 2027))))
         t = {x["temporada"]: x for x in cliente.get("/temporadas").json()}
         self.assertEqual((t[2026]["campeao"], t[2026]["rodadas"]), ("Flamengo", 38))
         self.assertEqual((t[2003]["campeao"], t[2003]["rodadas"]), ("Cruzeiro", 46))
@@ -35,6 +37,7 @@ class Leitura(unittest.TestCase):
             self.assertEqual(l["pontos"], 3 * l["vitorias"] + l["empates"])
         self.assertEqual(linhas[0]["clube"], "Flamengo")
         self.assertEqual(r.headers["cache-control"], "public, max-age=3600")
+        self.assertEqual(r.headers["x-content-type-options"], "nosniff")
 
     def test_tabela_primeiros(self):
         self.assertEqual([l["clube"] for l in cliente.get("/temporadas/2026/tabela?primeiros=3").json()],
@@ -48,7 +51,7 @@ class Leitura(unittest.TestCase):
         ponto = cliente.get("/temporadas/2026/chances?clube=Palmeiras&rodada=21").json()
         self.assertEqual(ponto, [{"clube": "Palmeiras", "tipo": "titulo", "rodada": 21, "chance": 80.2}])
         self.assertEqual(cliente.get("/temporadas/2026/chances?clube=Corinthians&rodada=38").json()[0]["chance"], 0)
-        self.assertEqual(cliente.get("/temporadas/2026/chances?rodada=39").status_code, 422)
+        self.assertEqual(cliente.get("/temporadas/2026/chances?rodada=39").status_code, 404)
         self.assertEqual(cliente.get("/temporadas/2026/chances?tipo=rebaixamento").json().__len__(), 3)
 
     def test_avaliacao_filtra_por_versao(self):
@@ -60,7 +63,7 @@ class Leitura(unittest.TestCase):
     def test_temporada_inexistente(self):
         r = cliente.get("/temporadas/1999/tabela")
         self.assertEqual(r.status_code, 404)
-        self.assertIn("2026", r.json()["detail"])
+        self.assertIn("2026", r.json()["detalhe"])
 
 
 class Pasta(unittest.TestCase):
@@ -70,12 +73,12 @@ class Pasta(unittest.TestCase):
             try:
                 self.assertEqual(dados.temporadas(), [])
                 arquivo = Path(tmp) / "temporada_2030.json"
-                arquivo.write_text(json.dumps({"x": 1}))
-                self.assertEqual(dados.temporada(2030), {"x": 1})
-                arquivo.write_text(json.dumps({"x": 2}))
-                import os
+                modelo = json.loads((antigo / "temporada_2026.json").read_text(encoding="utf-8"))
+                arquivo.write_text(json.dumps(dict(modelo, fonte="um")))
+                self.assertEqual(dados.temporada(2030)["fonte"], "um")
+                arquivo.write_text(json.dumps(dict(modelo, fonte="dois")))
                 os.utime(arquivo, (1, 1_900_000_000))
-                self.assertEqual(dados.temporada(2030), {"x": 2})
+                self.assertEqual(dados.temporada(2030)["fonte"], "dois")
             finally:
                 dados.PASTA = antigo
 

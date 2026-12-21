@@ -9,13 +9,9 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+from nomes import NOMES
+
 DADOS = Path(__file__).resolve().parent.parent / "dados"
-# o CSV vem sem acento; esta é a grafia usada na API (a mesma do arquivo de 2026)
-NOMES = {"Atletico-MG": "Atlético-MG", "Sao Paulo": "São Paulo", "America-MG": "América-MG", "America-RN": "América-RN",
-         "Atletico-GO": "Atlético-GO", "Avai": "Avaí", "Botafogo-RJ": "Botafogo", "Ceara": "Ceará", "Criciuma": "Criciúma",
-         "Cuiaba": "Cuiabá", "Goias": "Goiás", "Gremio": "Grêmio", "Gremio Prudente": "Grêmio Prudente", "Nautico": "Náutico",
-         "Parana": "Paraná", "Santo Andre": "Santo André", "Sao Caetano": "São Caetano", "Vitoria": "Vitória",
-         "Atletico-PR": "Athletico-PR", "Gremio Barueri": "Grêmio Barueri"}
 por_ano = defaultdict(list)
 for r in csv.DictReader(open(sys.argv[1], encoding="utf-8")):
     por_ano[int(r["temporada"])].append(r)
@@ -28,12 +24,15 @@ for ano, linhas in sorted(por_ano.items()):
                "empates": int(r["empates"]), "derrotas": int(r["derrotas"]), "saldoGols": int(r["saldo"])} for r in linhas]
     for l in tabela:
         assert l["pontos"] == 3 * l["vitorias"] + l["empates"], (ano, l)  # o contrato exige; falha se houver pontos perdidos por punição
-    (DADOS / f"temporada_{ano}.json").write_text(json.dumps({
+    arq = DADOS / f"temporada_{ano}.json"
+    t = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {}  # preserva jogos, gols e cartões já exportados
+    t.update({
         "temporada": ano,
         "fonte": "Classificação final calculada dos placares da Série A. Sem chances nem avaliação do modelo nesta temporada.",
         "rodadas": max(int(r["jogos"]) for r in linhas),
         "tabelaFinal": tabela,
         "chances": {"descricao": "Não calculado para esta temporada.", "series": []},
         "avaliacaoModelo": [],
-    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    })
+    arq.write_text(json.dumps(t, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(ano, tabela[0]["clube"], len(tabela))
