@@ -224,5 +224,5527 @@
   "descricao": "Não calculado para esta temporada.",
   "series": []
  },
- "avaliacaoModelo": []
+ "avaliacaoModelo": [],
+ "jogos": [
+  {
+   "rodada": 1,
+   "data": "2003-03-29",
+   "mandante": "Guarani",
+   "visitante": "Vasco",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 1,
+   "data": "2003-03-29",
+   "mandante": "Athletico-PR",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 1,
+   "data": "2003-03-30",
+   "mandante": "Flamengo",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 1,
+   "data": "2003-03-30",
+   "mandante": "Goiás",
+   "visitante": "Paysandu",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 1,
+   "data": "2003-03-30",
+   "mandante": "Internacional",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 1,
+   "data": "2003-03-30",
+   "mandante": "Criciúma",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 1,
+   "data": "2003-03-30",
+   "mandante": "Juventude",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 1,
+   "data": "2003-03-30",
+   "mandante": "Fortaleza",
+   "visitante": "Bahia",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 1,
+   "data": "2003-03-30",
+   "mandante": "Cruzeiro",
+   "visitante": "São Caetano",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 1,
+   "data": "2003-03-30",
+   "mandante": "Vitória",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 1,
+   "data": "2003-03-30",
+   "mandante": "Santos",
+   "visitante": "Paraná",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 1,
+   "data": "2003-03-30",
+   "mandante": "Corinthians",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1470.0,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-05",
+   "mandante": "Fluminense",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1464.0,
+   "eloVisitante": 1468.5
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-05",
+   "mandante": "Atlético-MG",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1482.1,
+   "eloVisitante": 1468.5
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-05",
+   "mandante": "Coritiba",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1471.5,
+   "eloVisitante": 1468.5
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-05",
+   "mandante": "Grêmio",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1464.0,
+   "eloVisitante": 1476.0
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-06",
+   "mandante": "Bahia",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1471.5,
+   "eloVisitante": 1468.5
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-06",
+   "mandante": "Figueirense",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1471.5,
+   "eloVisitante": 1457.9
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-06",
+   "mandante": "Paysandu",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1471.5,
+   "eloVisitante": 1468.5
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-06",
+   "mandante": "Ponte Preta",
+   "visitante": "Juventude",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1471.5,
+   "eloVisitante": 1468.5
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-06",
+   "mandante": "Paraná",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1471.5,
+   "eloVisitante": 1476.0
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-06",
+   "mandante": "São Caetano",
+   "visitante": "Criciúma",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1471.5,
+   "eloVisitante": 1476.0
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-06",
+   "mandante": "São Paulo",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 4,
+   "eloMandante": 1471.5,
+   "eloVisitante": 1468.5
+  },
+  {
+   "rodada": 2,
+   "data": "2003-04-06",
+   "mandante": "Vasco",
+   "visitante": "Goiás",
+   "golsMandante": 6,
+   "golsVisitante": 4,
+   "eloMandante": 1464.0,
+   "eloVisitante": 1468.5
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-09",
+   "mandante": "Paysandu",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1464.5,
+   "eloVisitante": 1470.2
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-12",
+   "mandante": "Internacional",
+   "visitante": "Bahia",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1475.5,
+   "eloVisitante": 1464.5
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-12",
+   "mandante": "Santos",
+   "visitante": "Figueirense",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1466.1,
+   "eloVisitante": 1469.8
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-12",
+   "mandante": "Athletico-PR",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1468.9,
+   "eloVisitante": 1480.5
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-12",
+   "mandante": "Corinthians",
+   "visitante": "Paysandu",
+   "golsMandante": 6,
+   "golsVisitante": 1,
+   "eloMandante": 1459.5,
+   "eloVisitante": 1468.6
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-13",
+   "mandante": "Vitória",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1475.5,
+   "eloVisitante": 1470.1
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-13",
+   "mandante": "Criciúma",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1471.9,
+   "eloVisitante": 1461.0
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-13",
+   "mandante": "Fortaleza",
+   "visitante": "São Caetano",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1469.9,
+   "eloVisitante": 1475.5
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-13",
+   "mandante": "Juventude",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1464.6,
+   "eloVisitante": 1464.5
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-13",
+   "mandante": "Guarani",
+   "visitante": "Paraná",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1469.7,
+   "eloVisitante": 1478.5
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-13",
+   "mandante": "Goiás",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1462.5,
+   "eloVisitante": 1470.3
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-13",
+   "mandante": "Cruzeiro",
+   "visitante": "Ponte Preta",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1479.0,
+   "eloVisitante": 1475.4
+  },
+  {
+   "rodada": 3,
+   "data": "2003-04-13",
+   "mandante": "Flamengo",
+   "visitante": "Fluminense",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1475.5,
+   "eloVisitante": 1462.6
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-16",
+   "mandante": "Bahia",
+   "visitante": "Juventude",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1458.8,
+   "eloVisitante": 1468.6
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-16",
+   "mandante": "Grêmio",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1471.6,
+   "eloVisitante": 1479.4
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-16",
+   "mandante": "Atlético-MG",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1487.2,
+   "eloVisitante": 1475.9
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-16",
+   "mandante": "Figueirense",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1463.8,
+   "eloVisitante": 1462.1
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-16",
+   "mandante": "Ponte Preta",
+   "visitante": "Criciúma",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1468.6,
+   "eloVisitante": 1470.3
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-16",
+   "mandante": "São Caetano",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1476.9,
+   "eloVisitante": 1482.1
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-16",
+   "mandante": "Vasco",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1466.2,
+   "eloVisitante": 1467.7
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-16",
+   "mandante": "Coritiba",
+   "visitante": "Cruzeiro",
+   "golsMandante": 3,
+   "golsVisitante": 4,
+   "eloMandante": 1460.5,
+   "eloVisitante": 1485.8
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-17",
+   "mandante": "Fluminense",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1456.0,
+   "eloVisitante": 1481.2
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-17",
+   "mandante": "São Paulo",
+   "visitante": "Fortaleza",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1462.7,
+   "eloVisitante": 1468.5
+  },
+  {
+   "rodada": 4,
+   "data": "2003-04-17",
+   "mandante": "Paraná",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1472.4,
+   "eloVisitante": 1461.1
+  },
+  {
+   "rodada": 12,
+   "data": "2003-04-18",
+   "mandante": "Flamengo",
+   "visitante": "Cruzeiro",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1483.5,
+   "eloVisitante": 1492.4
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-19",
+   "mandante": "Bahia",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 4,
+   "eloMandante": 1465.0,
+   "eloVisitante": 1491.0
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-19",
+   "mandante": "São Caetano",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1475.5,
+   "eloVisitante": 1475.7
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-19",
+   "mandante": "Flamengo",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1490.7,
+   "eloVisitante": 1472.2
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-20",
+   "mandante": "São Paulo",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1468.7,
+   "eloVisitante": 1464.7
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-20",
+   "mandante": "Internacional",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1474.7,
+   "eloVisitante": 1469.2
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-20",
+   "mandante": "Criciúma",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1471.7,
+   "eloVisitante": 1472.1
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-20",
+   "mandante": "Juventude",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1462.4,
+   "eloVisitante": 1475.3
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-20",
+   "mandante": "Fortaleza",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1462.5,
+   "eloVisitante": 1463.6
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-20",
+   "mandante": "Ponte Preta",
+   "visitante": "Paysandu",
+   "golsMandante": 4,
+   "golsVisitante": 4,
+   "eloMandante": 1467.1,
+   "eloVisitante": 1460.4
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-20",
+   "mandante": "Cruzeiro",
+   "visitante": "Goiás",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1485.2,
+   "eloVisitante": 1455.4
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-20",
+   "mandante": "Fluminense",
+   "visitante": "Paraná",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1462.5,
+   "eloVisitante": 1478.1
+  },
+  {
+   "rodada": 5,
+   "data": "2003-04-21",
+   "mandante": "Coritiba",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1454.0,
+   "eloVisitante": 1462.3
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-26",
+   "mandante": "Atlético-MG",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1500.9,
+   "eloVisitante": 1458.1
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-26",
+   "mandante": "Paraná",
+   "visitante": "Bahia",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1479.4,
+   "eloVisitante": 1455.1
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-26",
+   "mandante": "Vitória",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1476.6,
+   "eloVisitante": 1478.6
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-26",
+   "mandante": "Guarani",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1468.1,
+   "eloVisitante": 1491.4
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-27",
+   "mandante": "Corinthians",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1465.3,
+   "eloVisitante": 1479.9
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-27",
+   "mandante": "Goiás",
+   "visitante": "Juventude",
+   "golsMandante": 7,
+   "golsVisitante": 0,
+   "eloMandante": 1449.2,
+   "eloVisitante": 1461.1
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-27",
+   "mandante": "Figueirense",
+   "visitante": "Ponte Preta",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1458.2,
+   "eloVisitante": 1465.5
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-27",
+   "mandante": "Santos",
+   "visitante": "Fortaleza",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1483.0,
+   "eloVisitante": 1466.4
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-27",
+   "mandante": "Grêmio",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1477.2,
+   "eloVisitante": 1461.3
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-27",
+   "mandante": "Athletico-PR",
+   "visitante": "Criciúma",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1459.7,
+   "eloVisitante": 1475.7
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-27",
+   "mandante": "Paysandu",
+   "visitante": "São Paulo",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1461.9,
+   "eloVisitante": 1474.6
+  },
+  {
+   "rodada": 6,
+   "data": "2003-04-27",
+   "mandante": "Vasco",
+   "visitante": "São Caetano",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1458.9,
+   "eloVisitante": 1474.0
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-03",
+   "mandante": "Flamengo",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1481.2,
+   "eloVisitante": 1464.5
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-03",
+   "mandante": "Bahia",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1449.7,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-03",
+   "mandante": "Cruzeiro",
+   "visitante": "Athletico-PR",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1492.6,
+   "eloVisitante": 1466.0
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-04",
+   "mandante": "Fortaleza",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1459.4,
+   "eloVisitante": 1464.0
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-04",
+   "mandante": "São Paulo",
+   "visitante": "Figueirense",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1467.3,
+   "eloVisitante": 1456.8
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-04",
+   "mandante": "São Caetano",
+   "visitante": "Paysandu",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1469.8,
+   "eloVisitante": 1469.2
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-04",
+   "mandante": "Internacional",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1490.7,
+   "eloVisitante": 1458.5
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-04",
+   "mandante": "Ponte Preta",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1466.9,
+   "eloVisitante": 1493.3
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-04",
+   "mandante": "Juventude",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1451.8,
+   "eloVisitante": 1467.0
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-04",
+   "mandante": "Coritiba",
+   "visitante": "Paraná",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1465.6,
+   "eloVisitante": 1484.8
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-04",
+   "mandante": "Criciúma",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1469.4,
+   "eloVisitante": 1490.0
+  },
+  {
+   "rodada": 7,
+   "data": "2003-05-04",
+   "mandante": "Fluminense",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1468.4,
+   "eloVisitante": 1463.1
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-10",
+   "mandante": "Goiás",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1455.0,
+   "eloVisitante": 1484.9
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-10",
+   "mandante": "Santos",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1499.9,
+   "eloVisitante": 1498.9
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-10",
+   "mandante": "Paraná",
+   "visitante": "Ponte Preta",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1480.5,
+   "eloVisitante": 1471.3
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-10",
+   "mandante": "Corinthians",
+   "visitante": "Criciúma",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1470.9,
+   "eloVisitante": 1459.5
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-11",
+   "mandante": "Vasco",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1464.6,
+   "eloVisitante": 1454.0
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-11",
+   "mandante": "Paysandu",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1463.3,
+   "eloVisitante": 1466.9
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-11",
+   "mandante": "Atlético-MG",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1489.0,
+   "eloVisitante": 1471.1
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-11",
+   "mandante": "Vitória",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1460.8,
+   "eloVisitante": 1452.6
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-11",
+   "mandante": "Guarani",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1468.2,
+   "eloVisitante": 1494.2
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-11",
+   "mandante": "Athletico-PR",
+   "visitante": "Juventude",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1459.7,
+   "eloVisitante": 1450.5
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-11",
+   "mandante": "Figueirense",
+   "visitante": "São Caetano",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1453.0,
+   "eloVisitante": 1475.8
+  },
+  {
+   "rodada": 8,
+   "data": "2003-05-11",
+   "mandante": "Grêmio",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1465.8,
+   "eloVisitante": 1469.9
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-17",
+   "mandante": "Fluminense",
+   "visitante": "Figueirense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1468.3,
+   "eloVisitante": 1460.5
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-17",
+   "mandante": "São Caetano",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1468.2,
+   "eloVisitante": 1487.2
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-17",
+   "mandante": "Juventude",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1444.8,
+   "eloVisitante": 1489.5
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-18",
+   "mandante": "Bahia",
+   "visitante": "Paysandu",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1455.6,
+   "eloVisitante": 1461.8
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-18",
+   "mandante": "Internacional",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1486.6,
+   "eloVisitante": 1465.4
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-18",
+   "mandante": "Coritiba",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1465.8,
+   "eloVisitante": 1463.0
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-18",
+   "mandante": "Cruzeiro",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1509.3,
+   "eloVisitante": 1477.6
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-18",
+   "mandante": "Fortaleza",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1448.7,
+   "eloVisitante": 1454.0
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-18",
+   "mandante": "Ponte Preta",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1467.4,
+   "eloVisitante": 1469.8
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-18",
+   "mandante": "Criciúma",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1452.8,
+   "eloVisitante": 1464.6
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-18",
+   "mandante": "Flamengo",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1485.9,
+   "eloVisitante": 1475.8
+  },
+  {
+   "rodada": 9,
+   "data": "2003-05-18",
+   "mandante": "São Paulo",
+   "visitante": "Paraná",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1472.9,
+   "eloVisitante": 1484.4
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-24",
+   "mandante": "Atlético-MG",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1480.8,
+   "eloVisitante": 1475.0
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-24",
+   "mandante": "Paraná",
+   "visitante": "São Caetano",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1478.2,
+   "eloVisitante": 1474.6
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-24",
+   "mandante": "Corinthians",
+   "visitante": "Juventude",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1479.5,
+   "eloVisitante": 1443.9
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-24",
+   "mandante": "Vasco",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1464.5,
+   "eloVisitante": 1471.4
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-25",
+   "mandante": "Athletico-PR",
+   "visitante": "Flamengo",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1467.2,
+   "eloVisitante": 1484.3
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-25",
+   "mandante": "Paysandu",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1455.7,
+   "eloVisitante": 1464.3
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-25",
+   "mandante": "Goiás",
+   "visitante": "Criciúma",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1449.9,
+   "eloVisitante": 1451.5
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-25",
+   "mandante": "Grêmio",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1465.8,
+   "eloVisitante": 1479.1
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-25",
+   "mandante": "Guarani",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1477.5,
+   "eloVisitante": 1452.8
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-25",
+   "mandante": "Figueirense",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1453.8,
+   "eloVisitante": 1461.7
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-25",
+   "mandante": "Vitória",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1465.9,
+   "eloVisitante": 1507.3
+  },
+  {
+   "rodada": 10,
+   "data": "2003-05-25",
+   "mandante": "Santos",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1490.3,
+   "eloVisitante": 1484.8
+  },
+  {
+   "rodada": 11,
+   "data": "2003-05-31",
+   "mandante": "Fluminense",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1468.2,
+   "eloVisitante": 1474.6
+  },
+  {
+   "rodada": 11,
+   "data": "2003-05-31",
+   "mandante": "Cruzeiro",
+   "visitante": "Criciúma",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1502.8,
+   "eloVisitante": 1461.9
+  },
+  {
+   "rodada": 11,
+   "data": "2003-05-31",
+   "mandante": "Coritiba",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1474.5,
+   "eloVisitante": 1481.1
+  },
+  {
+   "rodada": 11,
+   "data": "2003-05-31",
+   "mandante": "Ponte Preta",
+   "visitante": "São Caetano",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1467.4,
+   "eloVisitante": 1476.2
+  },
+  {
+   "rodada": 11,
+   "data": "2003-05-31",
+   "mandante": "Internacional",
+   "visitante": "Paysandu",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1480.9,
+   "eloVisitante": 1445.5
+  },
+  {
+   "rodada": 11,
+   "data": "2003-06-01",
+   "mandante": "Paraná",
+   "visitante": "Flamengo",
+   "golsMandante": 6,
+   "golsVisitante": 2,
+   "eloMandante": 1476.6,
+   "eloVisitante": 1476.9
+  },
+  {
+   "rodada": 11,
+   "data": "2003-06-01",
+   "mandante": "Bahia",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1457.6,
+   "eloVisitante": 1439.5
+  },
+  {
+   "rodada": 11,
+   "data": "2003-06-01",
+   "mandante": "Fortaleza",
+   "visitante": "Juventude",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1449.2,
+   "eloVisitante": 1437.9
+  },
+  {
+   "rodada": 11,
+   "data": "2003-06-01",
+   "mandante": "Figueirense",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1457.9,
+   "eloVisitante": 1459.0
+  },
+  {
+   "rodada": 11,
+   "data": "2003-06-01",
+   "mandante": "Santos",
+   "visitante": "São Paulo",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1494.2,
+   "eloVisitante": 1485.8
+  },
+  {
+   "rodada": 11,
+   "data": "2003-06-01",
+   "mandante": "Corinthians",
+   "visitante": "Vitória",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1485.6,
+   "eloVisitante": 1470.5
+  },
+  {
+   "rodada": 11,
+   "data": "2003-06-01",
+   "mandante": "Vasco",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1468.6,
+   "eloVisitante": 1487.6
+  },
+  {
+   "rodada": 12,
+   "data": "2003-06-07",
+   "mandante": "Vitória",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1463.5,
+   "eloVisitante": 1472.3
+  },
+  {
+   "rodada": 12,
+   "data": "2003-06-07",
+   "mandante": "Guarani",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1477.0,
+   "eloVisitante": 1498.0
+  },
+  {
+   "rodada": 12,
+   "data": "2003-06-07",
+   "mandante": "Grêmio",
+   "visitante": "Fortaleza",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1455.1,
+   "eloVisitante": 1454.9
+  },
+  {
+   "rodada": 12,
+   "data": "2003-06-07",
+   "mandante": "Atlético-MG",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1488.8,
+   "eloVisitante": 1461.8
+  },
+  {
+   "rodada": 12,
+   "data": "2003-06-08",
+   "mandante": "Paysandu",
+   "visitante": "Paraná",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1442.1,
+   "eloVisitante": 1484.1
+  },
+  {
+   "rodada": 12,
+   "data": "2003-06-08",
+   "mandante": "Juventude",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1432.2,
+   "eloVisitante": 1467.4
+  },
+  {
+   "rodada": 12,
+   "data": "2003-06-08",
+   "mandante": "Athletico-PR",
+   "visitante": "Ponte Preta",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1470.5,
+   "eloVisitante": 1466.0
+  },
+  {
+   "rodada": 12,
+   "data": "2003-06-08",
+   "mandante": "Goiás",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1435.8,
+   "eloVisitante": 1478.6
+  },
+  {
+   "rodada": 12,
+   "data": "2003-06-08",
+   "mandante": "São Caetano",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1477.5,
+   "eloVisitante": 1492.6
+  },
+  {
+   "rodada": 12,
+   "data": "2003-06-08",
+   "mandante": "Criciúma",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1456.8,
+   "eloVisitante": 1484.4
+  },
+  {
+   "rodada": 12,
+   "data": "2003-06-08",
+   "mandante": "São Paulo",
+   "visitante": "Bahia",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1482.0,
+   "eloVisitante": 1461.3
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-14",
+   "mandante": "Fluminense",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1468.2,
+   "eloVisitante": 1429.5
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-14",
+   "mandante": "Ponte Preta",
+   "visitante": "Guarani",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1460.1,
+   "eloVisitante": 1470.4
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-14",
+   "mandante": "Coritiba",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1484.9,
+   "eloVisitante": 1476.4
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-15",
+   "mandante": "Corinthians",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1488.4,
+   "eloVisitante": 1480.2
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-15",
+   "mandante": "Fortaleza",
+   "visitante": "Paysandu",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1448.9,
+   "eloVisitante": 1450.1
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-15",
+   "mandante": "Paraná",
+   "visitante": "Juventude",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1476.0,
+   "eloVisitante": 1431.2
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-15",
+   "mandante": "Grêmio",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1461.0,
+   "eloVisitante": 1480.0
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-15",
+   "mandante": "Santos",
+   "visitante": "São Caetano",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1504.7,
+   "eloVisitante": 1481.7
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-15",
+   "mandante": "Criciúma",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1461.1,
+   "eloVisitante": 1463.7
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-15",
+   "mandante": "Bahia",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1463.1,
+   "eloVisitante": 1467.6
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-15",
+   "mandante": "Vasco",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1468.3,
+   "eloVisitante": 1469.5
+  },
+  {
+   "rodada": 13,
+   "data": "2003-06-15",
+   "mandante": "Cruzeiro",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1507.9,
+   "eloVisitante": 1487.0
+  },
+  {
+   "rodada": 14,
+   "data": "2003-06-19",
+   "mandante": "Bahia",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1467.1,
+   "eloVisitante": 1490.6
+  },
+  {
+   "rodada": 14,
+   "data": "2003-06-21",
+   "mandante": "Vasco",
+   "visitante": "Criciúma",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1461.4,
+   "eloVisitante": 1465.1
+  },
+  {
+   "rodada": 14,
+   "data": "2003-06-21",
+   "mandante": "Atlético-MG",
+   "visitante": "Grêmio",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1488.8,
+   "eloVisitante": 1459.8
+  },
+  {
+   "rodada": 14,
+   "data": "2003-06-21",
+   "mandante": "Internacional",
+   "visitante": "Paraná",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1481.2,
+   "eloVisitante": 1468.5
+  },
+  {
+   "rodada": 14,
+   "data": "2003-06-21",
+   "mandante": "São Paulo",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1487.3,
+   "eloVisitante": 1437.0
+  },
+  {
+   "rodada": 14,
+   "data": "2003-06-22",
+   "mandante": "Paysandu",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1457.0,
+   "eloVisitante": 1476.4
+  },
+  {
+   "rodada": 14,
+   "data": "2003-06-22",
+   "mandante": "Ponte Preta",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1450.0,
+   "eloVisitante": 1481.4
+  },
+  {
+   "rodada": 14,
+   "data": "2003-06-22",
+   "mandante": "São Caetano",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1489.0,
+   "eloVisitante": 1463.6
+  },
+  {
+   "rodada": 14,
+   "data": "2003-06-22",
+   "mandante": "Figueirense",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1459.7,
+   "eloVisitante": 1442.0
+  },
+  {
+   "rodada": 14,
+   "data": "2003-06-22",
+   "mandante": "Juventude",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1438.8,
+   "eloVisitante": 1506.1
+  },
+  {
+   "rodada": 14,
+   "data": "2003-06-22",
+   "mandante": "Fluminense",
+   "visitante": "Guarani",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1460.7,
+   "eloVisitante": 1480.6
+  },
+  {
+   "rodada": 15,
+   "data": "2003-06-28",
+   "mandante": "Fortaleza",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1443.7,
+   "eloVisitante": 1467.5
+  },
+  {
+   "rodada": 15,
+   "data": "2003-06-28",
+   "mandante": "Coritiba",
+   "visitante": "São Caetano",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1491.8,
+   "eloVisitante": 1492.6
+  },
+  {
+   "rodada": 15,
+   "data": "2003-06-28",
+   "mandante": "Grêmio",
+   "visitante": "Juventude",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1456.2,
+   "eloVisitante": 1432.9
+  },
+  {
+   "rodada": 15,
+   "data": "2003-06-28",
+   "mandante": "Santos",
+   "visitante": "Bahia",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1497.4,
+   "eloVisitante": 1466.0
+  },
+  {
+   "rodada": 15,
+   "data": "2003-06-28",
+   "mandante": "Flamengo",
+   "visitante": "Figueirense",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1477.6,
+   "eloVisitante": 1458.0
+  },
+  {
+   "rodada": 15,
+   "data": "2003-06-29",
+   "mandante": "Corinthians",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1482.4,
+   "eloVisitante": 1468.2
+  },
+  {
+   "rodada": 15,
+   "data": "2003-06-29",
+   "mandante": "Guarani",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1473.1,
+   "eloVisitante": 1490.5
+  },
+  {
+   "rodada": 15,
+   "data": "2003-06-29",
+   "mandante": "Criciúma",
+   "visitante": "Paysandu",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1459.1,
+   "eloVisitante": 1455.8
+  },
+  {
+   "rodada": 15,
+   "data": "2003-06-29",
+   "mandante": "Vitória",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1460.0,
+   "eloVisitante": 1470.6
+  },
+  {
+   "rodada": 15,
+   "data": "2003-06-29",
+   "mandante": "Cruzeiro",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1512.0,
+   "eloVisitante": 1485.0
+  },
+  {
+   "rodada": 15,
+   "data": "2003-06-29",
+   "mandante": "Paraná",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1464.7,
+   "eloVisitante": 1492.3
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-05",
+   "mandante": "Vasco",
+   "visitante": "Paraná",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1474.0,
+   "eloVisitante": 1463.6
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-05",
+   "mandante": "São Paulo",
+   "visitante": "São Caetano",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1497.2,
+   "eloVisitante": 1486.6
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-05",
+   "mandante": "Figueirense",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1468.8,
+   "eloVisitante": 1515.6
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-05",
+   "mandante": "Atlético-MG",
+   "visitante": "Paysandu",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1493.4,
+   "eloVisitante": 1449.9
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-06",
+   "mandante": "Grêmio",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1443.5,
+   "eloVisitante": 1466.8
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-06",
+   "mandante": "Guarani",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1466.4,
+   "eloVisitante": 1433.7
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-06",
+   "mandante": "Athletico-PR",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1466.5,
+   "eloVisitante": 1486.1
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-06",
+   "mandante": "Juventude",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1445.6,
+   "eloVisitante": 1481.4
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-06",
+   "mandante": "Fortaleza",
+   "visitante": "Criciúma",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1437.1,
+   "eloVisitante": 1465.0
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-06",
+   "mandante": "Vitória",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1464.1,
+   "eloVisitante": 1448.9
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-06",
+   "mandante": "Santos",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1504.0,
+   "eloVisitante": 1497.7
+  },
+  {
+   "rodada": 16,
+   "data": "2003-07-06",
+   "mandante": "Fluminense",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1464.4,
+   "eloVisitante": 1459.4
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-09",
+   "mandante": "São Caetano",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1488.2,
+   "eloVisitante": 1472.9
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-09",
+   "mandante": "Corinthians",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1479.8,
+   "eloVisitante": 1509.8
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-09",
+   "mandante": "Cruzeiro",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1510.9,
+   "eloVisitante": 1430.6
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-09",
+   "mandante": "Bahia",
+   "visitante": "Guarani",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1455.5,
+   "eloVisitante": 1469.9
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-09",
+   "mandante": "Paysandu",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1446.6,
+   "eloVisitante": 1473.5
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-09",
+   "mandante": "Goiás",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1430.2,
+   "eloVisitante": 1451.6
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-09",
+   "mandante": "Flamengo",
+   "visitante": "Juventude",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1460.3,
+   "eloVisitante": 1444.6
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-09",
+   "mandante": "Internacional",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1482.3,
+   "eloVisitante": 1461.6
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-09",
+   "mandante": "Coritiba",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1491.9,
+   "eloVisitante": 1495.6
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-10",
+   "mandante": "Ponte Preta",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1461.5,
+   "eloVisitante": 1468.3
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-10",
+   "mandante": "Criciúma",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1471.5,
+   "eloVisitante": 1496.8
+  },
+  {
+   "rodada": 17,
+   "data": "2003-07-10",
+   "mandante": "Paraná",
+   "visitante": "Grêmio",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1476.0,
+   "eloVisitante": 1450.0
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-12",
+   "mandante": "Athletico-PR",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1474.6,
+   "eloVisitante": 1429.1
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-12",
+   "mandante": "Fortaleza",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1426.3,
+   "eloVisitante": 1486.0
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-12",
+   "mandante": "Vasco",
+   "visitante": "Paysandu",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1458.0,
+   "eloVisitante": 1451.0
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-13",
+   "mandante": "Atlético-MG",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1492.4,
+   "eloVisitante": 1464.0
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-13",
+   "mandante": "Ponte Preta",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1468.6,
+   "eloVisitante": 1461.8
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-13",
+   "mandante": "Corinthians",
+   "visitante": "Coritiba",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1478.7,
+   "eloVisitante": 1481.6
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-13",
+   "mandante": "Criciúma",
+   "visitante": "Juventude",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1475.9,
+   "eloVisitante": 1440.9
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-13",
+   "mandante": "Figueirense",
+   "visitante": "Paraná",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1469.1,
+   "eloVisitante": 1481.4
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-13",
+   "mandante": "São Caetano",
+   "visitante": "Guarani",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1486.5,
+   "eloVisitante": 1463.7
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-13",
+   "mandante": "Fluminense",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1461.2,
+   "eloVisitante": 1505.9
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-13",
+   "mandante": "Grêmio",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1444.6,
+   "eloVisitante": 1515.2
+  },
+  {
+   "rodada": 18,
+   "data": "2003-07-13",
+   "mandante": "Vitória",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1452.7,
+   "eloVisitante": 1510.9
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-16",
+   "mandante": "Flamengo",
+   "visitante": "Fortaleza",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1460.5,
+   "eloVisitante": 1434.8
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-16",
+   "mandante": "Juventude",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1434.8,
+   "eloVisitante": 1475.3
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-16",
+   "mandante": "Bahia",
+   "visitante": "São Caetano",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1457.9,
+   "eloVisitante": 1475.6
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-16",
+   "mandante": "Coritiba",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1488.5,
+   "eloVisitante": 1451.8
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-16",
+   "mandante": "Guarani",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1474.6,
+   "eloVisitante": 1460.0
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-16",
+   "mandante": "Internacional",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1477.5,
+   "eloVisitante": 1496.0
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-16",
+   "mandante": "Santos",
+   "visitante": "Ponte Preta",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1503.6,
+   "eloVisitante": 1472.5
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-16",
+   "mandante": "Cruzeiro",
+   "visitante": "Vasco",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1521.1,
+   "eloVisitante": 1447.4
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-16",
+   "mandante": "Goiás",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1431.2,
+   "eloVisitante": 1471.8
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-17",
+   "mandante": "Paysandu",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1461.5,
+   "eloVisitante": 1438.7
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-17",
+   "mandante": "São Paulo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1515.3,
+   "eloVisitante": 1472.5
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-19",
+   "mandante": "Fluminense",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1445.8,
+   "eloVisitante": 1507.1
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-19",
+   "mandante": "Corinthians",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1472.7,
+   "eloVisitante": 1472.9
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-19",
+   "mandante": "Fortaleza",
+   "visitante": "Atlético-MG",
+   "golsMandante": 4,
+   "golsVisitante": 3,
+   "eloMandante": 1445.8,
+   "eloVisitante": 1497.2
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-19",
+   "mandante": "Internacional",
+   "visitante": "Figueirense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1476.3,
+   "eloVisitante": 1481.6
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-20",
+   "mandante": "Juventude",
+   "visitante": "Paysandu",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1428.5,
+   "eloVisitante": 1459.7
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-20",
+   "mandante": "Athletico-PR",
+   "visitante": "Bahia",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1467.4,
+   "eloVisitante": 1456.7
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-20",
+   "mandante": "Ponte Preta",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1468.9,
+   "eloVisitante": 1494.5
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-20",
+   "mandante": "Criciúma",
+   "visitante": "Flamengo",
+   "golsMandante": 4,
+   "golsVisitante": 3,
+   "eloMandante": 1481.9,
+   "eloVisitante": 1449.5
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-20",
+   "mandante": "Goiás",
+   "visitante": "São Caetano",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1430.3,
+   "eloVisitante": 1476.9
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-20",
+   "mandante": "Vitória",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1461.7,
+   "eloVisitante": 1520.3
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-20",
+   "mandante": "Cruzeiro",
+   "visitante": "Paraná",
+   "golsMandante": 5,
+   "golsVisitante": 1,
+   "eloMandante": 1526.3,
+   "eloVisitante": 1475.2
+  },
+  {
+   "rodada": 20,
+   "data": "2003-07-20",
+   "mandante": "Vasco",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1442.2,
+   "eloVisitante": 1440.5
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-23",
+   "mandante": "Paraná",
+   "visitante": "Fortaleza",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1469.1,
+   "eloVisitante": 1450.5
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-23",
+   "mandante": "Atlético-MG",
+   "visitante": "Juventude",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1492.5,
+   "eloVisitante": 1435.1
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-23",
+   "mandante": "Paysandu",
+   "visitante": "Cruzeiro",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1453.1,
+   "eloVisitante": 1532.4
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-23",
+   "mandante": "Guarani",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1468.9,
+   "eloVisitante": 1471.2
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-23",
+   "mandante": "Figueirense",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1474.6,
+   "eloVisitante": 1448.1
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-23",
+   "mandante": "Santos",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1517.6,
+   "eloVisitante": 1435.0
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-23",
+   "mandante": "Bahia",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1452.9,
+   "eloVisitante": 1476.7
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-24",
+   "mandante": "Coritiba",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1495.6,
+   "eloVisitante": 1452.6
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-24",
+   "mandante": "Grêmio",
+   "visitante": "Criciúma",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1434.6,
+   "eloVisitante": 1485.5
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-24",
+   "mandante": "Flamengo",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1446.0,
+   "eloVisitante": 1483.4
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-24",
+   "mandante": "São Caetano",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1472.2,
+   "eloVisitante": 1435.2
+  },
+  {
+   "rodada": 21,
+   "data": "2003-07-24",
+   "mandante": "São Paulo",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1529.4,
+   "eloVisitante": 1467.8
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-26",
+   "mandante": "Santos",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1515.0,
+   "eloVisitante": 1450.0
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-26",
+   "mandante": "Goiás",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1437.6,
+   "eloVisitante": 1495.6
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-26",
+   "mandante": "Athletico-PR",
+   "visitante": "Paysandu",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1467.2,
+   "eloVisitante": 1462.1
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-27",
+   "mandante": "Fortaleza",
+   "visitante": "Ponte Preta",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1444.0,
+   "eloVisitante": 1475.6
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-27",
+   "mandante": "Juventude",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1431.9,
+   "eloVisitante": 1430.1
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-27",
+   "mandante": "Flamengo",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1450.5,
+   "eloVisitante": 1521.6
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-27",
+   "mandante": "Criciúma",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1494.7,
+   "eloVisitante": 1493.6
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-27",
+   "mandante": "Guarani",
+   "visitante": "Figueirense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1472.9,
+   "eloVisitante": 1472.7
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-27",
+   "mandante": "Vitória",
+   "visitante": "Paraná",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1454.7,
+   "eloVisitante": 1475.6
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-27",
+   "mandante": "Corinthians",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1477.8,
+   "eloVisitante": 1425.4
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-27",
+   "mandante": "Cruzeiro",
+   "visitante": "Bahia",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1523.4,
+   "eloVisitante": 1451.7
+  },
+  {
+   "rodada": 22,
+   "data": "2003-07-27",
+   "mandante": "Internacional",
+   "visitante": "São Caetano",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1478.8,
+   "eloVisitante": 1477.4
+  },
+  {
+   "rodada": 15,
+   "data": "2003-07-30",
+   "mandante": "Athletico-PR",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1465.7,
+   "eloVisitante": 1518.1
+  },
+  {
+   "rodada": 15,
+   "data": "2003-07-30",
+   "mandante": "Goiás",
+   "visitante": "Ponte Preta",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1437.0,
+   "eloVisitante": 1482.1
+  },
+  {
+   "rodada": 19,
+   "data": "2003-07-31",
+   "mandante": "Paraná",
+   "visitante": "Criciúma",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1487.2,
+   "eloVisitante": 1487.8
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-02",
+   "mandante": "Fluminense",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1426.1,
+   "eloVisitante": 1528.6
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-02",
+   "mandante": "Grêmio",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1422.1,
+   "eloVisitante": 1527.3
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-02",
+   "mandante": "São Paulo",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1522.0,
+   "eloVisitante": 1477.3
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-02",
+   "mandante": "São Caetano",
+   "visitante": "Juventude",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1478.9,
+   "eloVisitante": 1435.9
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-03",
+   "mandante": "Figueirense",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1465.8,
+   "eloVisitante": 1436.2
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-03",
+   "mandante": "Paraná",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1491.1,
+   "eloVisitante": 1481.0
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-03",
+   "mandante": "Paysandu",
+   "visitante": "Guarani",
+   "golsMandante": 6,
+   "golsVisitante": 1,
+   "eloMandante": 1463.7,
+   "eloVisitante": 1479.8
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-03",
+   "mandante": "Coritiba",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1500.5,
+   "eloVisitante": 1437.6
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-03",
+   "mandante": "Bahia",
+   "visitante": "Criciúma",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1446.5,
+   "eloVisitante": 1483.8
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-03",
+   "mandante": "Ponte Preta",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1482.9,
+   "eloVisitante": 1450.1
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-03",
+   "mandante": "Vasco",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1446.9,
+   "eloVisitante": 1456.4
+  },
+  {
+   "rodada": 23,
+   "data": "2003-08-03",
+   "mandante": "Atlético-MG",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1496.2,
+   "eloVisitante": 1443.1
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-06",
+   "mandante": "Vitória",
+   "visitante": "Paysandu",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1439.9,
+   "eloVisitante": 1472.1
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-06",
+   "mandante": "Athletico-PR",
+   "visitante": "Paraná",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1452.3,
+   "eloVisitante": 1489.5
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-06",
+   "mandante": "Criciúma",
+   "visitante": "São Caetano",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1484.7,
+   "eloVisitante": 1476.8
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-06",
+   "mandante": "Fortaleza",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1439.9,
+   "eloVisitante": 1426.2
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-06",
+   "mandante": "Juventude",
+   "visitante": "Ponte Preta",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1438.0,
+   "eloVisitante": 1480.9
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-06",
+   "mandante": "Santos",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1519.0,
+   "eloVisitante": 1499.5
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-06",
+   "mandante": "Goiás",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1443.5,
+   "eloVisitante": 1451.0
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-06",
+   "mandante": "Cruzeiro",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1528.5,
+   "eloVisitante": 1510.7
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-07",
+   "mandante": "Flamengo",
+   "visitante": "Bahia",
+   "golsMandante": 6,
+   "golsVisitante": 0,
+   "eloMandante": 1452.1,
+   "eloVisitante": 1445.6
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-07",
+   "mandante": "Corinthians",
+   "visitante": "Figueirense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1482.7,
+   "eloVisitante": 1458.4
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-07",
+   "mandante": "Guarani",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1471.4,
+   "eloVisitante": 1430.5
+  },
+  {
+   "rodada": 24,
+   "data": "2003-08-07",
+   "mandante": "Internacional",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1488.7,
+   "eloVisitante": 1498.2
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-09",
+   "mandante": "Fluminense",
+   "visitante": "Criciúma",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1420.6,
+   "eloVisitante": 1477.7
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-09",
+   "mandante": "São Caetano",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1483.8,
+   "eloVisitante": 1526.8
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-09",
+   "mandante": "Paraná",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1485.0,
+   "eloVisitante": 1517.2
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-09",
+   "mandante": "São Paulo",
+   "visitante": "Juventude",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1512.4,
+   "eloVisitante": 1437.1
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-10",
+   "mandante": "Paysandu",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1473.1,
+   "eloVisitante": 1449.6
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-10",
+   "mandante": "Ponte Preta",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1481.8,
+   "eloVisitante": 1492.8
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-10",
+   "mandante": "Coritiba",
+   "visitante": "Flamengo",
+   "golsMandante": 5,
+   "golsVisitante": 0,
+   "eloMandante": 1494.1,
+   "eloVisitante": 1460.3
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-10",
+   "mandante": "Atlético-MG",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1501.2,
+   "eloVisitante": 1475.4
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-10",
+   "mandante": "Figueirense",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1465.7,
+   "eloVisitante": 1438.9
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-10",
+   "mandante": "Bahia",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1437.3,
+   "eloVisitante": 1445.6
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-10",
+   "mandante": "Vasco",
+   "visitante": "Guarani",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1444.9,
+   "eloVisitante": 1476.5
+  },
+  {
+   "rodada": 25,
+   "data": "2003-08-10",
+   "mandante": "Grêmio",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1425.4,
+   "eloVisitante": 1456.9
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-16",
+   "mandante": "Vasco",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1443.9,
+   "eloVisitante": 1446.2
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-16",
+   "mandante": "Bahia",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1441.4,
+   "eloVisitante": 1504.6
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-16",
+   "mandante": "Figueirense",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1458.4,
+   "eloVisitante": 1523.7
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-16",
+   "mandante": "Coritiba",
+   "visitante": "Juventude",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1501.0,
+   "eloVisitante": 1432.7
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-16",
+   "mandante": "Atlético-MG",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1493.9,
+   "eloVisitante": 1457.9
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-16",
+   "mandante": "São Paulo",
+   "visitante": "Criciúma",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1516.9,
+   "eloVisitante": 1478.3
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-17",
+   "mandante": "Paysandu",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1471.3,
+   "eloVisitante": 1482.7
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-17",
+   "mandante": "São Caetano",
+   "visitante": "Fortaleza",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1490.8,
+   "eloVisitante": 1441.5
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-17",
+   "mandante": "Ponte Preta",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1469.9,
+   "eloVisitante": 1519.9
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-17",
+   "mandante": "Paraná",
+   "visitante": "Guarani",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1478.5,
+   "eloVisitante": 1477.5
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-17",
+   "mandante": "Grêmio",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1424.4,
+   "eloVisitante": 1451.4
+  },
+  {
+   "rodada": 26,
+   "data": "2003-08-17",
+   "mandante": "Fluminense",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1419.9,
+   "eloVisitante": 1453.3
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-20",
+   "mandante": "Flamengo",
+   "visitante": "São Caetano",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1459.8,
+   "eloVisitante": 1496.5
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-20",
+   "mandante": "Goiás",
+   "visitante": "Paraná",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1458.0,
+   "eloVisitante": 1477.0
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-20",
+   "mandante": "Juventude",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1429.7,
+   "eloVisitante": 1432.4
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-20",
+   "mandante": "Cruzeiro",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1529.1,
+   "eloVisitante": 1504.1
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-20",
+   "mandante": "Athletico-PR",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1465.3,
+   "eloVisitante": 1463.3
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-20",
+   "mandante": "Vitória",
+   "visitante": "Grêmio",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1442.2,
+   "eloVisitante": 1417.9
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-20",
+   "mandante": "Santos",
+   "visitante": "Paysandu",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1518.7,
+   "eloVisitante": 1469.9
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-20",
+   "mandante": "Fortaleza",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1435.7,
+   "eloVisitante": 1514.8
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-20",
+   "mandante": "Corinthians",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1484.0,
+   "eloVisitante": 1447.9
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-21",
+   "mandante": "Internacional",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1513.6,
+   "eloVisitante": 1413.5
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-21",
+   "mandante": "Guarani",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1479.0,
+   "eloVisitante": 1486.5
+  },
+  {
+   "rodada": 27,
+   "data": "2003-08-21",
+   "mandante": "Criciúma",
+   "visitante": "Ponte Preta",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1480.3,
+   "eloVisitante": 1460.6
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-23",
+   "mandante": "Santos",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1523.6,
+   "eloVisitante": 1464.3
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-23",
+   "mandante": "Athletico-PR",
+   "visitante": "Fortaleza",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1458.4,
+   "eloVisitante": 1427.1
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-23",
+   "mandante": "Goiás",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1462.2,
+   "eloVisitante": 1527.3
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-23",
+   "mandante": "Grêmio",
+   "visitante": "São Caetano",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1411.5,
+   "eloVisitante": 1492.0
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-24",
+   "mandante": "Vasco",
+   "visitante": "São Paulo",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1449.9,
+   "eloVisitante": 1523.4
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-24",
+   "mandante": "Paysandu",
+   "visitante": "Ponte Preta",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1465.0,
+   "eloVisitante": 1454.2
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-24",
+   "mandante": "Paraná",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1472.8,
+   "eloVisitante": 1421.8
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-24",
+   "mandante": "Vitória",
+   "visitante": "Juventude",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1448.5,
+   "eloVisitante": 1433.7
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-24",
+   "mandante": "Guarani",
+   "visitante": "Criciúma",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1477.7,
+   "eloVisitante": 1486.8
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-24",
+   "mandante": "Figueirense",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1470.3,
+   "eloVisitante": 1505.9
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-24",
+   "mandante": "Corinthians",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1482.0,
+   "eloVisitante": 1505.4
+  },
+  {
+   "rodada": 28,
+   "data": "2003-08-24",
+   "mandante": "Atlético-MG",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1487.9,
+   "eloVisitante": 1428.4
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-30",
+   "mandante": "Fluminense",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1416.9,
+   "eloVisitante": 1411.3
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-30",
+   "mandante": "Fortaleza",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1421.8,
+   "eloVisitante": 1526.8
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-30",
+   "mandante": "Internacional",
+   "visitante": "Vitória",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1498.9,
+   "eloVisitante": 1455.1
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-30",
+   "mandante": "Cruzeiro",
+   "visitante": "Guarani",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1522.3,
+   "eloVisitante": 1481.8
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-30",
+   "mandante": "São Paulo",
+   "visitante": "Paysandu",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1518.4,
+   "eloVisitante": 1468.8
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-31",
+   "mandante": "São Caetano",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1492.2,
+   "eloVisitante": 1455.0
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-31",
+   "mandante": "Juventude",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1427.1,
+   "eloVisitante": 1467.2
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-31",
+   "mandante": "Flamengo",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1461.1,
+   "eloVisitante": 1488.5
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-31",
+   "mandante": "Bahia",
+   "visitante": "Paraná",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1425.3,
+   "eloVisitante": 1477.7
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-31",
+   "mandante": "Ponte Preta",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1450.4,
+   "eloVisitante": 1463.9
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-31",
+   "mandante": "Criciúma",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1482.7,
+   "eloVisitante": 1463.6
+  },
+  {
+   "rodada": 29,
+   "data": "2003-08-31",
+   "mandante": "Coritiba",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1512.3,
+   "eloVisitante": 1491.0
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-13",
+   "mandante": "Santos",
+   "visitante": "Criciúma",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1526.7,
+   "eloVisitante": 1488.2
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-13",
+   "mandante": "Athletico-PR",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1458.1,
+   "eloVisitante": 1528.3
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-13",
+   "mandante": "Grêmio",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1405.4,
+   "eloVisitante": 1432.4
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-13",
+   "mandante": "Corinthians",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1484.1,
+   "eloVisitante": 1422.0
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-14",
+   "mandante": "Vitória",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1462.6,
+   "eloVisitante": 1465.5
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-14",
+   "mandante": "Figueirense",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1465.2,
+   "eloVisitante": 1521.6
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-14",
+   "mandante": "Goiás",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1476.7,
+   "eloVisitante": 1491.3
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-14",
+   "mandante": "Paysandu",
+   "visitante": "São Caetano",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1465.5,
+   "eloVisitante": 1495.7
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-14",
+   "mandante": "Guarani",
+   "visitante": "Juventude",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1475.8,
+   "eloVisitante": 1417.6
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-14",
+   "mandante": "Paraná",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1470.5,
+   "eloVisitante": 1510.5
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-14",
+   "mandante": "Vasco",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1451.5,
+   "eloVisitante": 1422.7
+  },
+  {
+   "rodada": 30,
+   "data": "2003-09-14",
+   "mandante": "Atlético-MG",
+   "visitante": "Ponte Preta",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1492.8,
+   "eloVisitante": 1449.1
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-20",
+   "mandante": "Cruzeiro",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1538.6,
+   "eloVisitante": 1532.7
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-20",
+   "mandante": "Coritiba",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1516.9,
+   "eloVisitante": 1404.3
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-20",
+   "mandante": "Ponte Preta",
+   "visitante": "Paraná",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1444.1,
+   "eloVisitante": 1464.2
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-20",
+   "mandante": "Fluminense",
+   "visitante": "Paysandu",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1419.1,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-20",
+   "mandante": "Internacional",
+   "visitante": "Guarani",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1485.1,
+   "eloVisitante": 1480.6
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-21",
+   "mandante": "Bahia",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1433.5,
+   "eloVisitante": 1455.1
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-21",
+   "mandante": "Criciúma",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1482.2,
+   "eloVisitante": 1488.8
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-21",
+   "mandante": "Fortaleza",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1417.3,
+   "eloVisitante": 1466.6
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-21",
+   "mandante": "Juventude",
+   "visitante": "Athletico-PR",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1412.8,
+   "eloVisitante": 1447.8
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-21",
+   "mandante": "São Caetano",
+   "visitante": "Figueirense",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1491.3,
+   "eloVisitante": 1464.5
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-21",
+   "mandante": "São Paulo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1522.3,
+   "eloVisitante": 1497.8
+  },
+  {
+   "rodada": 31,
+   "data": "2003-09-21",
+   "mandante": "Flamengo",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1461.5,
+   "eloVisitante": 1483.0
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-24",
+   "mandante": "Athletico-PR",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1439.4,
+   "eloVisitante": 1490.9
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-24",
+   "mandante": "Grêmio",
+   "visitante": "Ponte Preta",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1401.8,
+   "eloVisitante": 1452.1
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-24",
+   "mandante": "Goiás",
+   "visitante": "Fortaleza",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1484.1,
+   "eloVisitante": 1422.0
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-24",
+   "mandante": "Paysandu",
+   "visitante": "Bahia",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1470.7,
+   "eloVisitante": 1441.0
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-24",
+   "mandante": "Vitória",
+   "visitante": "Criciúma",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1461.9,
+   "eloVisitante": 1486.3
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-24",
+   "mandante": "Guarani",
+   "visitante": "Flamengo",
+   "golsMandante": 5,
+   "golsVisitante": 3,
+   "eloMandante": 1474.7,
+   "eloVisitante": 1460.3
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-24",
+   "mandante": "Paraná",
+   "visitante": "São Paulo",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1456.2,
+   "eloVisitante": 1520.4
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-24",
+   "mandante": "Santos",
+   "visitante": "Juventude",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1525.9,
+   "eloVisitante": 1421.3
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-24",
+   "mandante": "Corinthians",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1484.7,
+   "eloVisitante": 1545.4
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-25",
+   "mandante": "Figueirense",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1475.5,
+   "eloVisitante": 1418.4
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-25",
+   "mandante": "Vasco",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1447.6,
+   "eloVisitante": 1519.4
+  },
+  {
+   "rodada": 32,
+   "data": "2003-09-25",
+   "mandante": "Atlético-MG",
+   "visitante": "São Caetano",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1499.7,
+   "eloVisitante": 1480.3
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-27",
+   "mandante": "Internacional",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1486.2,
+   "eloVisitante": 1523.0
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-27",
+   "mandante": "São Paulo",
+   "visitante": "Grêmio",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1513.0,
+   "eloVisitante": 1401.1
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-27",
+   "mandante": "Flamengo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1454.7,
+   "eloVisitante": 1444.2
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-28",
+   "mandante": "Cruzeiro",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1551.4,
+   "eloVisitante": 1460.8
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-28",
+   "mandante": "Bahia",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1434.4,
+   "eloVisitante": 1473.2
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-28",
+   "mandante": "Criciúma",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1487.4,
+   "eloVisitante": 1476.3
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-28",
+   "mandante": "Fortaleza",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1429.8,
+   "eloVisitante": 1480.4
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-28",
+   "mandante": "Juventude",
+   "visitante": "Corinthians",
+   "golsMandante": 6,
+   "golsVisitante": 1,
+   "eloMandante": 1424.1,
+   "eloVisitante": 1478.7
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-28",
+   "mandante": "Ponte Preta",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1452.8,
+   "eloVisitante": 1452.6
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-28",
+   "mandante": "São Caetano",
+   "visitante": "Paraná",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1474.8,
+   "eloVisitante": 1463.6
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-28",
+   "mandante": "Fluminense",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1420.7,
+   "eloVisitante": 1505.2
+  },
+  {
+   "rodada": 33,
+   "data": "2003-09-28",
+   "mandante": "Coritiba",
+   "visitante": "Paysandu",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1514.3,
+   "eloVisitante": 1477.3
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-04",
+   "mandante": "Athletico-PR",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1440.3,
+   "eloVisitante": 1415.0
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-04",
+   "mandante": "Paysandu",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1473.9,
+   "eloVisitante": 1490.7
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-04",
+   "mandante": "São Caetano",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1480.5,
+   "eloVisitante": 1451.3
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-04",
+   "mandante": "Grêmio",
+   "visitante": "Figueirense",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1397.3,
+   "eloVisitante": 1474.1
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-04",
+   "mandante": "São Paulo",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1516.8,
+   "eloVisitante": 1518.5
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-05",
+   "mandante": "Vitória",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1458.0,
+   "eloVisitante": 1469.1
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-05",
+   "mandante": "Goiás",
+   "visitante": "Bahia",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1472.5,
+   "eloVisitante": 1433.4
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-05",
+   "mandante": "Atlético-MG",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1510.8,
+   "eloVisitante": 1454.1
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-05",
+   "mandante": "Juventude",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1433.7,
+   "eloVisitante": 1438.1
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-05",
+   "mandante": "Guarani",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1472.1,
+   "eloVisitante": 1517.8
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-05",
+   "mandante": "Flamengo",
+   "visitante": "Paraná",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1458.5,
+   "eloVisitante": 1457.9
+  },
+  {
+   "rodada": 34,
+   "data": "2003-10-05",
+   "mandante": "Criciúma",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1491.2,
+   "eloVisitante": 1554.1
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-08",
+   "mandante": "Vasco",
+   "visitante": "Juventude",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1450.9,
+   "eloVisitante": 1432.3
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-08",
+   "mandante": "Fortaleza",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1439.5,
+   "eloVisitante": 1405.0
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-08",
+   "mandante": "Corinthians",
+   "visitante": "São Caetano",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1475.9,
+   "eloVisitante": 1484.0
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-08",
+   "mandante": "Coritiba",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1513.1,
+   "eloVisitante": 1477.7
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-08",
+   "mandante": "Ponte Preta",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1447.7,
+   "eloVisitante": 1438.5
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-08",
+   "mandante": "Santos",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1525.4,
+   "eloVisitante": 1476.7
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-08",
+   "mandante": "Bahia",
+   "visitante": "São Paulo",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1428.3,
+   "eloVisitante": 1509.9
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-08",
+   "mandante": "Cruzeiro",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1563.1,
+   "eloVisitante": 1446.4
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-09",
+   "mandante": "Paraná",
+   "visitante": "Paysandu",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1470.1,
+   "eloVisitante": 1472.6
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-09",
+   "mandante": "Internacional",
+   "visitante": "Criciúma",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1491.9,
+   "eloVisitante": 1482.2
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-09",
+   "mandante": "Fluminense",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1416.9,
+   "eloVisitante": 1451.3
+  },
+  {
+   "rodada": 35,
+   "data": "2003-10-09",
+   "mandante": "Figueirense",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1466.4,
+   "eloVisitante": 1514.0
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-11",
+   "mandante": "Athletico-PR",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1440.1,
+   "eloVisitante": 1516.6
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-11",
+   "mandante": "Guarani",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1478.9,
+   "eloVisitante": 1446.1
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-11",
+   "mandante": "São Caetano",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1496.0,
+   "eloVisitante": 1523.3
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-12",
+   "mandante": "Atlético-MG",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1520.3,
+   "eloVisitante": 1566.8
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-12",
+   "mandante": "Figueirense",
+   "visitante": "Criciúma",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1460.2,
+   "eloVisitante": 1476.5
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-12",
+   "mandante": "São Paulo",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1500.8,
+   "eloVisitante": 1464.0
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-12",
+   "mandante": "Vitória",
+   "visitante": "Bahia",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1444.6,
+   "eloVisitante": 1437.4
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-12",
+   "mandante": "Goiás",
+   "visitante": "Fluminense",
+   "golsMandante": 6,
+   "golsVisitante": 1,
+   "eloMandante": 1474.2,
+   "eloVisitante": 1423.6
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-12",
+   "mandante": "Juventude",
+   "visitante": "Paraná",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1434.0,
+   "eloVisitante": 1476.1
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-12",
+   "mandante": "Flamengo",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1442.7,
+   "eloVisitante": 1449.2
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-12",
+   "mandante": "Internacional",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1497.7,
+   "eloVisitante": 1407.0
+  },
+  {
+   "rodada": 36,
+   "data": "2003-10-15",
+   "mandante": "Paysandu",
+   "visitante": "Fortaleza",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1466.6,
+   "eloVisitante": 1437.5
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-18",
+   "mandante": "Goiás",
+   "visitante": "São Paulo",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1480.7,
+   "eloVisitante": 1506.8
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-18",
+   "mandante": "Guarani",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1467.8,
+   "eloVisitante": 1417.1
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-18",
+   "mandante": "Flamengo",
+   "visitante": "Paysandu",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1446.7,
+   "eloVisitante": 1472.9
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-18",
+   "mandante": "Grêmio",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1415.1,
+   "eloVisitante": 1514.0
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-18",
+   "mandante": "Coritiba",
+   "visitante": "Bahia",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1508.9,
+   "eloVisitante": 1433.6
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-19",
+   "mandante": "Paraná",
+   "visitante": "Internacional",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1476.9,
+   "eloVisitante": 1489.5
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-19",
+   "mandante": "Santos",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1524.3,
+   "eloVisitante": 1447.8
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-19",
+   "mandante": "Criciúma",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1470.2,
+   "eloVisitante": 1445.1
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-19",
+   "mandante": "Fortaleza",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1431.3,
+   "eloVisitante": 1466.5
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-19",
+   "mandante": "Vitória",
+   "visitante": "São Caetano",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1448.4,
+   "eloVisitante": 1494.9
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-19",
+   "mandante": "Corinthians",
+   "visitante": "Ponte Preta",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1457.9,
+   "eloVisitante": 1457.2
+  },
+  {
+   "rodada": 37,
+   "data": "2003-10-19",
+   "mandante": "Cruzeiro",
+   "visitante": "Juventude",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1573.1,
+   "eloVisitante": 1433.2
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-22",
+   "mandante": "Ponte Preta",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1450.3,
+   "eloVisitante": 1487.2
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-22",
+   "mandante": "São Caetano",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1495.7,
+   "eloVisitante": 1511.8
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-22",
+   "mandante": "Athletico-PR",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1444.9,
+   "eloVisitante": 1447.6
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-22",
+   "mandante": "Figueirense",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1467.5,
+   "eloVisitante": 1453.2
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-22",
+   "mandante": "Fluminense",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1412.2,
+   "eloVisitante": 1464.9
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-22",
+   "mandante": "Internacional",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1481.7,
+   "eloVisitante": 1564.4
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-22",
+   "mandante": "Bahia",
+   "visitante": "Santos",
+   "golsMandante": 4,
+   "golsVisitante": 7,
+   "eloMandante": 1430.6,
+   "eloVisitante": 1527.3
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-23",
+   "mandante": "Paysandu",
+   "visitante": "Criciúma",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1466.3,
+   "eloVisitante": 1473.8
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-23",
+   "mandante": "São Paulo",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1500.3,
+   "eloVisitante": 1472.7
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-23",
+   "mandante": "Atlético-MG",
+   "visitante": "Paraná",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1514.0,
+   "eloVisitante": 1484.7
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-23",
+   "mandante": "Juventude",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1441.9,
+   "eloVisitante": 1415.2
+  },
+  {
+   "rodada": 38,
+   "data": "2003-10-23",
+   "mandante": "Vasco",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1441.5,
+   "eloVisitante": 1430.3
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-25",
+   "mandante": "Coritiba",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 4,
+   "eloMandante": 1505.5,
+   "eloVisitante": 1536.8
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-25",
+   "mandante": "Bahia",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1421.1,
+   "eloVisitante": 1416.9
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-25",
+   "mandante": "Ponte Preta",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1440.7,
+   "eloVisitante": 1454.5
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-25",
+   "mandante": "Cruzeiro",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1559.1,
+   "eloVisitante": 1465.8
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-26",
+   "mandante": "São Caetano",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1502.0,
+   "eloVisitante": 1498.4
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-26",
+   "mandante": "Paraná",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1486.6,
+   "eloVisitante": 1439.9
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-26",
+   "mandante": "Goiás",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1496.8,
+   "eloVisitante": 1474.6
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-26",
+   "mandante": "Criciúma",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1466.1,
+   "eloVisitante": 1432.0
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-26",
+   "mandante": "Corinthians",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1460.1,
+   "eloVisitante": 1438.0
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-26",
+   "mandante": "Paysandu",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1474.0,
+   "eloVisitante": 1512.1
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-26",
+   "mandante": "Flamengo",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1454.9,
+   "eloVisitante": 1422.5
+  },
+  {
+   "rodada": 39,
+   "data": "2003-10-26",
+   "mandante": "Internacional",
+   "visitante": "Juventude",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1487.0,
+   "eloVisitante": 1434.5
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-01",
+   "mandante": "Guarani",
+   "visitante": "Bahia",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1468.2,
+   "eloVisitante": 1419.5
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-01",
+   "mandante": "Athletico-PR",
+   "visitante": "São Caetano",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1445.2,
+   "eloVisitante": 1495.0
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-01",
+   "mandante": "Grêmio",
+   "visitante": "Paraná",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1419.0,
+   "eloVisitante": 1484.5
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-01",
+   "mandante": "Fluminense",
+   "visitante": "Ponte Preta",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1418.5,
+   "eloVisitante": 1439.4
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-01",
+   "mandante": "Atlético-MG",
+   "visitante": "Criciúma",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1507.6,
+   "eloVisitante": 1464.2
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-02",
+   "mandante": "Santos",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1549.0,
+   "eloVisitante": 1452.8
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-02",
+   "mandante": "Juventude",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1436.7,
+   "eloVisitante": 1458.4
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-02",
+   "mandante": "Fortaleza",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1433.9,
+   "eloVisitante": 1561.9
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-02",
+   "mandante": "Figueirense",
+   "visitante": "Paysandu",
+   "golsMandante": 6,
+   "golsVisitante": 0,
+   "eloMandante": 1463.1,
+   "eloVisitante": 1478.5
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-02",
+   "mandante": "Vitória",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 4,
+   "eloMandante": 1455.8,
+   "eloVisitante": 1503.2
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-02",
+   "mandante": "Vasco",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1442.0,
+   "eloVisitante": 1484.8
+  },
+  {
+   "rodada": 40,
+   "data": "2003-11-02",
+   "mandante": "São Paulo",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1505.4,
+   "eloVisitante": 1493.4
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-05",
+   "mandante": "Paraná",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1493.4,
+   "eloVisitante": 1472.0
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-05",
+   "mandante": "Internacional",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1491.1,
+   "eloVisitante": 1429.0
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-05",
+   "mandante": "Juventude",
+   "visitante": "Criciúma",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1435.6,
+   "eloVisitante": 1466.3
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-05",
+   "mandante": "Paysandu",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1469.6,
+   "eloVisitante": 1435.7
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-05",
+   "mandante": "São Paulo",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1509.2,
+   "eloVisitante": 1417.3
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-05",
+   "mandante": "Coritiba",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1489.6,
+   "eloVisitante": 1448.8
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-05",
+   "mandante": "Santos",
+   "visitante": "Vitória",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1553.0,
+   "eloVisitante": 1449.6
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-05",
+   "mandante": "Cruzeiro",
+   "visitante": "Grêmio",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1566.8,
+   "eloVisitante": 1410.1
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-06",
+   "mandante": "Bahia",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1416.2,
+   "eloVisitante": 1440.6
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-06",
+   "mandante": "Goiás",
+   "visitante": "Athletico-PR",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1509.4,
+   "eloVisitante": 1449.9
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-06",
+   "mandante": "Flamengo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1459.6,
+   "eloVisitante": 1505.5
+  },
+  {
+   "rodada": 41,
+   "data": "2003-11-06",
+   "mandante": "Guarani",
+   "visitante": "São Caetano",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1471.5,
+   "eloVisitante": 1490.3
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-08",
+   "mandante": "Fluminense",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1414.6,
+   "eloVisitante": 1493.0
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-08",
+   "mandante": "Grêmio",
+   "visitante": "Paysandu",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1406.5,
+   "eloVisitante": 1462.2
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-08",
+   "mandante": "Criciúma",
+   "visitante": "Paraná",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1459.6,
+   "eloVisitante": 1491.6
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-09",
+   "mandante": "Ponte Preta",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 4,
+   "eloMandante": 1436.3,
+   "eloVisitante": 1556.9
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-09",
+   "mandante": "Vasco",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1443.1,
+   "eloVisitante": 1570.4
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-09",
+   "mandante": "Fortaleza",
+   "visitante": "Flamengo",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1431.3,
+   "eloVisitante": 1464.3
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-09",
+   "mandante": "Athletico-PR",
+   "visitante": "São Paulo",
+   "golsMandante": 4,
+   "golsVisitante": 3,
+   "eloMandante": 1444.4,
+   "eloVisitante": 1511.9
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-09",
+   "mandante": "São Caetano",
+   "visitante": "Bahia",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1496.9,
+   "eloVisitante": 1420.6
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-09",
+   "mandante": "Figueirense",
+   "visitante": "Juventude",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1473.8,
+   "eloVisitante": 1442.2
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-09",
+   "mandante": "Vitória",
+   "visitante": "Guarani",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1445.7,
+   "eloVisitante": 1464.8
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-09",
+   "mandante": "Corinthians",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1445.4,
+   "eloVisitante": 1515.0
+  },
+  {
+   "rodada": 42,
+   "data": "2003-11-09",
+   "mandante": "Atlético-MG",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1500.8,
+   "eloVisitante": 1488.7
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-22",
+   "mandante": "Figueirense",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1477.3,
+   "eloVisitante": 1495.8
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-22",
+   "mandante": "Atlético-MG",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1493.7,
+   "eloVisitante": 1439.1
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-22",
+   "mandante": "Coritiba",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1487.8,
+   "eloVisitante": 1431.2
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-22",
+   "mandante": "Grêmio",
+   "visitante": "Vasco",
+   "golsMandante": 4,
+   "golsVisitante": 3,
+   "eloMandante": 1413.7,
+   "eloVisitante": 1438.1
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-22",
+   "mandante": "Flamengo",
+   "visitante": "Criciúma",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1456.5,
+   "eloVisitante": 1453.2
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-23",
+   "mandante": "Santos",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1562.0,
+   "eloVisitante": 1419.7
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-23",
+   "mandante": "Paraná",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1498.1,
+   "eloVisitante": 1575.4
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-23",
+   "mandante": "São Caetano",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1502.1,
+   "eloVisitante": 1507.4
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-23",
+   "mandante": "Bahia",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1415.4,
+   "eloVisitante": 1449.4
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-23",
+   "mandante": "São Paulo",
+   "visitante": "Vitória",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1507.0,
+   "eloVisitante": 1444.5
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-23",
+   "mandante": "Guarani",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1466.0,
+   "eloVisitante": 1452.9
+  },
+  {
+   "rodada": 43,
+   "data": "2003-11-23",
+   "mandante": "Paysandu",
+   "visitante": "Juventude",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1455.0,
+   "eloVisitante": 1438.7
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-29",
+   "mandante": "Vasco",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1433.8,
+   "eloVisitante": 1481.5
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-29",
+   "mandante": "Juventude",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1435.0,
+   "eloVisitante": 1498.5
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-29",
+   "mandante": "Athletico-PR",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1459.1,
+   "eloVisitante": 1458.9
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-29",
+   "mandante": "Fluminense",
+   "visitante": "São Caetano",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1416.4,
+   "eloVisitante": 1506.1
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-29",
+   "mandante": "Internacional",
+   "visitante": "Flamengo",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1491.6,
+   "eloVisitante": 1460.4
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-30",
+   "mandante": "Goiás",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1503.4,
+   "eloVisitante": 1565.3
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-30",
+   "mandante": "Fortaleza",
+   "visitante": "Paraná",
+   "golsMandante": 5,
+   "golsVisitante": 3,
+   "eloMandante": 1434.3,
+   "eloVisitante": 1489.4
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-30",
+   "mandante": "Criciúma",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1449.2,
+   "eloVisitante": 1418.0
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-30",
+   "mandante": "Vitória",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1439.8,
+   "eloVisitante": 1485.6
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-30",
+   "mandante": "Ponte Preta",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1433.5,
+   "eloVisitante": 1511.6
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-30",
+   "mandante": "Corinthians",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1460.1,
+   "eloVisitante": 1405.8
+  },
+  {
+   "rodada": 44,
+   "data": "2003-11-30",
+   "mandante": "Cruzeiro",
+   "visitante": "Paysandu",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1584.1,
+   "eloVisitante": 1458.7
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-06",
+   "mandante": "Vitória",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1444.4,
+   "eloVisitante": 1493.6
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-06",
+   "mandante": "Goiás",
+   "visitante": "Figueirense",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1512.0,
+   "eloVisitante": 1476.9
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-06",
+   "mandante": "Athletico-PR",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1465.0,
+   "eloVisitante": 1438.5
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-06",
+   "mandante": "Corinthians",
+   "visitante": "Paraná",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1452.4,
+   "eloVisitante": 1482.2
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-07",
+   "mandante": "Cruzeiro",
+   "visitante": "Fluminense",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1586.4,
+   "eloVisitante": 1421.8
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-07",
+   "mandante": "Guarani",
+   "visitante": "Paysandu",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1452.9,
+   "eloVisitante": 1456.3
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-07",
+   "mandante": "Santos",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1556.7,
+   "eloVisitante": 1429.1
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-07",
+   "mandante": "Flamengo",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1455.1,
+   "eloVisitante": 1427.7
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-07",
+   "mandante": "Criciúma",
+   "visitante": "Bahia",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1438.2,
+   "eloVisitante": 1413.5
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-07",
+   "mandante": "Fortaleza",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1441.5,
+   "eloVisitante": 1480.9
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-07",
+   "mandante": "Internacional",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1496.9,
+   "eloVisitante": 1517.4
+  },
+  {
+   "rodada": 45,
+   "data": "2003-12-07",
+   "mandante": "Juventude",
+   "visitante": "São Caetano",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1439.9,
+   "eloVisitante": 1500.8
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-13",
+   "mandante": "Paraná",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1483.3,
+   "eloVisitante": 1438.2
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-13",
+   "mandante": "Coritiba",
+   "visitante": "Criciúma",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1481.8,
+   "eloVisitante": 1441.8
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-13",
+   "mandante": "Atlético-MG",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1499.8,
+   "eloVisitante": 1499.0
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-13",
+   "mandante": "Figueirense",
+   "visitante": "Guarani",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1489.9,
+   "eloVisitante": 1457.0
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-13",
+   "mandante": "São Caetano",
+   "visitante": "Internacional",
+   "golsMandante": 5,
+   "golsVisitante": 0,
+   "eloMandante": 1495.9,
+   "eloVisitante": 1495.7
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-14",
+   "mandante": "Grêmio",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1432.2,
+   "eloVisitante": 1451.3
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-14",
+   "mandante": "Ponte Preta",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1429.6,
+   "eloVisitante": 1440.6
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-14",
+   "mandante": "Bahia",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 7,
+   "eloMandante": 1409.9,
+   "eloVisitante": 1589.9
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-14",
+   "mandante": "Fluminense",
+   "visitante": "Juventude",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1418.3,
+   "eloVisitante": 1444.8
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-14",
+   "mandante": "Paysandu",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1452.3,
+   "eloVisitante": 1463.2
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-14",
+   "mandante": "Vasco",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1440.4,
+   "eloVisitante": 1553.6
+  },
+  {
+   "rodada": 46,
+   "data": "2003-12-14",
+   "mandante": "São Paulo",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1518.6,
+   "eloVisitante": 1453.2
+  }
+ ]
 }

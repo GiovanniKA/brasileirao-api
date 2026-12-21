@@ -2,34 +2,39 @@
 
 API de leitura com o que o projeto de estatística do Brasileirão produz: classificação, chance de título e de rebaixamento rodada a rodada e avaliação do modelo contra o mercado de apostas. Python, FastAPI e Docker.
 
-| Rota | O que devolve |
+| Rota (prefixo `/v1`) | O que devolve |
 |---|---|
-| `GET /saude` | estado do serviço e temporadas disponíveis |
+| `GET /saude` | estado, versão e temporadas disponíveis (sem prefixo) |
 | `GET /temporadas` | temporadas, campeão e fonte |
 | `GET /temporadas/{ano}/tabela?primeiros=N` | classificação final |
-| `GET /temporadas/{ano}/chances?clube=&tipo=&rodada=` | chance em % por rodada, ou o valor de uma rodada |
-| `GET /temporadas/{ano}/avaliacao?versao=` | perda logarítmica, Brier e acerto do favorito |
+| `GET /temporadas/{ano}/rodadas/{n}` | classificação depois da rodada n, de 2003 a 2026 |
+| `GET /temporadas/{ano}/jogos?clube=&rodada=&limite=&inicio=` | placares e Elo antes do jogo, paginados |
+| `GET /temporadas/{ano}/chances?clube=&tipo=&rodada=` | chance em % por rodada (só 2026) |
+| `GET /temporadas/{ano}/avaliacao?versao=` | perda logarítmica, Brier e acerto do favorito (só 2026) |
+| `GET /clubes` e `GET /clubes/{nome}` | títulos e posição, pontos e Elo final em cada temporada |
 
 ```bash
-curl "localhost:8000/temporadas/2026/chances?clube=Palmeiras&rodada=21"
+curl "localhost:8000/v1/temporadas/2026/chances?clube=Palmeiras&rodada=21"
 # [{"clube":"Palmeiras","tipo":"titulo","rodada":21,"chance":80.2}]
 ```
 
-A documentação interativa fica em `/docs`. Os erros vêm em português, com o código HTTP certo.
+A documentação interativa fica em `/docs`. Os erros vêm em português, no formato `{"detalhe": "..."}`, com o código HTTP certo. As rotas sem `/v1` seguem funcionando, mas estão obsoletas.
+
+Respostas têm `ETag` (o `If-None-Match` devolve 304), cabeçalhos de segurança e `X-Request-Id`, e cada pedido é registrado no log. O limite padrão é de 120 pedidos por minuto por IP; mude com `BRASILEIRAO_LIMITE_POR_MINUTO` (0 desliga). O contador fica na memória de um processo.
 
 ## Rodar e testar
 
 ```bash
 pip install -r requirements.txt && uvicorn app.main:app --reload
 docker build -t brasileirao-api . && docker run -p 8000:8000 brasileirao-api
-pip install -r requirements-dev.txt && python -m unittest discover -s tests -t .
+pip install -r requirements-dev.txt && coverage run -m unittest discover -s tests -t . && coverage report --include='app/*'
 ```
 
 A pasta de dados troca com `BRASILEIRAO_DADOS`. A cada envio, o GitHub roda os testes, constrói a imagem, consulta `/saude` no contêiner e roda a [vistoria-publica](https://github.com/GiovanniKA/vistoria-publica).
 
 ## Dados
 
-O formato dos arquivos está em [docs/contrato-dados.md](docs/contrato-dados.md). A tabela final vai de 2003 a 2026, e chances e avaliação do modelo existem só em 2026. As outras temporadas saem de `scripts/gerar_temporadas.py`.
+O formato dos arquivos está em [docs/contrato-dados.md](docs/contrato-dados.md). Tabela final e jogos vão de 2003 a 2026, e chances e avaliação do modelo existem só em 2026. A API recusa subir se um arquivo fugir do contrato.
 
 ## Licença
 

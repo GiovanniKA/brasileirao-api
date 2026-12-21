@@ -188,5 +188,3807 @@
   "descricao": "Não calculado para esta temporada.",
   "series": []
  },
- "avaliacaoModelo": []
+ "avaliacaoModelo": [],
+ "jogos": [
+  {
+   "rodada": 1,
+   "data": "2008-05-10",
+   "mandante": "Náutico",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1494.5,
+   "eloVisitante": 1483.4
+  },
+  {
+   "rodada": 1,
+   "data": "2008-05-10",
+   "mandante": "São Paulo",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1587.6,
+   "eloVisitante": 1528.5
+  },
+  {
+   "rodada": 1,
+   "data": "2008-05-10",
+   "mandante": "Vitória",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1419.8,
+   "eloVisitante": 1521.9
+  },
+  {
+   "rodada": 1,
+   "data": "2008-05-11",
+   "mandante": "Coritiba",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1460.5,
+   "eloVisitante": 1543.1
+  },
+  {
+   "rodada": 1,
+   "data": "2008-05-11",
+   "mandante": "Internacional",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1550.0,
+   "eloVisitante": 1507.0
+  },
+  {
+   "rodada": 1,
+   "data": "2008-05-11",
+   "mandante": "Botafogo",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1512.8,
+   "eloVisitante": 1485.6
+  },
+  {
+   "rodada": 1,
+   "data": "2008-05-11",
+   "mandante": "Ipatinga",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1480.2,
+   "eloVisitante": 1508.5
+  },
+  {
+   "rodada": 1,
+   "data": "2008-05-11",
+   "mandante": "Portuguesa",
+   "visitante": "Figueirense",
+   "golsMandante": 5,
+   "golsVisitante": 5,
+   "eloMandante": 1474.1,
+   "eloVisitante": 1506.3
+  },
+  {
+   "rodada": 1,
+   "data": "2008-05-11",
+   "mandante": "Atlético-MG",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1510.5,
+   "eloVisitante": 1540.2
+  },
+  {
+   "rodada": 1,
+   "data": "2008-05-11",
+   "mandante": "Flamengo",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1537.8,
+   "eloVisitante": 1521.3
+  },
+  {
+   "rodada": 2,
+   "data": "2008-05-17",
+   "mandante": "Cruzeiro",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1529.9,
+   "eloVisitante": 1518.2
+  },
+  {
+   "rodada": 2,
+   "data": "2008-05-17",
+   "mandante": "Sport",
+   "visitante": "Vitória",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1480.2,
+   "eloVisitante": 1411.7
+  },
+  {
+   "rodada": 2,
+   "data": "2008-05-17",
+   "mandante": "Vasco",
+   "visitante": "Portuguesa",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1503.6,
+   "eloVisitante": 1473.1
+  },
+  {
+   "rodada": 2,
+   "data": "2008-05-18",
+   "mandante": "Grêmio",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1536.2,
+   "eloVisitante": 1543.4
+  },
+  {
+   "rodada": 2,
+   "data": "2008-05-18",
+   "mandante": "Athletico-PR",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1515.0,
+   "eloVisitante": 1579.9
+  },
+  {
+   "rodada": 2,
+   "data": "2008-05-18",
+   "mandante": "Fluminense",
+   "visitante": "Náutico",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1541.3,
+   "eloVisitante": 1498.3
+  },
+  {
+   "rodada": 2,
+   "data": "2008-05-18",
+   "mandante": "Goiás",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1479.6,
+   "eloVisitante": 1509.4
+  },
+  {
+   "rodada": 2,
+   "data": "2008-05-18",
+   "mandante": "Figueirense",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1507.3,
+   "eloVisitante": 1468.4
+  },
+  {
+   "rodada": 2,
+   "data": "2008-05-18",
+   "mandante": "Palmeiras",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1535.2,
+   "eloVisitante": 1553.4
+  },
+  {
+   "rodada": 2,
+   "data": "2008-05-18",
+   "mandante": "Santos",
+   "visitante": "Ipatinga",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1515.7,
+   "eloVisitante": 1473.7
+  },
+  {
+   "rodada": 3,
+   "data": "2008-05-24",
+   "mandante": "Grêmio",
+   "visitante": "Náutico",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1534.9,
+   "eloVisitante": 1509.6
+  },
+  {
+   "rodada": 3,
+   "data": "2008-05-24",
+   "mandante": "Flamengo",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1544.8,
+   "eloVisitante": 1549.1
+  },
+  {
+   "rodada": 3,
+   "data": "2008-05-24",
+   "mandante": "Vitória",
+   "visitante": "Figueirense",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1414.1,
+   "eloVisitante": 1510.7
+  },
+  {
+   "rodada": 3,
+   "data": "2008-05-25",
+   "mandante": "Cruzeiro",
+   "visitante": "Santos",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1533.7,
+   "eloVisitante": 1522.1
+  },
+  {
+   "rodada": 3,
+   "data": "2008-05-25",
+   "mandante": "São Paulo",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1580.4,
+   "eloVisitante": 1464.9
+  },
+  {
+   "rodada": 3,
+   "data": "2008-05-25",
+   "mandante": "Sport",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1477.8,
+   "eloVisitante": 1530.0
+  },
+  {
+   "rodada": 3,
+   "data": "2008-05-25",
+   "mandante": "Goiás",
+   "visitante": "Ipatinga",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1478.6,
+   "eloVisitante": 1467.3
+  },
+  {
+   "rodada": 3,
+   "data": "2008-05-25",
+   "mandante": "Athletico-PR",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1514.5,
+   "eloVisitante": 1510.5
+  },
+  {
+   "rodada": 3,
+   "data": "2008-05-25",
+   "mandante": "Portuguesa",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1467.8,
+   "eloVisitante": 1539.5
+  },
+  {
+   "rodada": 3,
+   "data": "2008-05-25",
+   "mandante": "Botafogo",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1514.4,
+   "eloVisitante": 1509.0
+  },
+  {
+   "rodada": 4,
+   "data": "2008-05-31",
+   "mandante": "Vasco",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1510.5,
+   "eloVisitante": 1540.3
+  },
+  {
+   "rodada": 4,
+   "data": "2008-05-31",
+   "mandante": "Internacional",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1545.1,
+   "eloVisitante": 1482.6
+  },
+  {
+   "rodada": 4,
+   "data": "2008-05-31",
+   "mandante": "Figueirense",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1500.5,
+   "eloVisitante": 1476.9
+  },
+  {
+   "rodada": 4,
+   "data": "2008-06-01",
+   "mandante": "Santos",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1515.0,
+   "eloVisitante": 1577.4
+  },
+  {
+   "rodada": 4,
+   "data": "2008-06-01",
+   "mandante": "Coritiba",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1467.9,
+   "eloVisitante": 1540.8
+  },
+  {
+   "rodada": 4,
+   "data": "2008-06-01",
+   "mandante": "Náutico",
+   "visitante": "Botafogo",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1504.2,
+   "eloVisitante": 1512.8
+  },
+  {
+   "rodada": 4,
+   "data": "2008-06-01",
+   "mandante": "Ipatinga",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1469.0,
+   "eloVisitante": 1424.3
+  },
+  {
+   "rodada": 4,
+   "data": "2008-06-01",
+   "mandante": "Palmeiras",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1539.9,
+   "eloVisitante": 1513.0
+  },
+  {
+   "rodada": 4,
+   "data": "2008-06-01",
+   "mandante": "Atlético-MG",
+   "visitante": "Portuguesa",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1512.0,
+   "eloVisitante": 1467.4
+  },
+  {
+   "rodada": 4,
+   "data": "2008-06-01",
+   "mandante": "Fluminense",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1525.2,
+   "eloVisitante": 1548.8
+  },
+  {
+   "rodada": 5,
+   "data": "2008-06-07",
+   "mandante": "São Paulo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 5,
+   "golsVisitante": 1,
+   "eloMandante": 1578.0,
+   "eloVisitante": 1517.0
+  },
+  {
+   "rodada": 5,
+   "data": "2008-06-07",
+   "mandante": "Flamengo",
+   "visitante": "Figueirense",
+   "golsMandante": 5,
+   "golsVisitante": 0,
+   "eloMandante": 1555.4,
+   "eloVisitante": 1498.7
+  },
+  {
+   "rodada": 5,
+   "data": "2008-06-07",
+   "mandante": "Ipatinga",
+   "visitante": "Náutico",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1474.0,
+   "eloVisitante": 1511.3
+  },
+  {
+   "rodada": 5,
+   "data": "2008-06-08",
+   "mandante": "Portuguesa",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1462.4,
+   "eloVisitante": 1542.8
+  },
+  {
+   "rodada": 5,
+   "data": "2008-06-08",
+   "mandante": "Grêmio",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1535.9,
+   "eloVisitante": 1518.6
+  },
+  {
+   "rodada": 5,
+   "data": "2008-06-08",
+   "mandante": "Sport",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1484.9,
+   "eloVisitante": 1543.5
+  },
+  {
+   "rodada": 5,
+   "data": "2008-06-08",
+   "mandante": "Athletico-PR",
+   "visitante": "Goiás",
+   "golsMandante": 5,
+   "golsVisitante": 0,
+   "eloMandante": 1509.4,
+   "eloVisitante": 1478.7
+  },
+  {
+   "rodada": 5,
+   "data": "2008-06-08",
+   "mandante": "Botafogo",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1505.7,
+   "eloVisitante": 1467.5
+  },
+  {
+   "rodada": 5,
+   "data": "2008-06-08",
+   "mandante": "Cruzeiro",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1541.2,
+   "eloVisitante": 1514.9
+  },
+  {
+   "rodada": 5,
+   "data": "2008-06-08",
+   "mandante": "Vitória",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1419.3,
+   "eloVisitante": 1514.4
+  },
+  {
+   "rodada": 6,
+   "data": "2008-06-12",
+   "mandante": "Fluminense",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1514.9,
+   "eloVisitante": 1509.0
+  },
+  {
+   "rodada": 6,
+   "data": "2008-06-12",
+   "mandante": "Palmeiras",
+   "visitante": "Cruzeiro",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1536.2,
+   "eloVisitante": 1544.8
+  },
+  {
+   "rodada": 6,
+   "data": "2008-06-12",
+   "mandante": "Atlético-MG",
+   "visitante": "Ipatinga",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1511.2,
+   "eloVisitante": 1473.1
+  },
+  {
+   "rodada": 6,
+   "data": "2008-06-14",
+   "mandante": "Flamengo",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 4,
+   "eloMandante": 1561.8,
+   "eloVisitante": 1583.8
+  },
+  {
+   "rodada": 6,
+   "data": "2008-06-14",
+   "mandante": "Internacional",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1535.0,
+   "eloVisitante": 1509.1
+  },
+  {
+   "rodada": 6,
+   "data": "2008-06-14",
+   "mandante": "Figueirense",
+   "visitante": "Sport",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1492.3,
+   "eloVisitante": 1492.2
+  },
+  {
+   "rodada": 6,
+   "data": "2008-06-14",
+   "mandante": "Portuguesa",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1470.2,
+   "eloVisitante": 1516.5
+  },
+  {
+   "rodada": 6,
+   "data": "2008-06-14",
+   "mandante": "Coritiba",
+   "visitante": "Vitória",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1464.1,
+   "eloVisitante": 1424.7
+  },
+  {
+   "rodada": 6,
+   "data": "2008-06-14",
+   "mandante": "Náutico",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1512.3,
+   "eloVisitante": 1511.3
+  },
+  {
+   "rodada": 6,
+   "data": "2008-06-14",
+   "mandante": "Goiás",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1471.7,
+   "eloVisitante": 1539.6
+  },
+  {
+   "rodada": 7,
+   "data": "2008-06-21",
+   "mandante": "Botafogo",
+   "visitante": "Portuguesa",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1505.5,
+   "eloVisitante": 1474.8
+  },
+  {
+   "rodada": 7,
+   "data": "2008-06-21",
+   "mandante": "São Paulo",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1593.7,
+   "eloVisitante": 1486.2
+  },
+  {
+   "rodada": 7,
+   "data": "2008-06-21",
+   "mandante": "Cruzeiro",
+   "visitante": "Figueirense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1537.6,
+   "eloVisitante": 1498.2
+  },
+  {
+   "rodada": 7,
+   "data": "2008-06-21",
+   "mandante": "Coritiba",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1462.1,
+   "eloVisitante": 1513.3
+  },
+  {
+   "rodada": 7,
+   "data": "2008-06-22",
+   "mandante": "Ipatinga",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1467.9,
+   "eloVisitante": 1551.9
+  },
+  {
+   "rodada": 7,
+   "data": "2008-06-22",
+   "mandante": "Vitória",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1426.8,
+   "eloVisitante": 1538.6
+  },
+  {
+   "rodada": 7,
+   "data": "2008-06-22",
+   "mandante": "Vasco",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1512.8,
+   "eloVisitante": 1543.3
+  },
+  {
+   "rodada": 7,
+   "data": "2008-06-22",
+   "mandante": "Grêmio",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1549.9,
+   "eloVisitante": 1511.8
+  },
+  {
+   "rodada": 7,
+   "data": "2008-06-22",
+   "mandante": "Santos",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 4,
+   "eloMandante": 1510.6,
+   "eloVisitante": 1461.3
+  },
+  {
+   "rodada": 7,
+   "data": "2008-06-22",
+   "mandante": "Náutico",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1510.8,
+   "eloVisitante": 1516.3
+  },
+  {
+   "rodada": 8,
+   "data": "2008-06-28",
+   "mandante": "Vasco",
+   "visitante": "Ipatinga",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1503.1,
+   "eloVisitante": 1459.4
+  },
+  {
+   "rodada": 8,
+   "data": "2008-06-28",
+   "mandante": "Vitória",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1432.5,
+   "eloVisitante": 1475.6
+  },
+  {
+   "rodada": 8,
+   "data": "2008-06-28",
+   "mandante": "Portuguesa",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1482.2,
+   "eloVisitante": 1496.3
+  },
+  {
+   "rodada": 8,
+   "data": "2008-06-29",
+   "mandante": "Cruzeiro",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1543.6,
+   "eloVisitante": 1596.3
+  },
+  {
+   "rodada": 8,
+   "data": "2008-06-29",
+   "mandante": "Figueirense",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1492.3,
+   "eloVisitante": 1512.3
+  },
+  {
+   "rodada": 8,
+   "data": "2008-06-29",
+   "mandante": "Sport",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1483.7,
+   "eloVisitante": 1560.4
+  },
+  {
+   "rodada": 8,
+   "data": "2008-06-29",
+   "mandante": "Athletico-PR",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1505.8,
+   "eloVisitante": 1466.8
+  },
+  {
+   "rodada": 8,
+   "data": "2008-06-29",
+   "mandante": "Grêmio",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1555.9,
+   "eloVisitante": 1532.9
+  },
+  {
+   "rodada": 8,
+   "data": "2008-06-29",
+   "mandante": "Fluminense",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1508.6,
+   "eloVisitante": 1498.1
+  },
+  {
+   "rodada": 8,
+   "data": "2008-06-29",
+   "mandante": "Palmeiras",
+   "visitante": "Náutico",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1553.1,
+   "eloVisitante": 1514.8
+  },
+  {
+   "rodada": 9,
+   "data": "2008-07-05",
+   "mandante": "Sport",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1477.9,
+   "eloVisitante": 1542.9
+  },
+  {
+   "rodada": 9,
+   "data": "2008-07-05",
+   "mandante": "Athletico-PR",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1503.8,
+   "eloVisitante": 1497.6
+  },
+  {
+   "rodada": 9,
+   "data": "2008-07-05",
+   "mandante": "Flamengo",
+   "visitante": "Náutico",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1566.1,
+   "eloVisitante": 1509.7
+  },
+  {
+   "rodada": 9,
+   "data": "2008-07-06",
+   "mandante": "Figueirense",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1491.1,
+   "eloVisitante": 1508.1
+  },
+  {
+   "rodada": 9,
+   "data": "2008-07-06",
+   "mandante": "Portuguesa",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1480.9,
+   "eloVisitante": 1440.5
+  },
+  {
+   "rodada": 9,
+   "data": "2008-07-06",
+   "mandante": "Atlético-MG",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1513.4,
+   "eloVisitante": 1558.2
+  },
+  {
+   "rodada": 9,
+   "data": "2008-07-06",
+   "mandante": "Internacional",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1534.7,
+   "eloVisitante": 1468.8
+  },
+  {
+   "rodada": 9,
+   "data": "2008-07-06",
+   "mandante": "Botafogo",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1499.8,
+   "eloVisitante": 1554.1
+  },
+  {
+   "rodada": 9,
+   "data": "2008-07-06",
+   "mandante": "São Paulo",
+   "visitante": "Ipatinga",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1597.0,
+   "eloVisitante": 1454.4
+  },
+  {
+   "rodada": 9,
+   "data": "2008-07-06",
+   "mandante": "Goiás",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1467.5,
+   "eloVisitante": 1507.0
+  },
+  {
+   "rodada": 11,
+   "data": "2008-07-06",
+   "mandante": "São Paulo",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1588.4,
+   "eloVisitante": 1556.7
+  },
+  {
+   "rodada": 11,
+   "data": "2008-07-06",
+   "mandante": "Cruzeiro",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1538.2,
+   "eloVisitante": 1512.0
+  },
+  {
+   "rodada": 11,
+   "data": "2008-07-06",
+   "mandante": "Athletico-PR",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1500.6,
+   "eloVisitante": 1543.1
+  },
+  {
+   "rodada": 11,
+   "data": "2008-07-06",
+   "mandante": "Santos",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1493.0,
+   "eloVisitante": 1498.4
+  },
+  {
+   "rodada": 11,
+   "data": "2008-07-06",
+   "mandante": "Ipatinga",
+   "visitante": "Figueirense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1457.4,
+   "eloVisitante": 1497.6
+  },
+  {
+   "rodada": 11,
+   "data": "2008-07-06",
+   "mandante": "Grêmio",
+   "visitante": "Portuguesa",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1547.6,
+   "eloVisitante": 1465.7
+  },
+  {
+   "rodada": 11,
+   "data": "2008-07-06",
+   "mandante": "Náutico",
+   "visitante": "Sport",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1509.4,
+   "eloVisitante": 1476.0
+  },
+  {
+   "rodada": 11,
+   "data": "2008-07-06",
+   "mandante": "Flamengo",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1572.3,
+   "eloVisitante": 1510.8
+  },
+  {
+   "rodada": 10,
+   "data": "2008-07-09",
+   "mandante": "Internacional",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1540.1,
+   "eloVisitante": 1472.1
+  },
+  {
+   "rodada": 10,
+   "data": "2008-07-09",
+   "mandante": "Coritiba",
+   "visitante": "Portuguesa",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1463.5,
+   "eloVisitante": 1473.4
+  },
+  {
+   "rodada": 10,
+   "data": "2008-07-09",
+   "mandante": "Fluminense",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1502.4,
+   "eloVisitante": 1507.7
+  },
+  {
+   "rodada": 10,
+   "data": "2008-07-09",
+   "mandante": "Vitória",
+   "visitante": "Botafogo",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1448.0,
+   "eloVisitante": 1506.9
+  },
+  {
+   "rodada": 10,
+   "data": "2008-07-09",
+   "mandante": "Atlético-MG",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1512.6,
+   "eloVisitante": 1571.7
+  },
+  {
+   "rodada": 10,
+   "data": "2008-07-09",
+   "mandante": "Santos",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1493.7,
+   "eloVisitante": 1546.9
+  },
+  {
+   "rodada": 10,
+   "data": "2008-07-09",
+   "mandante": "Náutico",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1504.1,
+   "eloVisitante": 1593.7
+  },
+  {
+   "rodada": 10,
+   "data": "2008-07-10",
+   "mandante": "Palmeiras",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1559.0,
+   "eloVisitante": 1495.3
+  },
+  {
+   "rodada": 10,
+   "data": "2008-07-10",
+   "mandante": "Ipatinga",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1457.7,
+   "eloVisitante": 1538.0
+  },
+  {
+   "rodada": 10,
+   "data": "2008-07-10",
+   "mandante": "Vasco",
+   "visitante": "Sport",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1503.9,
+   "eloVisitante": 1482.9
+  },
+  {
+   "rodada": 11,
+   "data": "2008-07-12",
+   "mandante": "Fluminense",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1509.5,
+   "eloVisitante": 1456.5
+  },
+  {
+   "rodada": 11,
+   "data": "2008-07-12",
+   "mandante": "Goiás",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1469.1,
+   "eloVisitante": 1471.2
+  },
+  {
+   "rodada": 12,
+   "data": "2008-07-16",
+   "mandante": "Sport",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1487.1,
+   "eloVisitante": 1550.5
+  },
+  {
+   "rodada": 12,
+   "data": "2008-07-16",
+   "mandante": "Botafogo",
+   "visitante": "Ipatinga",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1499.8,
+   "eloVisitante": 1451.1
+  },
+  {
+   "rodada": 12,
+   "data": "2008-07-16",
+   "mandante": "Figueirense",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1504.0,
+   "eloVisitante": 1491.6
+  },
+  {
+   "rodada": 12,
+   "data": "2008-07-16",
+   "mandante": "Portuguesa",
+   "visitante": "Náutico",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1462.8,
+   "eloVisitante": 1498.3
+  },
+  {
+   "rodada": 12,
+   "data": "2008-07-16",
+   "mandante": "Cruzeiro",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1541.8,
+   "eloVisitante": 1499.7
+  },
+  {
+   "rodada": 12,
+   "data": "2008-07-16",
+   "mandante": "Palmeiras",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1553.1,
+   "eloVisitante": 1512.7
+  },
+  {
+   "rodada": 12,
+   "data": "2008-07-16",
+   "mandante": "Vitória",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1453.3,
+   "eloVisitante": 1591.9
+  },
+  {
+   "rodada": 12,
+   "data": "2008-07-17",
+   "mandante": "Vasco",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1506.1,
+   "eloVisitante": 1467.6
+  },
+  {
+   "rodada": 12,
+   "data": "2008-07-17",
+   "mandante": "Internacional",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1544.0,
+   "eloVisitante": 1508.4
+  },
+  {
+   "rodada": 12,
+   "data": "2008-07-17",
+   "mandante": "Coritiba",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1472.6,
+   "eloVisitante": 1577.0
+  },
+  {
+   "rodada": 14,
+   "data": "2008-07-17",
+   "mandante": "Palmeiras",
+   "visitante": "Santos",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1552.9,
+   "eloVisitante": 1488.9
+  },
+  {
+   "rodada": 14,
+   "data": "2008-07-17",
+   "mandante": "Figueirense",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 7,
+   "eloMandante": 1506.6,
+   "eloVisitante": 1554.9
+  },
+  {
+   "rodada": 14,
+   "data": "2008-07-17",
+   "mandante": "Sport",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1482.6,
+   "eloVisitante": 1502.5
+  },
+  {
+   "rodada": 13,
+   "data": "2008-07-19",
+   "mandante": "Ipatinga",
+   "visitante": "Portuguesa",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1444.9,
+   "eloVisitante": 1467.3
+  },
+  {
+   "rodada": 13,
+   "data": "2008-07-19",
+   "mandante": "Fluminense",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1507.6,
+   "eloVisitante": 1510.6
+  },
+  {
+   "rodada": 13,
+   "data": "2008-07-19",
+   "mandante": "Grêmio",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1551.0,
+   "eloVisitante": 1545.2
+  },
+  {
+   "rodada": 13,
+   "data": "2008-07-20",
+   "mandante": "Athletico-PR",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1496.4,
+   "eloVisitante": 1504.1
+  },
+  {
+   "rodada": 13,
+   "data": "2008-07-20",
+   "mandante": "Goiás",
+   "visitante": "Palmeiras",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1469.6,
+   "eloVisitante": 1558.2
+  },
+  {
+   "rodada": 13,
+   "data": "2008-07-20",
+   "mandante": "Santos",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1485.0,
+   "eloVisitante": 1486.6
+  },
+  {
+   "rodada": 13,
+   "data": "2008-07-20",
+   "mandante": "Náutico",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1493.8,
+   "eloVisitante": 1547.4
+  },
+  {
+   "rodada": 13,
+   "data": "2008-07-20",
+   "mandante": "Flamengo",
+   "visitante": "Vitória",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1571.4,
+   "eloVisitante": 1446.1
+  },
+  {
+   "rodada": 13,
+   "data": "2008-07-20",
+   "mandante": "São Paulo",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1599.1,
+   "eloVisitante": 1506.0
+  },
+  {
+   "rodada": 13,
+   "data": "2008-07-20",
+   "mandante": "Atlético-MG",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1505.0,
+   "eloVisitante": 1478.2
+  },
+  {
+   "rodada": 14,
+   "data": "2008-07-23",
+   "mandante": "Coritiba",
+   "visitante": "Ipatinga",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1474.6,
+   "eloVisitante": 1452.4
+  },
+  {
+   "rodada": 14,
+   "data": "2008-07-23",
+   "mandante": "Cruzeiro",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1541.3,
+   "eloVisitante": 1475.0
+  },
+  {
+   "rodada": 14,
+   "data": "2008-07-23",
+   "mandante": "Vitória",
+   "visitante": "Náutico",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1454.6,
+   "eloVisitante": 1493.1
+  },
+  {
+   "rodada": 14,
+   "data": "2008-07-23",
+   "mandante": "Vasco",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1498.0,
+   "eloVisitante": 1511.6
+  },
+  {
+   "rodada": 14,
+   "data": "2008-07-23",
+   "mandante": "Internacional",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1548.1,
+   "eloVisitante": 1601.9
+  },
+  {
+   "rodada": 14,
+   "data": "2008-07-23",
+   "mandante": "Portuguesa",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1459.8,
+   "eloVisitante": 1562.9
+  },
+  {
+   "rodada": 14,
+   "data": "2008-07-23",
+   "mandante": "Botafogo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1503.3,
+   "eloVisitante": 1508.6
+  },
+  {
+   "rodada": 15,
+   "data": "2008-07-26",
+   "mandante": "Náutico",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1486.3,
+   "eloVisitante": 1478.3
+  },
+  {
+   "rodada": 15,
+   "data": "2008-07-26",
+   "mandante": "Ipatinga",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1448.8,
+   "eloVisitante": 1555.3
+  },
+  {
+   "rodada": 15,
+   "data": "2008-07-26",
+   "mandante": "Fluminense",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1512.9,
+   "eloVisitante": 1533.5
+  },
+  {
+   "rodada": 15,
+   "data": "2008-07-27",
+   "mandante": "Santos",
+   "visitante": "Vasco",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1484.3,
+   "eloVisitante": 1496.7
+  },
+  {
+   "rodada": 15,
+   "data": "2008-07-27",
+   "mandante": "Grêmio",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1568.1,
+   "eloVisitante": 1557.6
+  },
+  {
+   "rodada": 15,
+   "data": "2008-07-27",
+   "mandante": "Athletico-PR",
+   "visitante": "Figueirense",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1498.2,
+   "eloVisitante": 1493.4
+  },
+  {
+   "rodada": 15,
+   "data": "2008-07-27",
+   "mandante": "Goiás",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1482.8,
+   "eloVisitante": 1486.8
+  },
+  {
+   "rodada": 15,
+   "data": "2008-07-27",
+   "mandante": "Atlético-MG",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1501.0,
+   "eloVisitante": 1461.4
+  },
+  {
+   "rodada": 15,
+   "data": "2008-07-27",
+   "mandante": "Flamengo",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1562.8,
+   "eloVisitante": 1510.9
+  },
+  {
+   "rodada": 15,
+   "data": "2008-07-27",
+   "mandante": "São Paulo",
+   "visitante": "Portuguesa",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1594.7,
+   "eloVisitante": 1459.9
+  },
+  {
+   "rodada": 16,
+   "data": "2008-07-30",
+   "mandante": "Cruzeiro",
+   "visitante": "Náutico",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1543.4,
+   "eloVisitante": 1479.3
+  },
+  {
+   "rodada": 16,
+   "data": "2008-07-30",
+   "mandante": "Vitória",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1458.0,
+   "eloVisitante": 1496.7
+  },
+  {
+   "rodada": 16,
+   "data": "2008-07-30",
+   "mandante": "Portuguesa",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1456.5,
+   "eloVisitante": 1503.0
+  },
+  {
+   "rodada": 16,
+   "data": "2008-07-30",
+   "mandante": "Botafogo",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1513.1,
+   "eloVisitante": 1475.9
+  },
+  {
+   "rodada": 16,
+   "data": "2008-07-30",
+   "mandante": "Palmeiras",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1559.2,
+   "eloVisitante": 1560.6
+  },
+  {
+   "rodada": 16,
+   "data": "2008-07-30",
+   "mandante": "Figueirense",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1495.0,
+   "eloVisitante": 1598.1
+  },
+  {
+   "rodada": 16,
+   "data": "2008-07-30",
+   "mandante": "Internacional",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1549.7,
+   "eloVisitante": 1491.6
+  },
+  {
+   "rodada": 16,
+   "data": "2008-07-31",
+   "mandante": "Sport",
+   "visitante": "Ipatinga",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1493.7,
+   "eloVisitante": 1454.4
+  },
+  {
+   "rodada": 16,
+   "data": "2008-07-31",
+   "mandante": "Vasco",
+   "visitante": "Atlético-MG",
+   "golsMandante": 6,
+   "golsVisitante": 1,
+   "eloMandante": 1489.4,
+   "eloVisitante": 1504.4
+  },
+  {
+   "rodada": 16,
+   "data": "2008-07-31",
+   "mandante": "Coritiba",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1485.3,
+   "eloVisitante": 1566.5
+  },
+  {
+   "rodada": 17,
+   "data": "2008-08-02",
+   "mandante": "Goiás",
+   "visitante": "Portuguesa",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1470.8,
+   "eloVisitante": 1463.5
+  },
+  {
+   "rodada": 17,
+   "data": "2008-08-02",
+   "mandante": "Náutico",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1474.6,
+   "eloVisitante": 1495.0
+  },
+  {
+   "rodada": 17,
+   "data": "2008-08-02",
+   "mandante": "Fluminense",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1496.0,
+   "eloVisitante": 1541.9
+  },
+  {
+   "rodada": 17,
+   "data": "2008-08-03",
+   "mandante": "Grêmio",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1572.2,
+   "eloVisitante": 1462.6
+  },
+  {
+   "rodada": 17,
+   "data": "2008-08-03",
+   "mandante": "Ipatinga",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1449.2,
+   "eloVisitante": 1563.2
+  },
+  {
+   "rodada": 17,
+   "data": "2008-08-03",
+   "mandante": "Flamengo",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1556.6,
+   "eloVisitante": 1548.1
+  },
+  {
+   "rodada": 17,
+   "data": "2008-08-03",
+   "mandante": "São Paulo",
+   "visitante": "Vasco",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1598.0,
+   "eloVisitante": 1497.8
+  },
+  {
+   "rodada": 17,
+   "data": "2008-08-03",
+   "mandante": "Santos",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1499.3,
+   "eloVisitante": 1479.6
+  },
+  {
+   "rodada": 17,
+   "data": "2008-08-03",
+   "mandante": "Atlético-MG",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1496.0,
+   "eloVisitante": 1498.8
+  },
+  {
+   "rodada": 17,
+   "data": "2008-08-03",
+   "mandante": "Athletico-PR",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1492.1,
+   "eloVisitante": 1518.2
+  },
+  {
+   "rodada": 18,
+   "data": "2008-08-06",
+   "mandante": "Grêmio",
+   "visitante": "Ipatinga",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1576.0,
+   "eloVisitante": 1444.1
+  },
+  {
+   "rodada": 18,
+   "data": "2008-08-06",
+   "mandante": "Vasco",
+   "visitante": "Coritiba",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1492.8,
+   "eloVisitante": 1490.4
+  },
+  {
+   "rodada": 18,
+   "data": "2008-08-06",
+   "mandante": "Athletico-PR",
+   "visitante": "Náutico",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1480.7,
+   "eloVisitante": 1468.0
+  },
+  {
+   "rodada": 18,
+   "data": "2008-08-06",
+   "mandante": "Sport",
+   "visitante": "Portuguesa",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1494.8,
+   "eloVisitante": 1456.2
+  },
+  {
+   "rodada": 18,
+   "data": "2008-08-06",
+   "mandante": "Santos",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1488.5,
+   "eloVisitante": 1500.0
+  },
+  {
+   "rodada": 18,
+   "data": "2008-08-06",
+   "mandante": "Goiás",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1478.0,
+   "eloVisitante": 1549.6
+  },
+  {
+   "rodada": 18,
+   "data": "2008-08-06",
+   "mandante": "Fluminense",
+   "visitante": "São Paulo",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1489.7,
+   "eloVisitante": 1603.0
+  },
+  {
+   "rodada": 18,
+   "data": "2008-08-07",
+   "mandante": "Palmeiras",
+   "visitante": "Vitória",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1568.4,
+   "eloVisitante": 1458.8
+  },
+  {
+   "rodada": 18,
+   "data": "2008-08-07",
+   "mandante": "Figueirense",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1501.7,
+   "eloVisitante": 1529.7
+  },
+  {
+   "rodada": 18,
+   "data": "2008-08-07",
+   "mandante": "Cruzeiro",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1555.1,
+   "eloVisitante": 1548.2
+  },
+  {
+   "rodada": 19,
+   "data": "2008-08-09",
+   "mandante": "Flamengo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1544.5,
+   "eloVisitante": 1486.3
+  },
+  {
+   "rodada": 19,
+   "data": "2008-08-09",
+   "mandante": "São Paulo",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1594.4,
+   "eloVisitante": 1483.0
+  },
+  {
+   "rodada": 19,
+   "data": "2008-08-09",
+   "mandante": "Atlético-MG",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 4,
+   "eloMandante": 1506.8,
+   "eloVisitante": 1578.3
+  },
+  {
+   "rodada": 19,
+   "data": "2008-08-10",
+   "mandante": "Coritiba",
+   "visitante": "Sport",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1500.9,
+   "eloVisitante": 1500.0
+  },
+  {
+   "rodada": 19,
+   "data": "2008-08-10",
+   "mandante": "Vitória",
+   "visitante": "Vasco",
+   "golsMandante": 5,
+   "golsVisitante": 0,
+   "eloMandante": 1454.3,
+   "eloVisitante": 1482.4
+  },
+  {
+   "rodada": 19,
+   "data": "2008-08-10",
+   "mandante": "Portuguesa",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1451.1,
+   "eloVisitante": 1560.9
+  },
+  {
+   "rodada": 19,
+   "data": "2008-08-10",
+   "mandante": "Botafogo",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1536.2,
+   "eloVisitante": 1572.8
+  },
+  {
+   "rodada": 19,
+   "data": "2008-08-10",
+   "mandante": "Ipatinga",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1441.8,
+   "eloVisitante": 1498.3
+  },
+  {
+   "rodada": 19,
+   "data": "2008-08-10",
+   "mandante": "Náutico",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1462.3,
+   "eloVisitante": 1481.7
+  },
+  {
+   "rodada": 19,
+   "data": "2008-08-10",
+   "mandante": "Internacional",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1542.4,
+   "eloVisitante": 1495.2
+  },
+  {
+   "rodada": 20,
+   "data": "2008-08-16",
+   "mandante": "Athletico-PR",
+   "visitante": "Ipatinga",
+   "golsMandante": 5,
+   "golsVisitante": 0,
+   "eloMandante": 1483.2,
+   "eloVisitante": 1446.6
+  },
+  {
+   "rodada": 20,
+   "data": "2008-08-16",
+   "mandante": "Figueirense",
+   "visitante": "Portuguesa",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1497.3,
+   "eloVisitante": 1456.8
+  },
+  {
+   "rodada": 20,
+   "data": "2008-08-16",
+   "mandante": "Cruzeiro",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1555.3,
+   "eloVisitante": 1463.1
+  },
+  {
+   "rodada": 20,
+   "data": "2008-08-17",
+   "mandante": "Grêmio",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1589.2,
+   "eloVisitante": 1596.9
+  },
+  {
+   "rodada": 20,
+   "data": "2008-08-17",
+   "mandante": "Santos",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1477.5,
+   "eloVisitante": 1547.7
+  },
+  {
+   "rodada": 20,
+   "data": "2008-08-17",
+   "mandante": "Vasco",
+   "visitante": "Internacional",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1473.6,
+   "eloVisitante": 1540.2
+  },
+  {
+   "rodada": 20,
+   "data": "2008-08-17",
+   "mandante": "Goiás",
+   "visitante": "Náutico",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1480.5,
+   "eloVisitante": 1466.6
+  },
+  {
+   "rodada": 20,
+   "data": "2008-08-17",
+   "mandante": "Fluminense",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1493.5,
+   "eloVisitante": 1495.8
+  },
+  {
+   "rodada": 20,
+   "data": "2008-08-17",
+   "mandante": "Sport",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1493.0,
+   "eloVisitante": 1540.7
+  },
+  {
+   "rodada": 20,
+   "data": "2008-08-17",
+   "mandante": "Palmeiras",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1568.3,
+   "eloVisitante": 1507.8
+  },
+  {
+   "rodada": 21,
+   "data": "2008-08-20",
+   "mandante": "Vitória",
+   "visitante": "Sport",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1460.3,
+   "eloVisitante": 1486.8
+  },
+  {
+   "rodada": 21,
+   "data": "2008-08-20",
+   "mandante": "Coritiba",
+   "visitante": "Figueirense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1504.7,
+   "eloVisitante": 1500.7
+  },
+  {
+   "rodada": 21,
+   "data": "2008-08-20",
+   "mandante": "Botafogo",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1546.9,
+   "eloVisitante": 1558.0
+  },
+  {
+   "rodada": 21,
+   "data": "2008-08-20",
+   "mandante": "São Paulo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1592.9,
+   "eloVisitante": 1490.1
+  },
+  {
+   "rodada": 21,
+   "data": "2008-08-20",
+   "mandante": "Internacional",
+   "visitante": "Palmeiras",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1530.9,
+   "eloVisitante": 1571.5
+  },
+  {
+   "rodada": 21,
+   "data": "2008-08-20",
+   "mandante": "Náutico",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1460.0,
+   "eloVisitante": 1497.5
+  },
+  {
+   "rodada": 21,
+   "data": "2008-08-20",
+   "mandante": "Ipatinga",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1439.7,
+   "eloVisitante": 1477.0
+  },
+  {
+   "rodada": 21,
+   "data": "2008-08-21",
+   "mandante": "Portuguesa",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1453.4,
+   "eloVisitante": 1482.9
+  },
+  {
+   "rodada": 21,
+   "data": "2008-08-21",
+   "mandante": "Atlético-MG",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1491.8,
+   "eloVisitante": 1487.1
+  },
+  {
+   "rodada": 21,
+   "data": "2008-08-21",
+   "mandante": "Flamengo",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1548.1,
+   "eloVisitante": 1593.3
+  },
+  {
+   "rodada": 22,
+   "data": "2008-08-23",
+   "mandante": "Fluminense",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1507.0,
+   "eloVisitante": 1487.9
+  },
+  {
+   "rodada": 22,
+   "data": "2008-08-23",
+   "mandante": "Figueirense",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1493.9,
+   "eloVisitante": 1459.2
+  },
+  {
+   "rodada": 22,
+   "data": "2008-08-24",
+   "mandante": "Coritiba",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1511.5,
+   "eloVisitante": 1596.8
+  },
+  {
+   "rodada": 22,
+   "data": "2008-08-24",
+   "mandante": "Palmeiras",
+   "visitante": "Portuguesa",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1563.4,
+   "eloVisitante": 1446.9
+  },
+  {
+   "rodada": 22,
+   "data": "2008-08-24",
+   "mandante": "Internacional",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1538.9,
+   "eloVisitante": 1552.7
+  },
+  {
+   "rodada": 22,
+   "data": "2008-08-24",
+   "mandante": "Santos",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1478.0,
+   "eloVisitante": 1553.9
+  },
+  {
+   "rodada": 22,
+   "data": "2008-08-24",
+   "mandante": "Ipatinga",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1438.7,
+   "eloVisitante": 1488.7
+  },
+  {
+   "rodada": 22,
+   "data": "2008-08-24",
+   "mandante": "Vasco",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1489.4,
+   "eloVisitante": 1551.1
+  },
+  {
+   "rodada": 22,
+   "data": "2008-08-24",
+   "mandante": "Atlético-MG",
+   "visitante": "Athletico-PR",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1490.3,
+   "eloVisitante": 1486.1
+  },
+  {
+   "rodada": 22,
+   "data": "2008-08-24",
+   "mandante": "Náutico",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1450.4,
+   "eloVisitante": 1588.7
+  },
+  {
+   "rodada": 23,
+   "data": "2008-08-30",
+   "mandante": "Goiás",
+   "visitante": "Figueirense",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1483.9,
+   "eloVisitante": 1486.4
+  },
+  {
+   "rodada": 23,
+   "data": "2008-08-30",
+   "mandante": "Vitória",
+   "visitante": "Ipatinga",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1466.7,
+   "eloVisitante": 1443.5
+  },
+  {
+   "rodada": 23,
+   "data": "2008-08-30",
+   "mandante": "Botafogo",
+   "visitante": "Náutico",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1551.6,
+   "eloVisitante": 1451.1
+  },
+  {
+   "rodada": 23,
+   "data": "2008-08-31",
+   "mandante": "Grêmio",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1588.0,
+   "eloVisitante": 1488.9
+  },
+  {
+   "rodada": 23,
+   "data": "2008-08-31",
+   "mandante": "Sport",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1489.7,
+   "eloVisitante": 1537.6
+  },
+  {
+   "rodada": 23,
+   "data": "2008-08-31",
+   "mandante": "Athletico-PR",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1478.8,
+   "eloVisitante": 1567.1
+  },
+  {
+   "rodada": 23,
+   "data": "2008-08-31",
+   "mandante": "São Paulo",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1597.0,
+   "eloVisitante": 1485.6
+  },
+  {
+   "rodada": 23,
+   "data": "2008-08-31",
+   "mandante": "Portuguesa",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1443.2,
+   "eloVisitante": 1497.6
+  },
+  {
+   "rodada": 23,
+   "data": "2008-08-31",
+   "mandante": "Cruzeiro",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1546.2,
+   "eloVisitante": 1511.3
+  },
+  {
+   "rodada": 23,
+   "data": "2008-08-31",
+   "mandante": "Flamengo",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1554.0,
+   "eloVisitante": 1505.3
+  },
+  {
+   "rodada": 24,
+   "data": "2008-09-03",
+   "mandante": "Goiás",
+   "visitante": "Athletico-PR",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1490.0,
+   "eloVisitante": 1473.2
+  },
+  {
+   "rodada": 24,
+   "data": "2008-09-03",
+   "mandante": "Santos",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1488.6,
+   "eloVisitante": 1464.8
+  },
+  {
+   "rodada": 24,
+   "data": "2008-09-03",
+   "mandante": "Figueirense",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1480.4,
+   "eloVisitante": 1551.8
+  },
+  {
+   "rodada": 24,
+   "data": "2008-09-03",
+   "mandante": "Atlético-MG",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1498.3,
+   "eloVisitante": 1594.1
+  },
+  {
+   "rodada": 24,
+   "data": "2008-09-04",
+   "mandante": "Palmeiras",
+   "visitante": "Sport",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1572.7,
+   "eloVisitante": 1494.4
+  },
+  {
+   "rodada": 24,
+   "data": "2008-09-04",
+   "mandante": "Vasco",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1486.2,
+   "eloVisitante": 1544.2
+  },
+  {
+   "rodada": 24,
+   "data": "2008-09-06",
+   "mandante": "Internacional",
+   "visitante": "Portuguesa",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1532.9,
+   "eloVisitante": 1442.5
+  },
+  {
+   "rodada": 24,
+   "data": "2008-09-06",
+   "mandante": "Fluminense",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1507.4,
+   "eloVisitante": 1590.7
+  },
+  {
+   "rodada": 24,
+   "data": "2008-09-06",
+   "mandante": "Náutico",
+   "visitante": "Ipatinga",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1453.9,
+   "eloVisitante": 1445.3
+  },
+  {
+   "rodada": 24,
+   "data": "2008-09-06",
+   "mandante": "Coritiba",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1513.3,
+   "eloVisitante": 1548.8
+  },
+  {
+   "rodada": 25,
+   "data": "2008-09-13",
+   "mandante": "Grêmio",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1590.9,
+   "eloVisitante": 1496.9
+  },
+  {
+   "rodada": 25,
+   "data": "2008-09-13",
+   "mandante": "Athletico-PR",
+   "visitante": "Portuguesa",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1466.2,
+   "eloVisitante": 1439.7
+  },
+  {
+   "rodada": 25,
+   "data": "2008-09-13",
+   "mandante": "Ipatinga",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1439.5,
+   "eloVisitante": 1498.2
+  },
+  {
+   "rodada": 25,
+   "data": "2008-09-14",
+   "mandante": "Cruzeiro",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1553.3,
+   "eloVisitante": 1558.8
+  },
+  {
+   "rodada": 25,
+   "data": "2008-09-14",
+   "mandante": "São Paulo",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1594.1,
+   "eloVisitante": 1557.7
+  },
+  {
+   "rodada": 25,
+   "data": "2008-09-14",
+   "mandante": "Sport",
+   "visitante": "Figueirense",
+   "golsMandante": 5,
+   "golsVisitante": 0,
+   "eloMandante": 1508.3,
+   "eloVisitante": 1474.6
+  },
+  {
+   "rodada": 25,
+   "data": "2008-09-14",
+   "mandante": "Vasco",
+   "visitante": "Náutico",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1477.1,
+   "eloVisitante": 1459.6
+  },
+  {
+   "rodada": 25,
+   "data": "2008-09-14",
+   "mandante": "Santos",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1494.0,
+   "eloVisitante": 1507.2
+  },
+  {
+   "rodada": 25,
+   "data": "2008-09-14",
+   "mandante": "Vitória",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1459.4,
+   "eloVisitante": 1506.9
+  },
+  {
+   "rodada": 25,
+   "data": "2008-09-14",
+   "mandante": "Botafogo",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1555.2,
+   "eloVisitante": 1535.7
+  },
+  {
+   "rodada": 26,
+   "data": "2008-09-20",
+   "mandante": "Goiás",
+   "visitante": "Santos",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1505.1,
+   "eloVisitante": 1498.2
+  },
+  {
+   "rodada": 26,
+   "data": "2008-09-20",
+   "mandante": "Fluminense",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1503.1,
+   "eloVisitante": 1502.2
+  },
+  {
+   "rodada": 26,
+   "data": "2008-09-20",
+   "mandante": "Atlético-MG",
+   "visitante": "Náutico",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1493.4,
+   "eloVisitante": 1470.4
+  },
+  {
+   "rodada": 26,
+   "data": "2008-09-21",
+   "mandante": "Sport",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1515.3,
+   "eloVisitante": 1599.3
+  },
+  {
+   "rodada": 26,
+   "data": "2008-09-21",
+   "mandante": "Athletico-PR",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1471.6,
+   "eloVisitante": 1582.7
+  },
+  {
+   "rodada": 26,
+   "data": "2008-09-21",
+   "mandante": "Portuguesa",
+   "visitante": "Botafogo",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1434.3,
+   "eloVisitante": 1548.0
+  },
+  {
+   "rodada": 26,
+   "data": "2008-09-21",
+   "mandante": "Figueirense",
+   "visitante": "Cruzeiro",
+   "golsMandante": 3,
+   "golsVisitante": 4,
+   "eloMandante": 1467.6,
+   "eloVisitante": 1546.5
+  },
+  {
+   "rodada": 26,
+   "data": "2008-09-21",
+   "mandante": "Palmeiras",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1565.6,
+   "eloVisitante": 1466.3
+  },
+  {
+   "rodada": 26,
+   "data": "2008-09-21",
+   "mandante": "Internacional",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1542.9,
+   "eloVisitante": 1464.1
+  },
+  {
+   "rodada": 26,
+   "data": "2008-09-21",
+   "mandante": "Flamengo",
+   "visitante": "Ipatinga",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1552.5,
+   "eloVisitante": 1444.4
+  },
+  {
+   "rodada": 27,
+   "data": "2008-09-27",
+   "mandante": "Goiás",
+   "visitante": "Vitória",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1511.9,
+   "eloVisitante": 1461.2
+  },
+  {
+   "rodada": 27,
+   "data": "2008-09-27",
+   "mandante": "Flamengo",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1555.1,
+   "eloVisitante": 1515.1
+  },
+  {
+   "rodada": 27,
+   "data": "2008-09-27",
+   "mandante": "Atlético-MG",
+   "visitante": "Figueirense",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1497.0,
+   "eloVisitante": 1461.9
+  },
+  {
+   "rodada": 27,
+   "data": "2008-09-28",
+   "mandante": "Coritiba",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1509.2,
+   "eloVisitante": 1471.8
+  },
+  {
+   "rodada": 27,
+   "data": "2008-09-28",
+   "mandante": "Náutico",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1466.8,
+   "eloVisitante": 1569.6
+  },
+  {
+   "rodada": 27,
+   "data": "2008-09-28",
+   "mandante": "São Paulo",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1599.5,
+   "eloVisitante": 1552.2
+  },
+  {
+   "rodada": 27,
+   "data": "2008-09-28",
+   "mandante": "Ipatinga",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1441.8,
+   "eloVisitante": 1462.4
+  },
+  {
+   "rodada": 27,
+   "data": "2008-09-28",
+   "mandante": "Internacional",
+   "visitante": "Grêmio",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1545.8,
+   "eloVisitante": 1582.5
+  },
+  {
+   "rodada": 27,
+   "data": "2008-09-28",
+   "mandante": "Santos",
+   "visitante": "Portuguesa",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1491.4,
+   "eloVisitante": 1442.9
+  },
+  {
+   "rodada": 27,
+   "data": "2008-09-28",
+   "mandante": "Botafogo",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1539.4,
+   "eloVisitante": 1496.1
+  },
+  {
+   "rodada": 28,
+   "data": "2008-10-01",
+   "mandante": "Fluminense",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1498.2,
+   "eloVisitante": 1517.6
+  },
+  {
+   "rodada": 28,
+   "data": "2008-10-02",
+   "mandante": "Vitória",
+   "visitante": "Portuguesa",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1455.5,
+   "eloVisitante": 1445.1
+  },
+  {
+   "rodada": 28,
+   "data": "2008-10-02",
+   "mandante": "Cruzeiro",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1547.2,
+   "eloVisitante": 1511.7
+  },
+  {
+   "rodada": 28,
+   "data": "2008-10-04",
+   "mandante": "Grêmio",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1574.6,
+   "eloVisitante": 1537.4
+  },
+  {
+   "rodada": 28,
+   "data": "2008-10-04",
+   "mandante": "Ipatinga",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1448.2,
+   "eloVisitante": 1604.4
+  },
+  {
+   "rodada": 28,
+   "data": "2008-10-04",
+   "mandante": "Palmeiras",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1569.5,
+   "eloVisitante": 1495.1
+  },
+  {
+   "rodada": 28,
+   "data": "2008-10-04",
+   "mandante": "Náutico",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1466.9,
+   "eloVisitante": 1558.5
+  },
+  {
+   "rodada": 28,
+   "data": "2008-10-04",
+   "mandante": "Santos",
+   "visitante": "Athletico-PR",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1489.3,
+   "eloVisitante": 1473.9
+  },
+  {
+   "rodada": 28,
+   "data": "2008-10-04",
+   "mandante": "Coritiba",
+   "visitante": "Internacional",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1507.2,
+   "eloVisitante": 1553.7
+  },
+  {
+   "rodada": 28,
+   "data": "2008-10-04",
+   "mandante": "Vasco",
+   "visitante": "Figueirense",
+   "golsMandante": 2,
+   "golsVisitante": 4,
+   "eloMandante": 1455.9,
+   "eloVisitante": 1463.8
+  },
+  {
+   "rodada": 29,
+   "data": "2008-10-08",
+   "mandante": "Grêmio",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1578.1,
+   "eloVisitante": 1496.3
+  },
+  {
+   "rodada": 29,
+   "data": "2008-10-08",
+   "mandante": "Sport",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1508.2,
+   "eloVisitante": 1445.7
+  },
+  {
+   "rodada": 29,
+   "data": "2008-10-08",
+   "mandante": "Figueirense",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1474.1,
+   "eloVisitante": 1574.0
+  },
+  {
+   "rodada": 29,
+   "data": "2008-10-09",
+   "mandante": "Botafogo",
+   "visitante": "Vitória",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1533.9,
+   "eloVisitante": 1461.2
+  },
+  {
+   "rodada": 29,
+   "data": "2008-10-09",
+   "mandante": "São Paulo",
+   "visitante": "Náutico",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1611.2,
+   "eloVisitante": 1458.6
+  },
+  {
+   "rodada": 29,
+   "data": "2008-10-09",
+   "mandante": "Cruzeiro",
+   "visitante": "Ipatinga",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1550.7,
+   "eloVisitante": 1441.4
+  },
+  {
+   "rodada": 29,
+   "data": "2008-10-11",
+   "mandante": "Goiás",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1518.8,
+   "eloVisitante": 1546.7
+  },
+  {
+   "rodada": 29,
+   "data": "2008-10-11",
+   "mandante": "Portuguesa",
+   "visitante": "Coritiba",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1439.3,
+   "eloVisitante": 1514.2
+  },
+  {
+   "rodada": 29,
+   "data": "2008-10-11",
+   "mandante": "Athletico-PR",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1466.8,
+   "eloVisitante": 1497.0
+  },
+  {
+   "rodada": 29,
+   "data": "2008-10-11",
+   "mandante": "Flamengo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1566.8,
+   "eloVisitante": 1490.6
+  },
+  {
+   "rodada": 30,
+   "data": "2008-10-18",
+   "mandante": "Botafogo",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1538.4,
+   "eloVisitante": 1492.0
+  },
+  {
+   "rodada": 30,
+   "data": "2008-10-18",
+   "mandante": "Internacional",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1547.8,
+   "eloVisitante": 1457.1
+  },
+  {
+   "rodada": 30,
+   "data": "2008-10-18",
+   "mandante": "Figueirense",
+   "visitante": "Ipatinga",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1474.1,
+   "eloVisitante": 1438.9
+  },
+  {
+   "rodada": 30,
+   "data": "2008-10-19",
+   "mandante": "Palmeiras",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1573.9,
+   "eloVisitante": 1613.3
+  },
+  {
+   "rodada": 30,
+   "data": "2008-10-19",
+   "mandante": "Vitória",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1456.7,
+   "eloVisitante": 1506.7
+  },
+  {
+   "rodada": 30,
+   "data": "2008-10-19",
+   "mandante": "Coritiba",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1514.5,
+   "eloVisitante": 1517.7
+  },
+  {
+   "rodada": 30,
+   "data": "2008-10-19",
+   "mandante": "Atlético-MG",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1504.5,
+   "eloVisitante": 1553.3
+  },
+  {
+   "rodada": 30,
+   "data": "2008-10-19",
+   "mandante": "Portuguesa",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1439.0,
+   "eloVisitante": 1582.4
+  },
+  {
+   "rodada": 30,
+   "data": "2008-10-19",
+   "mandante": "Sport",
+   "visitante": "Náutico",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1505.9,
+   "eloVisitante": 1456.5
+  },
+  {
+   "rodada": 30,
+   "data": "2008-10-19",
+   "mandante": "Vasco",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1448.1,
+   "eloVisitante": 1552.9
+  },
+  {
+   "rodada": 31,
+   "data": "2008-10-22",
+   "mandante": "Goiás",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 4,
+   "eloMandante": 1519.2,
+   "eloVisitante": 1442.7
+  },
+  {
+   "rodada": 31,
+   "data": "2008-10-23",
+   "mandante": "Grêmio",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1573.1,
+   "eloVisitante": 1503.7
+  },
+  {
+   "rodada": 31,
+   "data": "2008-10-23",
+   "mandante": "Flamengo",
+   "visitante": "Coritiba",
+   "golsMandante": 5,
+   "golsVisitante": 0,
+   "eloMandante": 1558.2,
+   "eloVisitante": 1513.1
+  },
+  {
+   "rodada": 31,
+   "data": "2008-10-23",
+   "mandante": "São Paulo",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1614.2,
+   "eloVisitante": 1456.0
+  },
+  {
+   "rodada": 31,
+   "data": "2008-10-25",
+   "mandante": "Fluminense",
+   "visitante": "Palmeiras",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1507.5,
+   "eloVisitante": 1573.0
+  },
+  {
+   "rodada": 31,
+   "data": "2008-10-25",
+   "mandante": "Ipatinga",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1440.8,
+   "eloVisitante": 1530.8
+  },
+  {
+   "rodada": 31,
+   "data": "2008-10-25",
+   "mandante": "Santos",
+   "visitante": "Figueirense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1499.6,
+   "eloVisitante": 1472.1
+  },
+  {
+   "rodada": 31,
+   "data": "2008-10-25",
+   "mandante": "Athletico-PR",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1454.3,
+   "eloVisitante": 1562.6
+  },
+  {
+   "rodada": 31,
+   "data": "2008-10-25",
+   "mandante": "Náutico",
+   "visitante": "Portuguesa",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1458.6,
+   "eloVisitante": 1448.3
+  },
+  {
+   "rodada": 31,
+   "data": "2008-10-25",
+   "mandante": "Atlético-MG",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1495.2,
+   "eloVisitante": 1550.6
+  },
+  {
+   "rodada": 32,
+   "data": "2008-10-29",
+   "mandante": "Portuguesa",
+   "visitante": "Ipatinga",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1449.9,
+   "eloVisitante": 1431.1
+  },
+  {
+   "rodada": 32,
+   "data": "2008-10-29",
+   "mandante": "Coritiba",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1506.4,
+   "eloVisitante": 1494.6
+  },
+  {
+   "rodada": 32,
+   "data": "2008-10-29",
+   "mandante": "Internacional",
+   "visitante": "Náutico",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1551.2,
+   "eloVisitante": 1457.0
+  },
+  {
+   "rodada": 32,
+   "data": "2008-10-29",
+   "mandante": "Palmeiras",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1564.3,
+   "eloVisitante": 1507.2
+  },
+  {
+   "rodada": 32,
+   "data": "2008-10-29",
+   "mandante": "Botafogo",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1540.5,
+   "eloVisitante": 1616.3
+  },
+  {
+   "rodada": 32,
+   "data": "2008-10-29",
+   "mandante": "Cruzeiro",
+   "visitante": "Grêmio",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1556.9,
+   "eloVisitante": 1576.1
+  },
+  {
+   "rodada": 32,
+   "data": "2008-10-29",
+   "mandante": "Vitória",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1453.9,
+   "eloVisitante": 1564.9
+  },
+  {
+   "rodada": 32,
+   "data": "2008-10-30",
+   "mandante": "Sport",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1500.7,
+   "eloVisitante": 1505.8
+  },
+  {
+   "rodada": 32,
+   "data": "2008-10-30",
+   "mandante": "Vasco",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1454.7,
+   "eloVisitante": 1460.0
+  },
+  {
+   "rodada": 33,
+   "data": "2008-11-01",
+   "mandante": "Flamengo",
+   "visitante": "Portuguesa",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1564.6,
+   "eloVisitante": 1455.4
+  },
+  {
+   "rodada": 33,
+   "data": "2008-11-01",
+   "mandante": "Náutico",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1459.7,
+   "eloVisitante": 1454.2
+  },
+  {
+   "rodada": 33,
+   "data": "2008-11-01",
+   "mandante": "Ipatinga",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1425.6,
+   "eloVisitante": 1510.2
+  },
+  {
+   "rodada": 33,
+   "data": "2008-11-02",
+   "mandante": "Santos",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1507.2,
+   "eloVisitante": 1567.5
+  },
+  {
+   "rodada": 33,
+   "data": "2008-11-02",
+   "mandante": "Goiás",
+   "visitante": "Cruzeiro",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1504.0,
+   "eloVisitante": 1564.4
+  },
+  {
+   "rodada": 33,
+   "data": "2008-11-02",
+   "mandante": "Athletico-PR",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1461.4,
+   "eloVisitante": 1499.3
+  },
+  {
+   "rodada": 33,
+   "data": "2008-11-02",
+   "mandante": "Atlético-MG",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1490.8,
+   "eloVisitante": 1534.8
+  },
+  {
+   "rodada": 33,
+   "data": "2008-11-02",
+   "mandante": "Fluminense",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1516.1,
+   "eloVisitante": 1453.3
+  },
+  {
+   "rodada": 33,
+   "data": "2008-11-02",
+   "mandante": "Grêmio",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1568.7,
+   "eloVisitante": 1465.9
+  },
+  {
+   "rodada": 33,
+   "data": "2008-11-02",
+   "mandante": "São Paulo",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1622.0,
+   "eloVisitante": 1548.5
+  },
+  {
+   "rodada": 32,
+   "data": "2008-11-05",
+   "mandante": "Figueirense",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1468.7,
+   "eloVisitante": 1508.3
+  },
+  {
+   "rodada": 34,
+   "data": "2008-11-08",
+   "mandante": "Portuguesa",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1458.3,
+   "eloVisitante": 1627.2
+  },
+  {
+   "rodada": 34,
+   "data": "2008-11-08",
+   "mandante": "Vasco",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1461.1,
+   "eloVisitante": 1501.2
+  },
+  {
+   "rodada": 34,
+   "data": "2008-11-08",
+   "mandante": "Figueirense",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1462.4,
+   "eloVisitante": 1465.9
+  },
+  {
+   "rodada": 34,
+   "data": "2008-11-09",
+   "mandante": "Palmeiras",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1573.5,
+   "eloVisitante": 1565.9
+  },
+  {
+   "rodada": 34,
+   "data": "2008-11-09",
+   "mandante": "Cruzeiro",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1555.8,
+   "eloVisitante": 1514.7
+  },
+  {
+   "rodada": 34,
+   "data": "2008-11-09",
+   "mandante": "Coritiba",
+   "visitante": "Náutico",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1502.3,
+   "eloVisitante": 1463.6
+  },
+  {
+   "rodada": 34,
+   "data": "2008-11-09",
+   "mandante": "Sport",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1494.8,
+   "eloVisitante": 1512.6
+  },
+  {
+   "rodada": 34,
+   "data": "2008-11-09",
+   "mandante": "Botafogo",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1530.1,
+   "eloVisitante": 1561.7
+  },
+  {
+   "rodada": 34,
+   "data": "2008-11-09",
+   "mandante": "Internacional",
+   "visitante": "Ipatinga",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1543.3,
+   "eloVisitante": 1433.4
+  },
+  {
+   "rodada": 34,
+   "data": "2008-11-09",
+   "mandante": "Vitória",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1450.3,
+   "eloVisitante": 1495.4
+  },
+  {
+   "rodada": 35,
+   "data": "2008-11-12",
+   "mandante": "Atlético-MG",
+   "visitante": "Vasco",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1501.7,
+   "eloVisitante": 1465.6
+  },
+  {
+   "rodada": 35,
+   "data": "2008-11-15",
+   "mandante": "Fluminense",
+   "visitante": "Portuguesa",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1511.3,
+   "eloVisitante": 1454.0
+  },
+  {
+   "rodada": 35,
+   "data": "2008-11-15",
+   "mandante": "Ipatinga",
+   "visitante": "Sport",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1428.7,
+   "eloVisitante": 1499.0
+  },
+  {
+   "rodada": 35,
+   "data": "2008-11-15",
+   "mandante": "Náutico",
+   "visitante": "Cruzeiro",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1465.7,
+   "eloVisitante": 1559.2
+  },
+  {
+   "rodada": 35,
+   "data": "2008-11-16",
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1568.2,
+   "eloVisitante": 1566.5
+  },
+  {
+   "rodada": 35,
+   "data": "2008-11-16",
+   "mandante": "São Paulo",
+   "visitante": "Figueirense",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1631.6,
+   "eloVisitante": 1452.0
+  },
+  {
+   "rodada": 35,
+   "data": "2008-11-16",
+   "mandante": "Goiás",
+   "visitante": "Botafogo",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1508.3,
+   "eloVisitante": 1523.7
+  },
+  {
+   "rodada": 35,
+   "data": "2008-11-16",
+   "mandante": "Grêmio",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1572.9,
+   "eloVisitante": 1500.3
+  },
+  {
+   "rodada": 35,
+   "data": "2008-11-16",
+   "mandante": "Athletico-PR",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1476.2,
+   "eloVisitante": 1444.0
+  },
+  {
+   "rodada": 35,
+   "data": "2008-11-16",
+   "mandante": "Santos",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1496.6,
+   "eloVisitante": 1548.1
+  },
+  {
+   "rodada": 36,
+   "data": "2008-11-20",
+   "mandante": "Figueirense",
+   "visitante": "Náutico",
+   "golsMandante": 4,
+   "golsVisitante": 3,
+   "eloMandante": 1449.3,
+   "eloVisitante": 1475.1
+  },
+  {
+   "rodada": 36,
+   "data": "2008-11-22",
+   "mandante": "Botafogo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1517.4,
+   "eloVisitante": 1479.7
+  },
+  {
+   "rodada": 36,
+   "data": "2008-11-22",
+   "mandante": "Portuguesa",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1449.2,
+   "eloVisitante": 1514.6
+  },
+  {
+   "rodada": 36,
+   "data": "2008-11-22",
+   "mandante": "Coritiba",
+   "visitante": "Santos",
+   "golsMandante": 5,
+   "golsVisitante": 1,
+   "eloMandante": 1497.3,
+   "eloVisitante": 1501.4
+  },
+  {
+   "rodada": 36,
+   "data": "2008-11-23",
+   "mandante": "Vitória",
+   "visitante": "Grêmio",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1440.5,
+   "eloVisitante": 1575.9
+  },
+  {
+   "rodada": 36,
+   "data": "2008-11-23",
+   "mandante": "Cruzeiro",
+   "visitante": "Flamengo",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1549.8,
+   "eloVisitante": 1575.1
+  },
+  {
+   "rodada": 36,
+   "data": "2008-11-23",
+   "mandante": "Vasco",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1459.6,
+   "eloVisitante": 1634.3
+  },
+  {
+   "rodada": 36,
+   "data": "2008-11-23",
+   "mandante": "Internacional",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1543.3,
+   "eloVisitante": 1516.1
+  },
+  {
+   "rodada": 36,
+   "data": "2008-11-23",
+   "mandante": "Sport",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1490.2,
+   "eloVisitante": 1507.7
+  },
+  {
+   "rodada": 36,
+   "data": "2008-11-23",
+   "mandante": "Palmeiras",
+   "visitante": "Ipatinga",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1559.6,
+   "eloVisitante": 1437.5
+  },
+  {
+   "rodada": 37,
+   "data": "2008-11-30",
+   "mandante": "Coritiba",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1504.9,
+   "eloVisitante": 1455.3
+  },
+  {
+   "rodada": 37,
+   "data": "2008-11-30",
+   "mandante": "Botafogo",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1515.4,
+   "eloVisitante": 1453.6
+  },
+  {
+   "rodada": 37,
+   "data": "2008-11-30",
+   "mandante": "Portuguesa",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1448.7,
+   "eloVisitante": 1497.6
+  },
+  {
+   "rodada": 37,
+   "data": "2008-11-30",
+   "mandante": "Náutico",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1470.7,
+   "eloVisitante": 1481.8
+  },
+  {
+   "rodada": 37,
+   "data": "2008-11-30",
+   "mandante": "Atlético-MG",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1500.3,
+   "eloVisitante": 1493.8
+  },
+  {
+   "rodada": 37,
+   "data": "2008-11-30",
+   "mandante": "Internacional",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1532.3,
+   "eloVisitante": 1554.1
+  },
+  {
+   "rodada": 37,
+   "data": "2008-11-30",
+   "mandante": "Vitória",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1449.6,
+   "eloVisitante": 1563.2
+  },
+  {
+   "rodada": 37,
+   "data": "2008-11-30",
+   "mandante": "Flamengo",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1570.8,
+   "eloVisitante": 1515.1
+  },
+  {
+   "rodada": 37,
+   "data": "2008-11-30",
+   "mandante": "Ipatinga",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1433.9,
+   "eloVisitante": 1566.8
+  },
+  {
+   "rodada": 37,
+   "data": "2008-11-30",
+   "mandante": "São Paulo",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1638.6,
+   "eloVisitante": 1527.0
+  },
+  {
+   "rodada": 38,
+   "data": "2008-12-07",
+   "mandante": "Santos",
+   "visitante": "Náutico",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1495.4,
+   "eloVisitante": 1474.9
+  },
+  {
+   "rodada": 38,
+   "data": "2008-12-07",
+   "mandante": "Vasco",
+   "visitante": "Vitória",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1466.8,
+   "eloVisitante": 1449.8
+  },
+  {
+   "rodada": 38,
+   "data": "2008-12-07",
+   "mandante": "Figueirense",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1465.3,
+   "eloVisitante": 1536.6
+  },
+  {
+   "rodada": 38,
+   "data": "2008-12-07",
+   "mandante": "Athletico-PR",
+   "visitante": "Flamengo",
+   "golsMandante": 5,
+   "golsVisitante": 3,
+   "eloMandante": 1477.6,
+   "eloVisitante": 1568.5
+  },
+  {
+   "rodada": 38,
+   "data": "2008-12-07",
+   "mandante": "Sport",
+   "visitante": "Coritiba",
+   "golsMandante": 4,
+   "golsVisitante": 3,
+   "eloMandante": 1498.3,
+   "eloVisitante": 1493.4
+  },
+  {
+   "rodada": 38,
+   "data": "2008-12-07",
+   "mandante": "Cruzeiro",
+   "visitante": "Portuguesa",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1549.8,
+   "eloVisitante": 1448.0
+  },
+  {
+   "rodada": 38,
+   "data": "2008-12-07",
+   "mandante": "Fluminense",
+   "visitante": "Ipatinga",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1530.0,
+   "eloVisitante": 1425.3
+  },
+  {
+   "rodada": 38,
+   "data": "2008-12-07",
+   "mandante": "Palmeiras",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1562.9,
+   "eloVisitante": 1503.7
+  },
+  {
+   "rodada": 38,
+   "data": "2008-12-07",
+   "mandante": "Grêmio",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1575.4,
+   "eloVisitante": 1498.8
+  },
+  {
+   "rodada": 38,
+   "data": "2008-12-07",
+   "mandante": "Goiás",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1517.4,
+   "eloVisitante": 1635.7
+  }
+ ]
 }

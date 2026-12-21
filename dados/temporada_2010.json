@@ -188,5 +188,3807 @@
   "descricao": "Não calculado para esta temporada.",
   "series": []
  },
- "avaliacaoModelo": []
+ "avaliacaoModelo": [],
+ "jogos": [
+  {
+   "rodada": 1,
+   "data": "2010-05-08",
+   "mandante": "Botafogo",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1556.0,
+   "eloVisitante": 1564.4
+  },
+  {
+   "rodada": 1,
+   "data": "2010-05-08",
+   "mandante": "Atlético-GO",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1456.1,
+   "eloVisitante": 1570.2
+  },
+  {
+   "rodada": 1,
+   "data": "2010-05-08",
+   "mandante": "Palmeiras",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1513.7,
+   "eloVisitante": 1485.9
+  },
+  {
+   "rodada": 1,
+   "data": "2010-05-09",
+   "mandante": "Flamengo",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1603.0,
+   "eloVisitante": 1566.8
+  },
+  {
+   "rodada": 1,
+   "data": "2010-05-09",
+   "mandante": "Atlético-MG",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1504.3,
+   "eloVisitante": 1529.1
+  },
+  {
+   "rodada": 1,
+   "data": "2010-05-09",
+   "mandante": "Internacional",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1566.1,
+   "eloVisitante": 1558.7
+  },
+  {
+   "rodada": 1,
+   "data": "2010-05-09",
+   "mandante": "Corinthians",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1537.0,
+   "eloVisitante": 1500.7
+  },
+  {
+   "rodada": 1,
+   "data": "2010-05-09",
+   "mandante": "Ceará",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1476.6,
+   "eloVisitante": 1531.6
+  },
+  {
+   "rodada": 1,
+   "data": "2010-05-09",
+   "mandante": "Guarani",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1428.0,
+   "eloVisitante": 1520.8
+  },
+  {
+   "rodada": 1,
+   "data": "2010-05-09",
+   "mandante": "Avaí",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 6,
+   "golsVisitante": 1,
+   "eloMandante": 1521.3,
+   "eloVisitante": 1492.4
+  },
+  {
+   "rodada": 2,
+   "data": "2010-05-15",
+   "mandante": "Fluminense",
+   "visitante": "Atlético-GO",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1526.8,
+   "eloVisitante": 1456.4
+  },
+  {
+   "rodada": 2,
+   "data": "2010-05-15",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Atlético-MG",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1485.2,
+   "eloVisitante": 1508.6
+  },
+  {
+   "rodada": 2,
+   "data": "2010-05-15",
+   "mandante": "Vitória",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1482.3,
+   "eloVisitante": 1601.0
+  },
+  {
+   "rodada": 2,
+   "data": "2010-05-16",
+   "mandante": "Santos",
+   "visitante": "Ceará",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1565.8,
+   "eloVisitante": 1481.4
+  },
+  {
+   "rodada": 2,
+   "data": "2010-05-16",
+   "mandante": "São Paulo",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1568.8,
+   "eloVisitante": 1554.7
+  },
+  {
+   "rodada": 2,
+   "data": "2010-05-16",
+   "mandante": "Grêmio",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1569.9,
+   "eloVisitante": 1540.5
+  },
+  {
+   "rodada": 2,
+   "data": "2010-05-16",
+   "mandante": "Goiás",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1515.4,
+   "eloVisitante": 1559.0
+  },
+  {
+   "rodada": 2,
+   "data": "2010-05-16",
+   "mandante": "Vasco",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1524.7,
+   "eloVisitante": 1517.3
+  },
+  {
+   "rodada": 2,
+   "data": "2010-05-16",
+   "mandante": "Cruzeiro",
+   "visitante": "Avaí",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1565.7,
+   "eloVisitante": 1528.5
+  },
+  {
+   "rodada": 2,
+   "data": "2010-05-16",
+   "mandante": "Athletico-PR",
+   "visitante": "Guarani",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1497.2,
+   "eloVisitante": 1433.4
+  },
+  {
+   "rodada": 3,
+   "data": "2010-05-22",
+   "mandante": "Botafogo",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1561.8,
+   "eloVisitante": 1509.1
+  },
+  {
+   "rodada": 3,
+   "data": "2010-05-22",
+   "mandante": "Atlético-GO",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1453.4,
+   "eloVisitante": 1563.2
+  },
+  {
+   "rodada": 3,
+   "data": "2010-05-22",
+   "mandante": "Palmeiras",
+   "visitante": "Grêmio",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1518.9,
+   "eloVisitante": 1562.5
+  },
+  {
+   "rodada": 3,
+   "data": "2010-05-23",
+   "mandante": "Atlético-MG",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1500.6,
+   "eloVisitante": 1494.9
+  },
+  {
+   "rodada": 3,
+   "data": "2010-05-23",
+   "mandante": "Internacional",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1565.3,
+   "eloVisitante": 1561.6
+  },
+  {
+   "rodada": 3,
+   "data": "2010-05-23",
+   "mandante": "Corinthians",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1547.8,
+   "eloVisitante": 1529.8
+  },
+  {
+   "rodada": 3,
+   "data": "2010-05-23",
+   "mandante": "Ceará",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1484.0,
+   "eloVisitante": 1482.7
+  },
+  {
+   "rodada": 3,
+   "data": "2010-05-23",
+   "mandante": "Guarani",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1435.7,
+   "eloVisitante": 1563.7
+  },
+  {
+   "rodada": 3,
+   "data": "2010-05-23",
+   "mandante": "Avaí",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1530.5,
+   "eloVisitante": 1523.1
+  },
+  {
+   "rodada": 3,
+   "data": "2010-05-23",
+   "mandante": "Flamengo",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1600.7,
+   "eloVisitante": 1493.3
+  },
+  {
+   "rodada": 5,
+   "data": "2010-05-23",
+   "mandante": "Guarani",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1432.7,
+   "eloVisitante": 1575.4
+  },
+  {
+   "rodada": 5,
+   "data": "2010-05-23",
+   "mandante": "Atlético-MG",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1502.0,
+   "eloVisitante": 1531.3
+  },
+  {
+   "rodada": 5,
+   "data": "2010-05-23",
+   "mandante": "Internacional",
+   "visitante": "Athletico-PR",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1550.3,
+   "eloVisitante": 1492.4
+  },
+  {
+   "rodada": 5,
+   "data": "2010-05-23",
+   "mandante": "Corinthians",
+   "visitante": "Santos",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1552.1,
+   "eloVisitante": 1571.9
+  },
+  {
+   "rodada": 5,
+   "data": "2010-05-23",
+   "mandante": "Ceará",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1489.7,
+   "eloVisitante": 1567.2
+  },
+  {
+   "rodada": 5,
+   "data": "2010-05-23",
+   "mandante": "Botafogo",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1563.4,
+   "eloVisitante": 1521.9
+  },
+  {
+   "rodada": 5,
+   "data": "2010-05-23",
+   "mandante": "Atlético-GO",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1444.7,
+   "eloVisitante": 1501.8
+  },
+  {
+   "rodada": 4,
+   "data": "2010-05-26",
+   "mandante": "Vitória",
+   "visitante": "Atlético-MG",
+   "golsMandante": 4,
+   "golsVisitante": 3,
+   "eloMandante": 1478.7,
+   "eloVisitante": 1506.4
+  },
+  {
+   "rodada": 4,
+   "data": "2010-05-26",
+   "mandante": "Fluminense",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1526.1,
+   "eloVisitante": 1604.6
+  },
+  {
+   "rodada": 4,
+   "data": "2010-05-26",
+   "mandante": "Grêmio",
+   "visitante": "Avaí",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1555.6,
+   "eloVisitante": 1536.3
+  },
+  {
+   "rodada": 4,
+   "data": "2010-05-26",
+   "mandante": "São Paulo",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1572.1,
+   "eloVisitante": 1525.8
+  },
+  {
+   "rodada": 4,
+   "data": "2010-05-26",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1489.5,
+   "eloVisitante": 1551.5
+  },
+  {
+   "rodada": 4,
+   "data": "2010-05-26",
+   "mandante": "Santos",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1568.4,
+   "eloVisitante": 1436.2
+  },
+  {
+   "rodada": 4,
+   "data": "2010-05-26",
+   "mandante": "Cruzeiro",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1563.2,
+   "eloVisitante": 1567.5
+  },
+  {
+   "rodada": 4,
+   "data": "2010-05-27",
+   "mandante": "Goiás",
+   "visitante": "Ceará",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1503.5,
+   "eloVisitante": 1488.0
+  },
+  {
+   "rodada": 4,
+   "data": "2010-05-27",
+   "mandante": "Vasco",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1517.3,
+   "eloVisitante": 1554.8
+  },
+  {
+   "rodada": 4,
+   "data": "2010-05-27",
+   "mandante": "Athletico-PR",
+   "visitante": "Atlético-GO",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1489.0,
+   "eloVisitante": 1448.1
+  },
+  {
+   "rodada": 5,
+   "data": "2010-05-29",
+   "mandante": "Avaí",
+   "visitante": "Vitória",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1529.8,
+   "eloVisitante": 1483.1
+  },
+  {
+   "rodada": 5,
+   "data": "2010-05-29",
+   "mandante": "Flamengo",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1599.4,
+   "eloVisitante": 1562.1
+  },
+  {
+   "rodada": 5,
+   "data": "2010-05-29",
+   "mandante": "Palmeiras",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1522.5,
+   "eloVisitante": 1488.9
+  },
+  {
+   "rodada": 6,
+   "data": "2010-06-02",
+   "mandante": "Athletico-PR",
+   "visitante": "Botafogo",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1486.9,
+   "eloVisitante": 1561.4
+  },
+  {
+   "rodada": 6,
+   "data": "2010-06-02",
+   "mandante": "Fluminense",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1541.0,
+   "eloVisitante": 1485.2
+  },
+  {
+   "rodada": 6,
+   "data": "2010-06-02",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Atlético-GO",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1490.9,
+   "eloVisitante": 1435.6
+  },
+  {
+   "rodada": 6,
+   "data": "2010-06-02",
+   "mandante": "Ceará",
+   "visitante": "Avaí",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1494.8,
+   "eloVisitante": 1527.7
+  },
+  {
+   "rodada": 6,
+   "data": "2010-06-02",
+   "mandante": "Cruzeiro",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1562.1,
+   "eloVisitante": 1565.5
+  },
+  {
+   "rodada": 6,
+   "data": "2010-06-02",
+   "mandante": "Palmeiras",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1520.5,
+   "eloVisitante": 1597.4
+  },
+  {
+   "rodada": 6,
+   "data": "2010-06-02",
+   "mandante": "Goiás",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1510.9,
+   "eloVisitante": 1574.7
+  },
+  {
+   "rodada": 6,
+   "data": "2010-06-03",
+   "mandante": "Grêmio",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1564.1,
+   "eloVisitante": 1492.3
+  },
+  {
+   "rodada": 6,
+   "data": "2010-06-03",
+   "mandante": "Vasco",
+   "visitante": "Guarani",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1523.9,
+   "eloVisitante": 1433.5
+  },
+  {
+   "rodada": 6,
+   "data": "2010-06-03",
+   "mandante": "Corinthians",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1558.5,
+   "eloVisitante": 1555.9
+  },
+  {
+   "rodada": 7,
+   "data": "2010-06-05",
+   "mandante": "Avaí",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1521.0,
+   "eloVisitante": 1544.2
+  },
+  {
+   "rodada": 7,
+   "data": "2010-06-05",
+   "mandante": "Flamengo",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1603.2,
+   "eloVisitante": 1515.8
+  },
+  {
+   "rodada": 7,
+   "data": "2010-06-05",
+   "mandante": "Vitória",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1482.0,
+   "eloVisitante": 1492.0
+  },
+  {
+   "rodada": 7,
+   "data": "2010-06-06",
+   "mandante": "São Paulo",
+   "visitante": "Grêmio",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1569.8,
+   "eloVisitante": 1567.1
+  },
+  {
+   "rodada": 7,
+   "data": "2010-06-06",
+   "mandante": "Santos",
+   "visitante": "Vasco",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1566.9,
+   "eloVisitante": 1515.8
+  },
+  {
+   "rodada": 7,
+   "data": "2010-06-06",
+   "mandante": "Atlético-MG",
+   "visitante": "Ceará",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1489.3,
+   "eloVisitante": 1501.5
+  },
+  {
+   "rodada": 7,
+   "data": "2010-06-06",
+   "mandante": "Botafogo",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1556.3,
+   "eloVisitante": 1564.4
+  },
+  {
+   "rodada": 7,
+   "data": "2010-06-06",
+   "mandante": "Guarani",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1441.6,
+   "eloVisitante": 1494.1
+  },
+  {
+   "rodada": 7,
+   "data": "2010-06-06",
+   "mandante": "Internacional",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1550.0,
+   "eloVisitante": 1514.8
+  },
+  {
+   "rodada": 7,
+   "data": "2010-06-06",
+   "mandante": "Atlético-GO",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1432.4,
+   "eloVisitante": 1560.7
+  },
+  {
+   "rodada": 8,
+   "data": "2010-07-14",
+   "mandante": "Grêmio",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1561.2,
+   "eloVisitante": 1486.1
+  },
+  {
+   "rodada": 8,
+   "data": "2010-07-14",
+   "mandante": "Athletico-PR",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1487.9,
+   "eloVisitante": 1554.7
+  },
+  {
+   "rodada": 8,
+   "data": "2010-07-14",
+   "mandante": "São Paulo",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1575.7,
+   "eloVisitante": 1509.4
+  },
+  {
+   "rodada": 8,
+   "data": "2010-07-14",
+   "mandante": "Flamengo",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1595.1,
+   "eloVisitante": 1554.9
+  },
+  {
+   "rodada": 8,
+   "data": "2010-07-14",
+   "mandante": "Ceará",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1508.3,
+   "eloVisitante": 1565.7
+  },
+  {
+   "rodada": 8,
+   "data": "2010-07-14",
+   "mandante": "Goiás",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1523.9,
+   "eloVisitante": 1509.7
+  },
+  {
+   "rodada": 8,
+   "data": "2010-07-14",
+   "mandante": "Guarani",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1446.4,
+   "eloVisitante": 1548.0
+  },
+  {
+   "rodada": 8,
+   "data": "2010-07-15",
+   "mandante": "Palmeiras",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1516.8,
+   "eloVisitante": 1573.0
+  },
+  {
+   "rodada": 8,
+   "data": "2010-07-15",
+   "mandante": "Atlético-MG",
+   "visitante": "Atlético-GO",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1482.5,
+   "eloVisitante": 1438.3
+  },
+  {
+   "rodada": 8,
+   "data": "2010-07-15",
+   "mandante": "Fluminense",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1555.8,
+   "eloVisitante": 1489.3
+  },
+  {
+   "rodada": 9,
+   "data": "2010-07-17",
+   "mandante": "Vasco",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1511.4,
+   "eloVisitante": 1479.0
+  },
+  {
+   "rodada": 9,
+   "data": "2010-07-17",
+   "mandante": "Vitória",
+   "visitante": "São Paulo",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1488.6,
+   "eloVisitante": 1567.8
+  },
+  {
+   "rodada": 9,
+   "data": "2010-07-18",
+   "mandante": "Internacional",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1557.4,
+   "eloVisitante": 1507.7
+  },
+  {
+   "rodada": 9,
+   "data": "2010-07-18",
+   "mandante": "Atlético-GO",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1435.0,
+   "eloVisitante": 1598.5
+  },
+  {
+   "rodada": 9,
+   "data": "2010-07-18",
+   "mandante": "Corinthians",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1566.4,
+   "eloVisitante": 1485.9
+  },
+  {
+   "rodada": 9,
+   "data": "2010-07-18",
+   "mandante": "Avaí",
+   "visitante": "Palmeiras",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1517.3,
+   "eloVisitante": 1521.6
+  },
+  {
+   "rodada": 9,
+   "data": "2010-07-18",
+   "mandante": "Santos",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1568.2,
+   "eloVisitante": 1553.4
+  },
+  {
+   "rodada": 9,
+   "data": "2010-07-18",
+   "mandante": "Cruzeiro",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1563.6,
+   "eloVisitante": 1522.2
+  },
+  {
+   "rodada": 9,
+   "data": "2010-07-18",
+   "mandante": "Botafogo",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1551.5,
+   "eloVisitante": 1436.9
+  },
+  {
+   "rodada": 9,
+   "data": "2010-07-18",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1491.7,
+   "eloVisitante": 1558.7
+  },
+  {
+   "rodada": 10,
+   "data": "2010-07-21",
+   "mandante": "São Paulo",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1562.7,
+   "eloVisitante": 1499.2
+  },
+  {
+   "rodada": 10,
+   "data": "2010-07-21",
+   "mandante": "Atlético-MG",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1483.0,
+   "eloVisitante": 1560.7
+  },
+  {
+   "rodada": 10,
+   "data": "2010-07-21",
+   "mandante": "Vitória",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1493.8,
+   "eloVisitante": 1518.8
+  },
+  {
+   "rodada": 10,
+   "data": "2010-07-21",
+   "mandante": "Flamengo",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1602.9,
+   "eloVisitante": 1523.3
+  },
+  {
+   "rodada": 10,
+   "data": "2010-07-21",
+   "mandante": "Atlético-GO",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1430.6,
+   "eloVisitante": 1569.2
+  },
+  {
+   "rodada": 10,
+   "data": "2010-07-21",
+   "mandante": "Grêmio",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1551.2,
+   "eloVisitante": 1516.6
+  },
+  {
+   "rodada": 10,
+   "data": "2010-07-21",
+   "mandante": "Athletico-PR",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1473.7,
+   "eloVisitante": 1561.0
+  },
+  {
+   "rodada": 10,
+   "data": "2010-07-22",
+   "mandante": "Guarani",
+   "visitante": "Ceará",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1439.9,
+   "eloVisitante": 1504.4
+  },
+  {
+   "rodada": 10,
+   "data": "2010-07-22",
+   "mandante": "Palmeiras",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1515.5,
+   "eloVisitante": 1548.6
+  },
+  {
+   "rodada": 10,
+   "data": "2010-07-22",
+   "mandante": "Fluminense",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1560.5,
+   "eloVisitante": 1567.0
+  },
+  {
+   "rodada": 11,
+   "data": "2010-07-24",
+   "mandante": "Vasco",
+   "visitante": "Atlético-GO",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1518.6,
+   "eloVisitante": 1439.7
+  },
+  {
+   "rodada": 11,
+   "data": "2010-07-24",
+   "mandante": "Avaí",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1525.9,
+   "eloVisitante": 1477.2
+  },
+  {
+   "rodada": 11,
+   "data": "2010-07-24",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Vitória",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1501.5,
+   "eloVisitante": 1492.7
+  },
+  {
+   "rodada": 11,
+   "data": "2010-07-25",
+   "mandante": "Santos",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1553.1,
+   "eloVisitante": 1560.3
+  },
+  {
+   "rodada": 11,
+   "data": "2010-07-25",
+   "mandante": "Cruzeiro",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1562.9,
+   "eloVisitante": 1549.2
+  },
+  {
+   "rodada": 11,
+   "data": "2010-07-25",
+   "mandante": "Internacional",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1566.4,
+   "eloVisitante": 1600.3
+  },
+  {
+   "rodada": 11,
+   "data": "2010-07-25",
+   "mandante": "Goiás",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1520.0,
+   "eloVisitante": 1481.7
+  },
+  {
+   "rodada": 11,
+   "data": "2010-07-25",
+   "mandante": "Ceará",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1504.9,
+   "eloVisitante": 1514.5
+  },
+  {
+   "rodada": 11,
+   "data": "2010-07-25",
+   "mandante": "Corinthians",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1560.1,
+   "eloVisitante": 1439.4
+  },
+  {
+   "rodada": 11,
+   "data": "2010-07-25",
+   "mandante": "Botafogo",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1549.5,
+   "eloVisitante": 1564.6
+  },
+  {
+   "rodada": 12,
+   "data": "2010-07-31",
+   "mandante": "São Paulo",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1556.2,
+   "eloVisitante": 1503.5
+  },
+  {
+   "rodada": 12,
+   "data": "2010-07-31",
+   "mandante": "Fluminense",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1565.9,
+   "eloVisitante": 1492.9
+  },
+  {
+   "rodada": 12,
+   "data": "2010-07-31",
+   "mandante": "Atlético-GO",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1435.4,
+   "eloVisitante": 1435.8
+  },
+  {
+   "rodada": 12,
+   "data": "2010-08-01",
+   "mandante": "Palmeiras",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1515.9,
+   "eloVisitante": 1563.7
+  },
+  {
+   "rodada": 12,
+   "data": "2010-08-01",
+   "mandante": "Vitória",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1494.3,
+   "eloVisitante": 1548.3
+  },
+  {
+   "rodada": 12,
+   "data": "2010-08-01",
+   "mandante": "Internacional",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1570.9,
+   "eloVisitante": 1550.9
+  },
+  {
+   "rodada": 12,
+   "data": "2010-08-01",
+   "mandante": "Avaí",
+   "visitante": "Goiás",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1523.7,
+   "eloVisitante": 1508.7
+  },
+  {
+   "rodada": 12,
+   "data": "2010-08-01",
+   "mandante": "Atlético-MG",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1479.4,
+   "eloVisitante": 1561.3
+  },
+  {
+   "rodada": 12,
+   "data": "2010-08-01",
+   "mandante": "Flamengo",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1595.9,
+   "eloVisitante": 1523.0
+  },
+  {
+   "rodada": 12,
+   "data": "2010-08-01",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1499.9,
+   "eloVisitante": 1557.2
+  },
+  {
+   "rodada": 13,
+   "data": "2010-08-07",
+   "mandante": "Botafogo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1557.5,
+   "eloVisitante": 1473.7
+  },
+  {
+   "rodada": 13,
+   "data": "2010-08-07",
+   "mandante": "Guarani",
+   "visitante": "Avaí",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1437.2,
+   "eloVisitante": 1530.3
+  },
+  {
+   "rodada": 13,
+   "data": "2010-08-08",
+   "mandante": "Corinthians",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1564.5,
+   "eloVisitante": 1593.4
+  },
+  {
+   "rodada": 13,
+   "data": "2010-08-08",
+   "mandante": "Goiás",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1502.2,
+   "eloVisitante": 1515.1
+  },
+  {
+   "rodada": 13,
+   "data": "2010-08-08",
+   "mandante": "Ceará",
+   "visitante": "Atlético-GO",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1500.3,
+   "eloVisitante": 1433.9
+  },
+  {
+   "rodada": 13,
+   "data": "2010-08-08",
+   "mandante": "Vasco",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1525.4,
+   "eloVisitante": 1485.1
+  },
+  {
+   "rodada": 13,
+   "data": "2010-08-08",
+   "mandante": "Cruzeiro",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1566.9,
+   "eloVisitante": 1490.8
+  },
+  {
+   "rodada": 13,
+   "data": "2010-08-08",
+   "mandante": "Grêmio",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1552.7,
+   "eloVisitante": 1570.3
+  },
+  {
+   "rodada": 13,
+   "data": "2010-08-08",
+   "mandante": "Athletico-PR",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1488.4,
+   "eloVisitante": 1559.5
+  },
+  {
+   "rodada": 14,
+   "data": "2010-08-14",
+   "mandante": "Flamengo",
+   "visitante": "Ceará",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1589.0,
+   "eloVisitante": 1497.9
+  },
+  {
+   "rodada": 14,
+   "data": "2010-08-14",
+   "mandante": "Palmeiras",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1516.4,
+   "eloVisitante": 1488.0
+  },
+  {
+   "rodada": 14,
+   "data": "2010-08-14",
+   "mandante": "Atlético-GO",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1436.3,
+   "eloVisitante": 1562.4
+  },
+  {
+   "rodada": 14,
+   "data": "2010-08-14",
+   "mandante": "Atlético-MG",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1468.7,
+   "eloVisitante": 1446.7
+  },
+  {
+   "rodada": 14,
+   "data": "2010-08-15",
+   "mandante": "São Paulo",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1559.9,
+   "eloVisitante": 1564.4
+  },
+  {
+   "rodada": 14,
+   "data": "2010-08-15",
+   "mandante": "Fluminense",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1577.0,
+   "eloVisitante": 1569.1
+  },
+  {
+   "rodada": 14,
+   "data": "2010-08-15",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1493.3,
+   "eloVisitante": 1528.8
+  },
+  {
+   "rodada": 14,
+   "data": "2010-08-15",
+   "mandante": "Avaí",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1520.9,
+   "eloVisitante": 1568.9
+  },
+  {
+   "rodada": 14,
+   "data": "2010-08-15",
+   "mandante": "Vitória",
+   "visitante": "Santos",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1481.7,
+   "eloVisitante": 1566.3
+  },
+  {
+   "rodada": 14,
+   "data": "2010-08-15",
+   "mandante": "Grêmio",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1546.0,
+   "eloVisitante": 1500.9
+  },
+  {
+   "rodada": 15,
+   "data": "2010-08-21",
+   "mandante": "Goiás",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1495.9,
+   "eloVisitante": 1486.9
+  },
+  {
+   "rodada": 15,
+   "data": "2010-08-21",
+   "mandante": "Ceará",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1495.2,
+   "eloVisitante": 1551.0
+  },
+  {
+   "rodada": 15,
+   "data": "2010-08-21",
+   "mandante": "Botafogo",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1569.9,
+   "eloVisitante": 1525.5
+  },
+  {
+   "rodada": 15,
+   "data": "2010-08-22",
+   "mandante": "Santos",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1558.4,
+   "eloVisitante": 1474.2
+  },
+  {
+   "rodada": 15,
+   "data": "2010-08-22",
+   "mandante": "Internacional",
+   "visitante": "Atlético-GO",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1562.4,
+   "eloVisitante": 1428.8
+  },
+  {
+   "rodada": 15,
+   "data": "2010-08-22",
+   "mandante": "Athletico-PR",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1482.7,
+   "eloVisitante": 1591.7
+  },
+  {
+   "rodada": 15,
+   "data": "2010-08-22",
+   "mandante": "Guarani",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1441.2,
+   "eloVisitante": 1521.8
+  },
+  {
+   "rodada": 15,
+   "data": "2010-08-22",
+   "mandante": "Cruzeiro",
+   "visitante": "Vitória",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1565.8,
+   "eloVisitante": 1489.6
+  },
+  {
+   "rodada": 15,
+   "data": "2010-08-22",
+   "mandante": "Vasco",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1535.3,
+   "eloVisitante": 1583.7
+  },
+  {
+   "rodada": 15,
+   "data": "2010-08-22",
+   "mandante": "Corinthians",
+   "visitante": "São Paulo",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1564.2,
+   "eloVisitante": 1558.5
+  },
+  {
+   "rodada": 16,
+   "data": "2010-08-25",
+   "mandante": "Goiás",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1488.8,
+   "eloVisitante": 1584.5
+  },
+  {
+   "rodada": 16,
+   "data": "2010-08-25",
+   "mandante": "Botafogo",
+   "visitante": "Ceará",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1573.3,
+   "eloVisitante": 1500.0
+  },
+  {
+   "rodada": 16,
+   "data": "2010-08-25",
+   "mandante": "Avaí",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1522.2,
+   "eloVisitante": 1559.2
+  },
+  {
+   "rodada": 16,
+   "data": "2010-08-25",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1494.0,
+   "eloVisitante": 1488.3
+  },
+  {
+   "rodada": 16,
+   "data": "2010-08-25",
+   "mandante": "São Paulo",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1551.7,
+   "eloVisitante": 1534.5
+  },
+  {
+   "rodada": 16,
+   "data": "2010-08-25",
+   "mandante": "Cruzeiro",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1557.9,
+   "eloVisitante": 1571.0
+  },
+  {
+   "rodada": 16,
+   "data": "2010-08-25",
+   "mandante": "Grêmio",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1546.2,
+   "eloVisitante": 1562.7
+  },
+  {
+   "rodada": 16,
+   "data": "2010-08-26",
+   "mandante": "Vitória",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1497.6,
+   "eloVisitante": 1440.9
+  },
+  {
+   "rodada": 16,
+   "data": "2010-08-26",
+   "mandante": "Flamengo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1586.1,
+   "eloVisitante": 1469.9
+  },
+  {
+   "rodada": 16,
+   "data": "2010-08-26",
+   "mandante": "Palmeiras",
+   "visitante": "Atlético-GO",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1522.0,
+   "eloVisitante": 1432.0
+  },
+  {
+   "rodada": 17,
+   "data": "2010-08-28",
+   "mandante": "Santos",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1569.3,
+   "eloVisitante": 1479.2
+  },
+  {
+   "rodada": 17,
+   "data": "2010-08-28",
+   "mandante": "Internacional",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1565.6,
+   "eloVisitante": 1576.3
+  },
+  {
+   "rodada": 17,
+   "data": "2010-08-28",
+   "mandante": "Vasco",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1536.2,
+   "eloVisitante": 1562.0
+  },
+  {
+   "rodada": 17,
+   "data": "2010-08-28",
+   "mandante": "Ceará",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1497.0,
+   "eloVisitante": 1487.0
+  },
+  {
+   "rodada": 17,
+   "data": "2010-08-29",
+   "mandante": "Corinthians",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1566.8,
+   "eloVisitante": 1495.3
+  },
+  {
+   "rodada": 17,
+   "data": "2010-08-29",
+   "mandante": "Guarani",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1443.2,
+   "eloVisitante": 1583.1
+  },
+  {
+   "rodada": 17,
+   "data": "2010-08-29",
+   "mandante": "Atlético-MG",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1472.9,
+   "eloVisitante": 1507.8
+  },
+  {
+   "rodada": 17,
+   "data": "2010-08-29",
+   "mandante": "Fluminense",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1594.1,
+   "eloVisitante": 1549.9
+  },
+  {
+   "rodada": 17,
+   "data": "2010-08-29",
+   "mandante": "Atlético-GO",
+   "visitante": "Avaí",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1446.2,
+   "eloVisitante": 1515.8
+  },
+  {
+   "rodada": 17,
+   "data": "2010-08-29",
+   "mandante": "Athletico-PR",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1495.3,
+   "eloVisitante": 1539.5
+  },
+  {
+   "rodada": 18,
+   "data": "2010-09-01",
+   "mandante": "Grêmio",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1540.3,
+   "eloVisitante": 1449.3
+  },
+  {
+   "rodada": 18,
+   "data": "2010-09-01",
+   "mandante": "Vitória",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1492.3,
+   "eloVisitante": 1569.7
+  },
+  {
+   "rodada": 18,
+   "data": "2010-09-01",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1488.6,
+   "eloVisitante": 1572.1
+  },
+  {
+   "rodada": 18,
+   "data": "2010-09-01",
+   "mandante": "Goiás",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1475.1,
+   "eloVisitante": 1466.5
+  },
+  {
+   "rodada": 18,
+   "data": "2010-09-01",
+   "mandante": "Cruzeiro",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1563.1,
+   "eloVisitante": 1577.0
+  },
+  {
+   "rodada": 18,
+   "data": "2010-09-01",
+   "mandante": "Athletico-PR",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1494.5,
+   "eloVisitante": 1495.4
+  },
+  {
+   "rodada": 18,
+   "data": "2010-09-01",
+   "mandante": "Fluminense",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1592.0,
+   "eloVisitante": 1514.2
+  },
+  {
+   "rodada": 18,
+   "data": "2010-09-02",
+   "mandante": "Santos",
+   "visitante": "Avaí",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1573.5,
+   "eloVisitante": 1516.2
+  },
+  {
+   "rodada": 18,
+   "data": "2010-09-02",
+   "mandante": "São Paulo",
+   "visitante": "Atlético-GO",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1552.0,
+   "eloVisitante": 1445.8
+  },
+  {
+   "rodada": 19,
+   "data": "2010-09-04",
+   "mandante": "Ceará",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1491.4,
+   "eloVisitante": 1535.1
+  },
+  {
+   "rodada": 19,
+   "data": "2010-09-04",
+   "mandante": "Corinthians",
+   "visitante": "Goiás",
+   "golsMandante": 5,
+   "golsVisitante": 1,
+   "eloMandante": 1569.8,
+   "eloVisitante": 1464.5
+  },
+  {
+   "rodada": 19,
+   "data": "2010-09-04",
+   "mandante": "Botafogo",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1577.8,
+   "eloVisitante": 1543.1
+  },
+  {
+   "rodada": 19,
+   "data": "2010-09-05",
+   "mandante": "Flamengo",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1572.8,
+   "eloVisitante": 1576.7
+  },
+  {
+   "rodada": 19,
+   "data": "2010-09-05",
+   "mandante": "Guarani",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1446.6,
+   "eloVisitante": 1589.4
+  },
+  {
+   "rodada": 19,
+   "data": "2010-09-05",
+   "mandante": "Palmeiras",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1516.7,
+   "eloVisitante": 1567.3
+  },
+  {
+   "rodada": 19,
+   "data": "2010-09-05",
+   "mandante": "Avaí",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1513.1,
+   "eloVisitante": 1498.5
+  },
+  {
+   "rodada": 19,
+   "data": "2010-09-05",
+   "mandante": "Atlético-MG",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1477.1,
+   "eloVisitante": 1554.6
+  },
+  {
+   "rodada": 19,
+   "data": "2010-09-05",
+   "mandante": "Atlético-GO",
+   "visitante": "Vitória",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1443.2,
+   "eloVisitante": 1492.0
+  },
+  {
+   "rodada": 19,
+   "data": "2010-09-05",
+   "mandante": "Internacional",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1570.0,
+   "eloVisitante": 1482.9
+  },
+  {
+   "rodada": 20,
+   "data": "2010-09-08",
+   "mandante": "Fluminense",
+   "visitante": "Ceará",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1583.3,
+   "eloVisitante": 1482.0
+  },
+  {
+   "rodada": 20,
+   "data": "2010-09-08",
+   "mandante": "Cruzeiro",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1573.5,
+   "eloVisitante": 1574.2
+  },
+  {
+   "rodada": 20,
+   "data": "2010-09-08",
+   "mandante": "Grêmio",
+   "visitante": "Atlético-GO",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1545.1,
+   "eloVisitante": 1451.4
+  },
+  {
+   "rodada": 20,
+   "data": "2010-09-08",
+   "mandante": "Goiás",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1459.6,
+   "eloVisitante": 1452.7
+  },
+  {
+   "rodada": 20,
+   "data": "2010-09-08",
+   "mandante": "São Paulo",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1560.4,
+   "eloVisitante": 1571.4
+  },
+  {
+   "rodada": 20,
+   "data": "2010-09-08",
+   "mandante": "Vitória",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1483.8,
+   "eloVisitante": 1510.6
+  },
+  {
+   "rodada": 20,
+   "data": "2010-09-08",
+   "mandante": "Athletico-PR",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1505.6,
+   "eloVisitante": 1574.7
+  },
+  {
+   "rodada": 20,
+   "data": "2010-09-09",
+   "mandante": "Santos",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1578.1,
+   "eloVisitante": 1575.8
+  },
+  {
+   "rodada": 20,
+   "data": "2010-09-09",
+   "mandante": "Vasco",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1544.5,
+   "eloVisitante": 1471.3
+  },
+  {
+   "rodada": 20,
+   "data": "2010-09-09",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1478.7,
+   "eloVisitante": 1505.9
+  },
+  {
+   "rodada": 21,
+   "data": "2010-09-11",
+   "mandante": "Flamengo",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1565.2,
+   "eloVisitante": 1482.7
+  },
+  {
+   "rodada": 21,
+   "data": "2010-09-11",
+   "mandante": "Corinthians",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1575.1,
+   "eloVisitante": 1549.2
+  },
+  {
+   "rodada": 21,
+   "data": "2010-09-11",
+   "mandante": "Atlético-GO",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1447.3,
+   "eloVisitante": 1587.2
+  },
+  {
+   "rodada": 21,
+   "data": "2010-09-12",
+   "mandante": "Palmeiras",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1511.6,
+   "eloVisitante": 1542.1
+  },
+  {
+   "rodada": 21,
+   "data": "2010-09-12",
+   "mandante": "Botafogo",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1582.8,
+   "eloVisitante": 1566.6
+  },
+  {
+   "rodada": 21,
+   "data": "2010-09-12",
+   "mandante": "Atlético-MG",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1473.8,
+   "eloVisitante": 1477.7
+  },
+  {
+   "rodada": 21,
+   "data": "2010-09-12",
+   "mandante": "Avaí",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1507.0,
+   "eloVisitante": 1577.5
+  },
+  {
+   "rodada": 21,
+   "data": "2010-09-12",
+   "mandante": "Guarani",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1446.9,
+   "eloVisitante": 1505.2
+  },
+  {
+   "rodada": 21,
+   "data": "2010-09-12",
+   "mandante": "Internacional",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1570.3,
+   "eloVisitante": 1465.4
+  },
+  {
+   "rodada": 21,
+   "data": "2010-09-12",
+   "mandante": "Ceará",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1478.0,
+   "eloVisitante": 1571.1
+  },
+  {
+   "rodada": 22,
+   "data": "2010-09-15",
+   "mandante": "Santos",
+   "visitante": "Atlético-GO",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1565.8,
+   "eloVisitante": 1453.4
+  },
+  {
+   "rodada": 22,
+   "data": "2010-09-15",
+   "mandante": "Cruzeiro",
+   "visitante": "Guarani",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1583.3,
+   "eloVisitante": 1451.8
+  },
+  {
+   "rodada": 22,
+   "data": "2010-09-15",
+   "mandante": "Goiás",
+   "visitante": "Botafogo",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1468.3,
+   "eloVisitante": 1588.4
+  },
+  {
+   "rodada": 22,
+   "data": "2010-09-15",
+   "mandante": "Athletico-PR",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1500.3,
+   "eloVisitante": 1477.8
+  },
+  {
+   "rodada": 22,
+   "data": "2010-09-15",
+   "mandante": "Fluminense",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1581.1,
+   "eloVisitante": 1567.8
+  },
+  {
+   "rodada": 22,
+   "data": "2010-09-15",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1473.6,
+   "eloVisitante": 1562.6
+  },
+  {
+   "rodada": 22,
+   "data": "2010-09-15",
+   "mandante": "Grêmio",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1556.5,
+   "eloVisitante": 1510.6
+  },
+  {
+   "rodada": 22,
+   "data": "2010-09-15",
+   "mandante": "Vitória",
+   "visitante": "Ceará",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1485.3,
+   "eloVisitante": 1483.4
+  },
+  {
+   "rodada": 22,
+   "data": "2010-09-16",
+   "mandante": "São Paulo",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1561.0,
+   "eloVisitante": 1567.4
+  },
+  {
+   "rodada": 22,
+   "data": "2010-09-16",
+   "mandante": "Vasco",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1543.1,
+   "eloVisitante": 1501.1
+  },
+  {
+   "rodada": 23,
+   "data": "2010-09-18",
+   "mandante": "Corinthians",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1575.0,
+   "eloVisitante": 1468.1
+  },
+  {
+   "rodada": 23,
+   "data": "2010-09-18",
+   "mandante": "Botafogo",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1578.2,
+   "eloVisitante": 1586.8
+  },
+  {
+   "rodada": 23,
+   "data": "2010-09-18",
+   "mandante": "Atlético-GO",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1449.7,
+   "eloVisitante": 1504.0
+  },
+  {
+   "rodada": 23,
+   "data": "2010-09-19",
+   "mandante": "Palmeiras",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1518.2,
+   "eloVisitante": 1550.7
+  },
+  {
+   "rodada": 23,
+   "data": "2010-09-19",
+   "mandante": "Guarani",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1448.3,
+   "eloVisitante": 1569.5
+  },
+  {
+   "rodada": 23,
+   "data": "2010-09-19",
+   "mandante": "Atlético-MG",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1474.2,
+   "eloVisitante": 1483.8
+  },
+  {
+   "rodada": 23,
+   "data": "2010-09-19",
+   "mandante": "Internacional",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1577.7,
+   "eloVisitante": 1541.0
+  },
+  {
+   "rodada": 23,
+   "data": "2010-09-19",
+   "mandante": "Flamengo",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1568.2,
+   "eloVisitante": 1574.0
+  },
+  {
+   "rodada": 23,
+   "data": "2010-09-19",
+   "mandante": "Avaí",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1503.2,
+   "eloVisitante": 1548.9
+  },
+  {
+   "rodada": 23,
+   "data": "2010-09-19",
+   "mandante": "Ceará",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1484.9,
+   "eloVisitante": 1478.5
+  },
+  {
+   "rodada": 24,
+   "data": "2010-09-22",
+   "mandante": "São Paulo",
+   "visitante": "Guarani",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1560.4,
+   "eloVisitante": 1448.7
+  },
+  {
+   "rodada": 24,
+   "data": "2010-09-22",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1463.5,
+   "eloVisitante": 1508.5
+  },
+  {
+   "rodada": 24,
+   "data": "2010-09-22",
+   "mandante": "Cruzeiro",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1588.2,
+   "eloVisitante": 1483.3
+  },
+  {
+   "rodada": 24,
+   "data": "2010-09-22",
+   "mandante": "Goiás",
+   "visitante": "Atlético-GO",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1480.0,
+   "eloVisitante": 1443.5
+  },
+  {
+   "rodada": 24,
+   "data": "2010-09-22",
+   "mandante": "Vasco",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1537.6,
+   "eloVisitante": 1576.9
+  },
+  {
+   "rodada": 24,
+   "data": "2010-09-22",
+   "mandante": "Athletico-PR",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1510.1,
+   "eloVisitante": 1581.1
+  },
+  {
+   "rodada": 24,
+   "data": "2010-09-22",
+   "mandante": "Grêmio",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1559.8,
+   "eloVisitante": 1566.8
+  },
+  {
+   "rodada": 24,
+   "data": "2010-09-22",
+   "mandante": "Santos",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1569.1,
+   "eloVisitante": 1579.5
+  },
+  {
+   "rodada": 24,
+   "data": "2010-09-23",
+   "mandante": "Fluminense",
+   "visitante": "Atlético-MG",
+   "golsMandante": 5,
+   "golsVisitante": 1,
+   "eloMandante": 1575.4,
+   "eloVisitante": 1467.4
+  },
+  {
+   "rodada": 24,
+   "data": "2010-09-23",
+   "mandante": "Vitória",
+   "visitante": "Avaí",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1490.6,
+   "eloVisitante": 1492.3
+  },
+  {
+   "rodada": 25,
+   "data": "2010-09-25",
+   "mandante": "Santos",
+   "visitante": "Cruzeiro",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1562.4,
+   "eloVisitante": 1592.1
+  },
+  {
+   "rodada": 25,
+   "data": "2010-09-25",
+   "mandante": "São Paulo",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1562.9,
+   "eloVisitante": 1468.9
+  },
+  {
+   "rodada": 25,
+   "data": "2010-09-25",
+   "mandante": "Guarani",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1446.2,
+   "eloVisitante": 1536.7
+  },
+  {
+   "rodada": 25,
+   "data": "2010-09-25",
+   "mandante": "Atlético-GO",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1454.7,
+   "eloVisitante": 1457.3
+  },
+  {
+   "rodada": 25,
+   "data": "2010-09-25",
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1568.2,
+   "eloVisitante": 1514.8
+  },
+  {
+   "rodada": 25,
+   "data": "2010-09-26",
+   "mandante": "Internacional",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1576.1,
+   "eloVisitante": 1586.2
+  },
+  {
+   "rodada": 25,
+   "data": "2010-09-26",
+   "mandante": "Vitória",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1497.6,
+   "eloVisitante": 1580.2
+  },
+  {
+   "rodada": 25,
+   "data": "2010-09-26",
+   "mandante": "Botafogo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1577.8,
+   "eloVisitante": 1515.1
+  },
+  {
+   "rodada": 25,
+   "data": "2010-09-26",
+   "mandante": "Avaí",
+   "visitante": "Ceará",
+   "golsMandante": 5,
+   "golsVisitante": 0,
+   "eloMandante": 1485.3,
+   "eloVisitante": 1479.4
+  },
+  {
+   "rodada": 25,
+   "data": "2010-09-26",
+   "mandante": "Atlético-MG",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1462.6,
+   "eloVisitante": 1558.4
+  },
+  {
+   "rodada": 26,
+   "data": "2010-09-28",
+   "mandante": "Vasco",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1531.3,
+   "eloVisitante": 1570.1
+  },
+  {
+   "rodada": 26,
+   "data": "2010-09-28",
+   "mandante": "Goiás",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1483.2,
+   "eloVisitante": 1556.7
+  },
+  {
+   "rodada": 26,
+   "data": "2010-09-29",
+   "mandante": "Palmeiras",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1526.3,
+   "eloVisitante": 1580.2
+  },
+  {
+   "rodada": 26,
+   "data": "2010-09-29",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Guarani",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1450.3,
+   "eloVisitante": 1451.5
+  },
+  {
+   "rodada": 26,
+   "data": "2010-09-29",
+   "mandante": "Cruzeiro",
+   "visitante": "Atlético-GO",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1584.3,
+   "eloVisitante": 1461.7
+  },
+  {
+   "rodada": 26,
+   "data": "2010-09-29",
+   "mandante": "Athletico-PR",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1517.5,
+   "eloVisitante": 1491.9
+  },
+  {
+   "rodada": 26,
+   "data": "2010-09-29",
+   "mandante": "Fluminense",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1585.9,
+   "eloVisitante": 1493.0
+  },
+  {
+   "rodada": 26,
+   "data": "2010-09-29",
+   "mandante": "Grêmio",
+   "visitante": "São Paulo",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1563.9,
+   "eloVisitante": 1548.6
+  },
+  {
+   "rodada": 26,
+   "data": "2010-09-29",
+   "mandante": "Corinthians",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1582.1,
+   "eloVisitante": 1575.4
+  },
+  {
+   "rodada": 26,
+   "data": "2010-09-29",
+   "mandante": "Ceará",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1471.7,
+   "eloVisitante": 1457.1
+  },
+  {
+   "rodada": 27,
+   "data": "2010-10-01",
+   "mandante": "Vasco",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1538.1,
+   "eloVisitante": 1482.8
+  },
+  {
+   "rodada": 27,
+   "data": "2010-10-02",
+   "mandante": "Santos",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1563.3,
+   "eloVisitante": 1533.4
+  },
+  {
+   "rodada": 27,
+   "data": "2010-10-02",
+   "mandante": "Corinthians",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1580.5,
+   "eloVisitante": 1470.0
+  },
+  {
+   "rodada": 27,
+   "data": "2010-10-02",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1456.3,
+   "eloVisitante": 1588.6
+  },
+  {
+   "rodada": 27,
+   "data": "2010-10-02",
+   "mandante": "Vitória",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1488.3,
+   "eloVisitante": 1569.5
+  },
+  {
+   "rodada": 27,
+   "data": "2010-10-02",
+   "mandante": "Cruzeiro",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1588.5,
+   "eloVisitante": 1521.1
+  },
+  {
+   "rodada": 27,
+   "data": "2010-10-02",
+   "mandante": "Botafogo",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1577.0,
+   "eloVisitante": 1557.0
+  },
+  {
+   "rodada": 27,
+   "data": "2010-10-02",
+   "mandante": "Internacional",
+   "visitante": "Guarani",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1573.0,
+   "eloVisitante": 1445.5
+  },
+  {
+   "rodada": 27,
+   "data": "2010-10-02",
+   "mandante": "Avaí",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1490.3,
+   "eloVisitante": 1543.0
+  },
+  {
+   "rodada": 27,
+   "data": "2010-10-02",
+   "mandante": "Atlético-GO",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1457.5,
+   "eloVisitante": 1458.8
+  },
+  {
+   "rodada": 28,
+   "data": "2010-10-06",
+   "mandante": "Fluminense",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1588.0,
+   "eloVisitante": 1561.3
+  },
+  {
+   "rodada": 28,
+   "data": "2010-10-06",
+   "mandante": "Grêmio",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1579.5,
+   "eloVisitante": 1456.8
+  },
+  {
+   "rodada": 28,
+   "data": "2010-10-06",
+   "mandante": "Guarani",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1441.4,
+   "eloVisitante": 1575.2
+  },
+  {
+   "rodada": 28,
+   "data": "2010-10-06",
+   "mandante": "Ceará",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1472.9,
+   "eloVisitante": 1577.1
+  },
+  {
+   "rodada": 28,
+   "data": "2010-10-06",
+   "mandante": "Athletico-PR",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1523.5,
+   "eloVisitante": 1541.4
+  },
+  {
+   "rodada": 28,
+   "data": "2010-10-06",
+   "mandante": "São Paulo",
+   "visitante": "Vitória",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1543.7,
+   "eloVisitante": 1478.3
+  },
+  {
+   "rodada": 28,
+   "data": "2010-10-06",
+   "mandante": "Atlético-MG",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1465.7,
+   "eloVisitante": 1577.6
+  },
+  {
+   "rodada": 28,
+   "data": "2010-10-07",
+   "mandante": "Palmeiras",
+   "visitante": "Avaí",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1535.4,
+   "eloVisitante": 1489.6
+  },
+  {
+   "rodada": 28,
+   "data": "2010-10-07",
+   "mandante": "Goiás",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1479.6,
+   "eloVisitante": 1586.1
+  },
+  {
+   "rodada": 28,
+   "data": "2010-10-07",
+   "mandante": "Flamengo",
+   "visitante": "Atlético-GO",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1558.8,
+   "eloVisitante": 1450.6
+  },
+  {
+   "rodada": 29,
+   "data": "2010-10-09",
+   "mandante": "Santos",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1574.1,
+   "eloVisitante": 1522.3
+  },
+  {
+   "rodada": 29,
+   "data": "2010-10-09",
+   "mandante": "Grêmio Prudente",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1452.3,
+   "eloVisitante": 1548.3
+  },
+  {
+   "rodada": 29,
+   "data": "2010-10-09",
+   "mandante": "Vasco",
+   "visitante": "Grêmio",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1542.6,
+   "eloVisitante": 1584.0
+  },
+  {
+   "rodada": 29,
+   "data": "2010-10-10",
+   "mandante": "Cruzeiro",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1591.4,
+   "eloVisitante": 1575.2
+  },
+  {
+   "rodada": 29,
+   "data": "2010-10-10",
+   "mandante": "Corinthians",
+   "visitante": "Atlético-GO",
+   "golsMandante": 3,
+   "golsVisitante": 4,
+   "eloMandante": 1571.9,
+   "eloVisitante": 1446.8
+  },
+  {
+   "rodada": 29,
+   "data": "2010-10-10",
+   "mandante": "Botafogo",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1574.7,
+   "eloVisitante": 1541.2
+  },
+  {
+   "rodada": 29,
+   "data": "2010-10-10",
+   "mandante": "Goiás",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1474.3,
+   "eloVisitante": 1473.7
+  },
+  {
+   "rodada": 29,
+   "data": "2010-10-10",
+   "mandante": "Avaí",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1483.8,
+   "eloVisitante": 1562.6
+  },
+  {
+   "rodada": 29,
+   "data": "2010-10-10",
+   "mandante": "Ceará",
+   "visitante": "Guarani",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1478.5,
+   "eloVisitante": 1442.0
+  },
+  {
+   "rodada": 29,
+   "data": "2010-10-10",
+   "mandante": "Internacional",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1571.6,
+   "eloVisitante": 1471.4
+  },
+  {
+   "rodada": 13,
+   "data": "2010-10-13",
+   "mandante": "Santos",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1579.0,
+   "eloVisitante": 1574.2
+  },
+  {
+   "rodada": 18,
+   "data": "2010-10-13",
+   "mandante": "Vasco",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1541.7,
+   "eloVisitante": 1563.4
+  },
+  {
+   "rodada": 30,
+   "data": "2010-10-16",
+   "mandante": "Flamengo",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1562.9,
+   "eloVisitante": 1570.3
+  },
+  {
+   "rodada": 30,
+   "data": "2010-10-16",
+   "mandante": "Athletico-PR",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1517.4,
+   "eloVisitante": 1478.3
+  },
+  {
+   "rodada": 30,
+   "data": "2010-10-17",
+   "mandante": "Atlético-MG",
+   "visitante": "Avaí",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1468.8,
+   "eloVisitante": 1483.5
+  },
+  {
+   "rodada": 30,
+   "data": "2010-10-17",
+   "mandante": "Guarani",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1436.8,
+   "eloVisitante": 1557.0
+  },
+  {
+   "rodada": 30,
+   "data": "2010-10-17",
+   "mandante": "Grêmio",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1584.9,
+   "eloVisitante": 1595.2
+  },
+  {
+   "rodada": 30,
+   "data": "2010-10-17",
+   "mandante": "Atlético-GO",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1455.3,
+   "eloVisitante": 1548.1
+  },
+  {
+   "rodada": 30,
+   "data": "2010-10-17",
+   "mandante": "Vitória",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1469.7,
+   "eloVisitante": 1446.8
+  },
+  {
+   "rodada": 30,
+   "data": "2010-10-17",
+   "mandante": "Fluminense",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1571.5,
+   "eloVisitante": 1572.7
+  },
+  {
+   "rodada": 30,
+   "data": "2010-10-17",
+   "mandante": "São Paulo",
+   "visitante": "Santos",
+   "golsMandante": 4,
+   "golsVisitante": 3,
+   "eloMandante": 1553.7,
+   "eloVisitante": 1582.9
+  },
+  {
+   "rodada": 30,
+   "data": "2010-10-17",
+   "mandante": "Palmeiras",
+   "visitante": "Ceará",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1543.1,
+   "eloVisitante": 1483.6
+  },
+  {
+   "rodada": 31,
+   "data": "2010-10-23",
+   "mandante": "Botafogo",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1574.2,
+   "eloVisitante": 1475.2
+  },
+  {
+   "rodada": 31,
+   "data": "2010-10-23",
+   "mandante": "Guarani",
+   "visitante": "Atlético-GO",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1437.2,
+   "eloVisitante": 1463.4
+  },
+  {
+   "rodada": 31,
+   "data": "2010-10-24",
+   "mandante": "Corinthians",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1556.6,
+   "eloVisitante": 1540.8
+  },
+  {
+   "rodada": 31,
+   "data": "2010-10-24",
+   "mandante": "Ceará",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1485.9,
+   "eloVisitante": 1558.1
+  },
+  {
+   "rodada": 31,
+   "data": "2010-10-24",
+   "mandante": "Goiás",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1474.8,
+   "eloVisitante": 1477.2
+  },
+  {
+   "rodada": 31,
+   "data": "2010-10-24",
+   "mandante": "Athletico-PR",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1520.8,
+   "eloVisitante": 1570.0
+  },
+  {
+   "rodada": 31,
+   "data": "2010-10-24",
+   "mandante": "Vasco",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1540.1,
+   "eloVisitante": 1570.1
+  },
+  {
+   "rodada": 31,
+   "data": "2010-10-24",
+   "mandante": "Santos",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1578.5,
+   "eloVisitante": 1441.4
+  },
+  {
+   "rodada": 31,
+   "data": "2010-10-24",
+   "mandante": "Cruzeiro",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 4,
+   "eloMandante": 1591.1,
+   "eloVisitante": 1475.0
+  },
+  {
+   "rodada": 31,
+   "data": "2010-10-24",
+   "mandante": "Grêmio",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1589.0,
+   "eloVisitante": 1563.2
+  },
+  {
+   "rodada": 32,
+   "data": "2010-10-27",
+   "mandante": "Flamengo",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1571.1,
+   "eloVisitante": 1560.4
+  },
+  {
+   "rodada": 32,
+   "data": "2010-10-28",
+   "mandante": "Fluminense",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1570.8,
+   "eloVisitante": 1587.1
+  },
+  {
+   "rodada": 32,
+   "data": "2010-10-28",
+   "mandante": "São Paulo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1550.6,
+   "eloVisitante": 1520.1
+  },
+  {
+   "rodada": 32,
+   "data": "2010-10-28",
+   "mandante": "Atlético-GO",
+   "visitante": "Ceará",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1469.9,
+   "eloVisitante": 1493.5
+  },
+  {
+   "rodada": 32,
+   "data": "2010-10-30",
+   "mandante": "Internacional",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1565.0,
+   "eloVisitante": 1569.9
+  },
+  {
+   "rodada": 32,
+   "data": "2010-10-30",
+   "mandante": "Vitória",
+   "visitante": "Vasco",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1472.5,
+   "eloVisitante": 1539.0
+  },
+  {
+   "rodada": 32,
+   "data": "2010-10-30",
+   "mandante": "Palmeiras",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1537.1,
+   "eloVisitante": 1478.8
+  },
+  {
+   "rodada": 32,
+   "data": "2010-10-30",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1450.0,
+   "eloVisitante": 1582.6
+  },
+  {
+   "rodada": 32,
+   "data": "2010-10-30",
+   "mandante": "Atlético-MG",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1483.5,
+   "eloVisitante": 1576.8
+  },
+  {
+   "rodada": 32,
+   "data": "2010-10-30",
+   "mandante": "Avaí",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1473.2,
+   "eloVisitante": 1430.6
+  },
+  {
+   "rodada": 33,
+   "data": "2010-11-03",
+   "mandante": "Santos",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1571.3,
+   "eloVisitante": 1480.0
+  },
+  {
+   "rodada": 33,
+   "data": "2010-11-03",
+   "mandante": "Internacional",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1563.6,
+   "eloVisitante": 1577.1
+  },
+  {
+   "rodada": 33,
+   "data": "2010-11-03",
+   "mandante": "Botafogo",
+   "visitante": "Atlético-GO",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1585.1,
+   "eloVisitante": 1468.8
+  },
+  {
+   "rodada": 33,
+   "data": "2010-11-03",
+   "mandante": "Guarani",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1427.3,
+   "eloVisitante": 1475.2
+  },
+  {
+   "rodada": 33,
+   "data": "2010-11-03",
+   "mandante": "Goiás",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1475.7,
+   "eloVisitante": 1580.8
+  },
+  {
+   "rodada": 33,
+   "data": "2010-11-03",
+   "mandante": "Cruzeiro",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1590.0,
+   "eloVisitante": 1554.1
+  },
+  {
+   "rodada": 33,
+   "data": "2010-11-03",
+   "mandante": "Corinthians",
+   "visitante": "Avaí",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1562.0,
+   "eloVisitante": 1476.6
+  },
+  {
+   "rodada": 33,
+   "data": "2010-11-03",
+   "mandante": "Ceará",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1494.7,
+   "eloVisitante": 1569.5
+  },
+  {
+   "rodada": 33,
+   "data": "2010-11-04",
+   "mandante": "Vasco",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1531.6,
+   "eloVisitante": 1442.7
+  },
+  {
+   "rodada": 33,
+   "data": "2010-11-04",
+   "mandante": "Athletico-PR",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1516.5,
+   "eloVisitante": 1540.3
+  },
+  {
+   "rodada": 34,
+   "data": "2010-11-06",
+   "mandante": "Atlético-MG",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1476.0,
+   "eloVisitante": 1568.6
+  },
+  {
+   "rodada": 34,
+   "data": "2010-11-06",
+   "mandante": "Grêmio",
+   "visitante": "Ceará",
+   "golsMandante": 5,
+   "golsVisitante": 1,
+   "eloMandante": 1588.8,
+   "eloVisitante": 1494.3
+  },
+  {
+   "rodada": 34,
+   "data": "2010-11-06",
+   "mandante": "Atlético-GO",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1466.3,
+   "eloVisitante": 1562.3
+  },
+  {
+   "rodada": 34,
+   "data": "2010-11-07",
+   "mandante": "São Paulo",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1565.2,
+   "eloVisitante": 1567.3
+  },
+  {
+   "rodada": 34,
+   "data": "2010-11-07",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Goiás",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1439.9,
+   "eloVisitante": 1467.7
+  },
+  {
+   "rodada": 34,
+   "data": "2010-11-07",
+   "mandante": "Vitória",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1482.7,
+   "eloVisitante": 1578.8
+  },
+  {
+   "rodada": 34,
+   "data": "2010-11-07",
+   "mandante": "Avaí",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1471.3,
+   "eloVisitante": 1587.6
+  },
+  {
+   "rodada": 34,
+   "data": "2010-11-07",
+   "mandante": "Fluminense",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1578.4,
+   "eloVisitante": 1534.3
+  },
+  {
+   "rodada": 34,
+   "data": "2010-11-07",
+   "mandante": "Palmeiras",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1535.9,
+   "eloVisitante": 1426.5
+  },
+  {
+   "rodada": 34,
+   "data": "2010-11-07",
+   "mandante": "Flamengo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1569.8,
+   "eloVisitante": 1520.9
+  },
+  {
+   "rodada": 35,
+   "data": "2010-11-10",
+   "mandante": "Ceará",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1489.2,
+   "eloVisitante": 1587.3
+  },
+  {
+   "rodada": 35,
+   "data": "2010-11-13",
+   "mandante": "Corinthians",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1577.7,
+   "eloVisitante": 1584.3
+  },
+  {
+   "rodada": 35,
+   "data": "2010-11-13",
+   "mandante": "Santos",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1568.7,
+   "eloVisitante": 1593.9
+  },
+  {
+   "rodada": 35,
+   "data": "2010-11-13",
+   "mandante": "Atlético-MG",
+   "visitante": "Flamengo",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1475.9,
+   "eloVisitante": 1562.2
+  },
+  {
+   "rodada": 35,
+   "data": "2010-11-14",
+   "mandante": "Fluminense",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1581.7,
+   "eloVisitante": 1460.0
+  },
+  {
+   "rodada": 35,
+   "data": "2010-11-14",
+   "mandante": "Internacional",
+   "visitante": "Avaí",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1562.4,
+   "eloVisitante": 1471.6
+  },
+  {
+   "rodada": 35,
+   "data": "2010-11-14",
+   "mandante": "Atlético-GO",
+   "visitante": "Palmeiras",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1466.3,
+   "eloVisitante": 1538.5
+  },
+  {
+   "rodada": 35,
+   "data": "2010-11-14",
+   "mandante": "Guarani",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1424.0,
+   "eloVisitante": 1477.2
+  },
+  {
+   "rodada": 35,
+   "data": "2010-11-14",
+   "mandante": "Vasco",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1531.0,
+   "eloVisitante": 1554.9
+  },
+  {
+   "rodada": 35,
+   "data": "2010-11-14",
+   "mandante": "Athletico-PR",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1528.5,
+   "eloVisitante": 1447.6
+  },
+  {
+   "rodada": 36,
+   "data": "2010-11-20",
+   "mandante": "Grêmio",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1595.0,
+   "eloVisitante": 1531.3
+  },
+  {
+   "rodada": 36,
+   "data": "2010-11-20",
+   "mandante": "Flamengo",
+   "visitante": "Guarani",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1553.0,
+   "eloVisitante": 1423.3
+  },
+  {
+   "rodada": 36,
+   "data": "2010-11-20",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Ceará",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1444.7,
+   "eloVisitante": 1489.2
+  },
+  {
+   "rodada": 36,
+   "data": "2010-11-21",
+   "mandante": "São Paulo",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1556.0,
+   "eloVisitante": 1578.7
+  },
+  {
+   "rodada": 36,
+   "data": "2010-11-21",
+   "mandante": "Botafogo",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1587.2,
+   "eloVisitante": 1554.2
+  },
+  {
+   "rodada": 36,
+   "data": "2010-11-21",
+   "mandante": "Palmeiras",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1529.6,
+   "eloVisitante": 1485.1
+  },
+  {
+   "rodada": 36,
+   "data": "2010-11-21",
+   "mandante": "Vitória",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1477.9,
+   "eloVisitante": 1581.7
+  },
+  {
+   "rodada": 36,
+   "data": "2010-11-21",
+   "mandante": "Cruzeiro",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1580.2,
+   "eloVisitante": 1529.9
+  },
+  {
+   "rodada": 36,
+   "data": "2010-11-21",
+   "mandante": "Avaí",
+   "visitante": "Atlético-GO",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1479.7,
+   "eloVisitante": 1475.2
+  },
+  {
+   "rodada": 36,
+   "data": "2010-11-21",
+   "mandante": "Goiás",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1463.1,
+   "eloVisitante": 1567.5
+  },
+  {
+   "rodada": 37,
+   "data": "2010-11-28",
+   "mandante": "Palmeiras",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1518.3,
+   "eloVisitante": 1590.3
+  },
+  {
+   "rodada": 37,
+   "data": "2010-11-28",
+   "mandante": "Corinthians",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1581.6,
+   "eloVisitante": 1525.0
+  },
+  {
+   "rodada": 37,
+   "data": "2010-11-28",
+   "mandante": "Flamengo",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1555.3,
+   "eloVisitante": 1585.1
+  },
+  {
+   "rodada": 37,
+   "data": "2010-11-28",
+   "mandante": "Botafogo",
+   "visitante": "Grêmio Prudente",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1579.8,
+   "eloVisitante": 1443.9
+  },
+  {
+   "rodada": 37,
+   "data": "2010-11-28",
+   "mandante": "Ceará",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1490.1,
+   "eloVisitante": 1526.7
+  },
+  {
+   "rodada": 37,
+   "data": "2010-11-28",
+   "mandante": "Guarani",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1420.9,
+   "eloVisitante": 1599.7
+  },
+  {
+   "rodada": 37,
+   "data": "2010-11-28",
+   "mandante": "Atlético-MG",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1496.5,
+   "eloVisitante": 1453.7
+  },
+  {
+   "rodada": 37,
+   "data": "2010-11-28",
+   "mandante": "Internacional",
+   "visitante": "Vitória",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1561.6,
+   "eloVisitante": 1478.0
+  },
+  {
+   "rodada": 37,
+   "data": "2010-11-28",
+   "mandante": "Atlético-GO",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1468.3,
+   "eloVisitante": 1544.5
+  },
+  {
+   "rodada": 37,
+   "data": "2010-11-28",
+   "mandante": "Avaí",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1486.6,
+   "eloVisitante": 1576.9
+  },
+  {
+   "rodada": 38,
+   "data": "2010-12-02",
+   "mandante": "Grêmio Prudente",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1440.5,
+   "eloVisitante": 1559.0
+  },
+  {
+   "rodada": 38,
+   "data": "2010-12-05",
+   "mandante": "Fluminense",
+   "visitante": "Guarani",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1596.1,
+   "eloVisitante": 1413.6
+  },
+  {
+   "rodada": 38,
+   "data": "2010-12-05",
+   "mandante": "Cruzeiro",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1591.6,
+   "eloVisitante": 1512.4
+  },
+  {
+   "rodada": 38,
+   "data": "2010-12-05",
+   "mandante": "Goiás",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1448.7,
+   "eloVisitante": 1586.4
+  },
+  {
+   "rodada": 38,
+   "data": "2010-12-05",
+   "mandante": "Grêmio",
+   "visitante": "Botafogo",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1607.0,
+   "eloVisitante": 1583.2
+  },
+  {
+   "rodada": 38,
+   "data": "2010-12-05",
+   "mandante": "Vasco",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1520.2,
+   "eloVisitante": 1489.1
+  },
+  {
+   "rodada": 38,
+   "data": "2010-12-05",
+   "mandante": "Santos",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1571.5,
+   "eloVisitante": 1548.8
+  },
+  {
+   "rodada": 38,
+   "data": "2010-12-05",
+   "mandante": "São Paulo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1544.8,
+   "eloVisitante": 1501.5
+  },
+  {
+   "rodada": 38,
+   "data": "2010-12-05",
+   "mandante": "Athletico-PR",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1527.6,
+   "eloVisitante": 1491.9
+  },
+  {
+   "rodada": 38,
+   "data": "2010-12-05",
+   "mandante": "Vitória",
+   "visitante": "Atlético-GO",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1480.6,
+   "eloVisitante": 1468.0
+  }
+ ]
 }

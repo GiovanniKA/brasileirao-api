@@ -188,5 +188,3807 @@
   "descricao": "Não calculado para esta temporada.",
   "series": []
  },
- "avaliacaoModelo": []
+ "avaliacaoModelo": [],
+ "jogos": [
+  {
+   "rodada": 1,
+   "data": "2020-08-08",
+   "mandante": "Fortaleza",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1524.0,
+   "eloVisitante": 1609.9
+  },
+  {
+   "rodada": 1,
+   "data": "2020-08-08",
+   "mandante": "Coritiba",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1472.1,
+   "eloVisitante": 1574.4
+  },
+  {
+   "rodada": 1,
+   "data": "2020-08-08",
+   "mandante": "Sport",
+   "visitante": "Ceará",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1489.8,
+   "eloVisitante": 1534.2
+  },
+  {
+   "rodada": 1,
+   "data": "2020-08-09",
+   "mandante": "Santos",
+   "visitante": "Bragantino",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1573.7,
+   "eloVisitante": 1483.7
+  },
+  {
+   "rodada": 1,
+   "data": "2020-08-09",
+   "mandante": "Flamengo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1704.6,
+   "eloVisitante": 1559.2
+  },
+  {
+   "rodada": 1,
+   "data": "2020-08-09",
+   "mandante": "Grêmio",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1619.0,
+   "eloVisitante": 1531.7
+  },
+  {
+   "rodada": 2,
+   "data": "2020-08-12",
+   "mandante": "Athletico-PR",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1618.3,
+   "eloVisitante": 1509.3
+  },
+  {
+   "rodada": 2,
+   "data": "2020-08-12",
+   "mandante": "Atlético-MG",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1568.0,
+   "eloVisitante": 1563.8
+  },
+  {
+   "rodada": 2,
+   "data": "2020-08-12",
+   "mandante": "Bragantino",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1486.4,
+   "eloVisitante": 1489.1
+  },
+  {
+   "rodada": 2,
+   "data": "2020-08-12",
+   "mandante": "Bahia",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1533.8,
+   "eloVisitante": 1466.7
+  },
+  {
+   "rodada": 2,
+   "data": "2020-08-12",
+   "mandante": "Atlético-GO",
+   "visitante": "Flamengo",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1492.1,
+   "eloVisitante": 1695.8
+  },
+  {
+   "rodada": 2,
+   "data": "2020-08-12",
+   "mandante": "Ceará",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1529.6,
+   "eloVisitante": 1621.8
+  },
+  {
+   "rodada": 2,
+   "data": "2020-08-12",
+   "mandante": "Fluminense",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1528.9,
+   "eloVisitante": 1640.6
+  },
+  {
+   "rodada": 2,
+   "data": "2020-08-13",
+   "mandante": "São Paulo",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1562.2,
+   "eloVisitante": 1515.6
+  },
+  {
+   "rodada": 2,
+   "data": "2020-08-13",
+   "mandante": "Internacional",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1579.7,
+   "eloVisitante": 1571.0
+  },
+  {
+   "rodada": 2,
+   "data": "2020-08-13",
+   "mandante": "Vasco",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1510.0,
+   "eloVisitante": 1494.4
+  },
+  {
+   "rodada": 3,
+   "data": "2020-08-15",
+   "mandante": "Grêmio",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1621.9,
+   "eloVisitante": 1559.9
+  },
+  {
+   "rodada": 3,
+   "data": "2020-08-15",
+   "mandante": "Coritiba",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1463.7,
+   "eloVisitante": 1683.5
+  },
+  {
+   "rodada": 3,
+   "data": "2020-08-15",
+   "mandante": "Palmeiras",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1640.4,
+   "eloVisitante": 1506.7
+  },
+  {
+   "rodada": 3,
+   "data": "2020-08-16",
+   "mandante": "Atlético-MG",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1571.9,
+   "eloVisitante": 1529.5
+  },
+  {
+   "rodada": 3,
+   "data": "2020-08-16",
+   "mandante": "Bahia",
+   "visitante": "Bragantino",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1536.9,
+   "eloVisitante": 1484.9
+  },
+  {
+   "rodada": 3,
+   "data": "2020-08-16",
+   "mandante": "Vasco",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1515.6,
+   "eloVisitante": 1565.5
+  },
+  {
+   "rodada": 3,
+   "data": "2020-08-16",
+   "mandante": "Fluminense",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1529.2,
+   "eloVisitante": 1585.5
+  },
+  {
+   "rodada": 3,
+   "data": "2020-08-16",
+   "mandante": "Atlético-GO",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1504.5,
+   "eloVisitante": 1488.8
+  },
+  {
+   "rodada": 3,
+   "data": "2020-08-16",
+   "mandante": "Fortaleza",
+   "visitante": "Botafogo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1512.2,
+   "eloVisitante": 1490.6
+  },
+  {
+   "rodada": 3,
+   "data": "2020-08-16",
+   "mandante": "Santos",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1565.2,
+   "eloVisitante": 1620.9
+  },
+  {
+   "rodada": 4,
+   "data": "2020-08-19",
+   "mandante": "Flamengo",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1687.1,
+   "eloVisitante": 1619.5
+  },
+  {
+   "rodada": 4,
+   "data": "2020-08-19",
+   "mandante": "Bragantino",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1481.7,
+   "eloVisitante": 1534.0
+  },
+  {
+   "rodada": 4,
+   "data": "2020-08-19",
+   "mandante": "Athletico-PR",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1613.7,
+   "eloVisitante": 1637.2
+  },
+  {
+   "rodada": 4,
+   "data": "2020-08-19",
+   "mandante": "Goiás",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1509.9,
+   "eloVisitante": 1510.4
+  },
+  {
+   "rodada": 4,
+   "data": "2020-08-19",
+   "mandante": "Internacional",
+   "visitante": "Atlético-GO",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1580.7,
+   "eloVisitante": 1502.7
+  },
+  {
+   "rodada": 4,
+   "data": "2020-08-19",
+   "mandante": "Corinthians",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1562.3,
+   "eloVisitante": 1460.1
+  },
+  {
+   "rodada": 4,
+   "data": "2020-08-19",
+   "mandante": "Botafogo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1492.3,
+   "eloVisitante": 1576.9
+  },
+  {
+   "rodada": 4,
+   "data": "2020-08-20",
+   "mandante": "Sport",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1490.5,
+   "eloVisitante": 1572.4
+  },
+  {
+   "rodada": 4,
+   "data": "2020-08-20",
+   "mandante": "Ceará",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1524.4,
+   "eloVisitante": 1520.4
+  },
+  {
+   "rodada": 4,
+   "data": "2020-08-20",
+   "mandante": "São Paulo",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1560.8,
+   "eloVisitante": 1540.1
+  },
+  {
+   "rodada": 5,
+   "data": "2020-08-22",
+   "mandante": "Athletico-PR",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1607.1,
+   "eloVisitante": 1529.2
+  },
+  {
+   "rodada": 5,
+   "data": "2020-08-22",
+   "mandante": "Internacional",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1585.8,
+   "eloVisitante": 1571.7
+  },
+  {
+   "rodada": 5,
+   "data": "2020-08-22",
+   "mandante": "Goiás",
+   "visitante": "Atlético-GO",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1499.5,
+   "eloVisitante": 1497.6
+  },
+  {
+   "rodada": 5,
+   "data": "2020-08-23",
+   "mandante": "Flamengo",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1684.6,
+   "eloVisitante": 1497.6
+  },
+  {
+   "rodada": 5,
+   "data": "2020-08-23",
+   "mandante": "Vasco",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1532.6,
+   "eloVisitante": 1621.9
+  },
+  {
+   "rodada": 5,
+   "data": "2020-08-23",
+   "mandante": "Palmeiras",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1643.8,
+   "eloVisitante": 1578.1
+  },
+  {
+   "rodada": 5,
+   "data": "2020-08-23",
+   "mandante": "Bragantino",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1486.4,
+   "eloVisitante": 1456.1
+  },
+  {
+   "rodada": 5,
+   "data": "2020-08-23",
+   "mandante": "Sport",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1484.8,
+   "eloVisitante": 1559.0
+  },
+  {
+   "rodada": 5,
+   "data": "2020-08-23",
+   "mandante": "Ceará",
+   "visitante": "Bahia",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1512.2,
+   "eloVisitante": 1541.9
+  },
+  {
+   "rodada": 5,
+   "data": "2020-08-26",
+   "mandante": "Corinthians",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1566.2,
+   "eloVisitante": 1520.8
+  },
+  {
+   "rodada": 11,
+   "data": "2020-08-26",
+   "mandante": "São Paulo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1564.8,
+   "eloVisitante": 1599.1
+  },
+  {
+   "rodada": 6,
+   "data": "2020-08-29",
+   "mandante": "Botafogo",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1506.9,
+   "eloVisitante": 1589.6
+  },
+  {
+   "rodada": 6,
+   "data": "2020-08-29",
+   "mandante": "Fluminense",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1540.8,
+   "eloVisitante": 1538.8
+  },
+  {
+   "rodada": 6,
+   "data": "2020-08-29",
+   "mandante": "Bahia",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1535.3,
+   "eloVisitante": 1646.8
+  },
+  {
+   "rodada": 6,
+   "data": "2020-08-29",
+   "mandante": "Fortaleza",
+   "visitante": "Bragantino",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1523.0,
+   "eloVisitante": 1479.1
+  },
+  {
+   "rodada": 6,
+   "data": "2020-08-30",
+   "mandante": "São Paulo",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1569.3,
+   "eloVisitante": 1564.1
+  },
+  {
+   "rodada": 6,
+   "data": "2020-08-30",
+   "mandante": "Coritiba",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1463.5,
+   "eloVisitante": 1479.0
+  },
+  {
+   "rodada": 6,
+   "data": "2020-08-30",
+   "mandante": "Santos",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1575.1,
+   "eloVisitante": 1681.0
+  },
+  {
+   "rodada": 6,
+   "data": "2020-08-30",
+   "mandante": "Atlético-GO",
+   "visitante": "Ceará",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1485.5,
+   "eloVisitante": 1524.0
+  },
+  {
+   "rodada": 7,
+   "data": "2020-09-02",
+   "mandante": "Ceará",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1533.6,
+   "eloVisitante": 1528.8
+  },
+  {
+   "rodada": 7,
+   "data": "2020-09-02",
+   "mandante": "Fluminense",
+   "visitante": "Atlético-GO",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1544.7,
+   "eloVisitante": 1476.0
+  },
+  {
+   "rodada": 7,
+   "data": "2020-09-02",
+   "mandante": "Goiás",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1499.1,
+   "eloVisitante": 1560.2
+  },
+  {
+   "rodada": 7,
+   "data": "2020-09-02",
+   "mandante": "Botafogo",
+   "visitante": "Coritiba",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1498.4,
+   "eloVisitante": 1467.7
+  },
+  {
+   "rodada": 7,
+   "data": "2020-09-02",
+   "mandante": "Athletico-PR",
+   "visitante": "Bragantino",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1594.6,
+   "eloVisitante": 1473.2
+  },
+  {
+   "rodada": 7,
+   "data": "2020-09-02",
+   "mandante": "Bahia",
+   "visitante": "Flamengo",
+   "golsMandante": 3,
+   "golsVisitante": 5,
+   "eloMandante": 1535.5,
+   "eloVisitante": 1686.3
+  },
+  {
+   "rodada": 7,
+   "data": "2020-09-02",
+   "mandante": "Palmeiras",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1646.6,
+   "eloVisitante": 1598.1
+  },
+  {
+   "rodada": 7,
+   "data": "2020-09-02",
+   "mandante": "Santos",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1569.7,
+   "eloVisitante": 1534.9
+  },
+  {
+   "rodada": 7,
+   "data": "2020-09-03",
+   "mandante": "Grêmio",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1617.4,
+   "eloVisitante": 1474.8
+  },
+  {
+   "rodada": 7,
+   "data": "2020-09-03",
+   "mandante": "Atlético-MG",
+   "visitante": "São Paulo",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1572.5,
+   "eloVisitante": 1573.2
+  },
+  {
+   "rodada": 8,
+   "data": "2020-09-05",
+   "mandante": "Flamengo",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1693.2,
+   "eloVisitante": 1524.9
+  },
+  {
+   "rodada": 8,
+   "data": "2020-09-05",
+   "mandante": "Corinthians",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1566.2,
+   "eloVisitante": 1496.5
+  },
+  {
+   "rodada": 8,
+   "data": "2020-09-05",
+   "mandante": "Ceará",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1537.5,
+   "eloVisitante": 1567.8
+  },
+  {
+   "rodada": 8,
+   "data": "2020-09-06",
+   "mandante": "Bragantino",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1476.2,
+   "eloVisitante": 1644.5
+  },
+  {
+   "rodada": 8,
+   "data": "2020-09-06",
+   "mandante": "Internacional",
+   "visitante": "Bahia",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1600.2,
+   "eloVisitante": 1528.6
+  },
+  {
+   "rodada": 8,
+   "data": "2020-09-06",
+   "mandante": "São Paulo",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1566.2,
+   "eloVisitante": 1542.3
+  },
+  {
+   "rodada": 8,
+   "data": "2020-09-06",
+   "mandante": "Vasco",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1536.9,
+   "eloVisitante": 1591.6
+  },
+  {
+   "rodada": 8,
+   "data": "2020-09-06",
+   "mandante": "Atlético-GO",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1478.4,
+   "eloVisitante": 1608.7
+  },
+  {
+   "rodada": 8,
+   "data": "2020-09-06",
+   "mandante": "Sport",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1483.5,
+   "eloVisitante": 1493.0
+  },
+  {
+   "rodada": 8,
+   "data": "2020-09-06",
+   "mandante": "Coritiba",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1469.6,
+   "eloVisitante": 1579.5
+  },
+  {
+   "rodada": 9,
+   "data": "2020-09-09",
+   "mandante": "Athletico-PR",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1586.8,
+   "eloVisitante": 1498.9
+  },
+  {
+   "rodada": 9,
+   "data": "2020-09-09",
+   "mandante": "Fortaleza",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1523.0,
+   "eloVisitante": 1487.6
+  },
+  {
+   "rodada": 9,
+   "data": "2020-09-09",
+   "mandante": "Goiás",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1488.9,
+   "eloVisitante": 1464.4
+  },
+  {
+   "rodada": 9,
+   "data": "2020-09-09",
+   "mandante": "São Paulo",
+   "visitante": "Bragantino",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1571.7,
+   "eloVisitante": 1471.9
+  },
+  {
+   "rodada": 9,
+   "data": "2020-09-09",
+   "mandante": "Fluminense",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1536.9,
+   "eloVisitante": 1695.2
+  },
+  {
+   "rodada": 9,
+   "data": "2020-09-09",
+   "mandante": "Santos",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1574.3,
+   "eloVisitante": 1584.7
+  },
+  {
+   "rodada": 9,
+   "data": "2020-09-10",
+   "mandante": "Internacional",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1597.8,
+   "eloVisitante": 1531.0
+  },
+  {
+   "rodada": 9,
+   "data": "2020-09-10",
+   "mandante": "Corinthians",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1563.8,
+   "eloVisitante": 1648.8
+  },
+  {
+   "rodada": 9,
+   "data": "2020-09-10",
+   "mandante": "Bahia",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1531.1,
+   "eloVisitante": 1608.2
+  },
+  {
+   "rodada": 9,
+   "data": "2020-09-10",
+   "mandante": "Vasco",
+   "visitante": "Atlético-GO",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1541.7,
+   "eloVisitante": 1478.9
+  },
+  {
+   "rodada": 10,
+   "data": "2020-09-12",
+   "mandante": "Athletico-PR",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1584.1,
+   "eloVisitante": 1466.2
+  },
+  {
+   "rodada": 10,
+   "data": "2020-09-12",
+   "mandante": "Santos",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1580.4,
+   "eloVisitante": 1568.9
+  },
+  {
+   "rodada": 10,
+   "data": "2020-09-13",
+   "mandante": "Fluminense",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1532.4,
+   "eloVisitante": 1555.3
+  },
+  {
+   "rodada": 10,
+   "data": "2020-09-13",
+   "mandante": "Grêmio",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1616.8,
+   "eloVisitante": 1526.5
+  },
+  {
+   "rodada": 10,
+   "data": "2020-09-13",
+   "mandante": "Atlético-MG",
+   "visitante": "Bragantino",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1578.5,
+   "eloVisitante": 1474.7
+  },
+  {
+   "rodada": 10,
+   "data": "2020-09-13",
+   "mandante": "Bahia",
+   "visitante": "Atlético-GO",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1522.4,
+   "eloVisitante": 1486.7
+  },
+  {
+   "rodada": 10,
+   "data": "2020-09-13",
+   "mandante": "Ceará",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1526.4,
+   "eloVisitante": 1699.7
+  },
+  {
+   "rodada": 10,
+   "data": "2020-09-13",
+   "mandante": "Goiás",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1487.1,
+   "eloVisitante": 1602.4
+  },
+  {
+   "rodada": 10,
+   "data": "2020-09-13",
+   "mandante": "Palmeiras",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1657.3,
+   "eloVisitante": 1484.1
+  },
+  {
+   "rodada": 10,
+   "data": "2020-09-13",
+   "mandante": "Botafogo",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1501.6,
+   "eloVisitante": 1533.9
+  },
+  {
+   "rodada": 11,
+   "data": "2020-09-16",
+   "mandante": "Corinthians",
+   "visitante": "Bahia",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1551.0,
+   "eloVisitante": 1515.0
+  },
+  {
+   "rodada": 11,
+   "data": "2020-09-19",
+   "mandante": "Fortaleza",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1529.1,
+   "eloVisitante": 1596.6
+  },
+  {
+   "rodada": 11,
+   "data": "2020-09-19",
+   "mandante": "Bragantino",
+   "visitante": "Ceará",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1472.1,
+   "eloVisitante": 1541.6
+  },
+  {
+   "rodada": 11,
+   "data": "2020-09-19",
+   "mandante": "Atlético-GO",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 4,
+   "eloMandante": 1490.9,
+   "eloVisitante": 1581.1
+  },
+  {
+   "rodada": 11,
+   "data": "2020-09-20",
+   "mandante": "Grêmio",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1614.1,
+   "eloVisitante": 1653.7
+  },
+  {
+   "rodada": 11,
+   "data": "2020-09-20",
+   "mandante": "Coritiba",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1463.7,
+   "eloVisitante": 1535.8
+  },
+  {
+   "rodada": 11,
+   "data": "2020-09-20",
+   "mandante": "Botafogo",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1499.7,
+   "eloVisitante": 1578.8
+  },
+  {
+   "rodada": 11,
+   "data": "2020-09-20",
+   "mandante": "Sport",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1487.7,
+   "eloVisitante": 1540.0
+  },
+  {
+   "rodada": 12,
+   "data": "2020-09-23",
+   "mandante": "Sport",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1492.5,
+   "eloVisitante": 1554.5
+  },
+  {
+   "rodada": 12,
+   "data": "2020-09-26",
+   "mandante": "Athletico-PR",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1586.6,
+   "eloVisitante": 1511.5
+  },
+  {
+   "rodada": 12,
+   "data": "2020-09-26",
+   "mandante": "Internacional",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1591.6,
+   "eloVisitante": 1570.5
+  },
+  {
+   "rodada": 12,
+   "data": "2020-09-26",
+   "mandante": "Atlético-MG",
+   "visitante": "Grêmio",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1586.7,
+   "eloVisitante": 1613.2
+  },
+  {
+   "rodada": 12,
+   "data": "2020-09-27",
+   "mandante": "Vasco",
+   "visitante": "Bragantino",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1528.9,
+   "eloVisitante": 1479.6
+  },
+  {
+   "rodada": 12,
+   "data": "2020-09-27",
+   "mandante": "Palmeiras",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1654.6,
+   "eloVisitante": 1689.7
+  },
+  {
+   "rodada": 12,
+   "data": "2020-09-27",
+   "mandante": "Ceará",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1536.8,
+   "eloVisitante": 1492.8
+  },
+  {
+   "rodada": 12,
+   "data": "2020-09-27",
+   "mandante": "Atlético-GO",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1492.2,
+   "eloVisitante": 1501.3
+  },
+  {
+   "rodada": 12,
+   "data": "2020-09-27",
+   "mandante": "Santos",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1579.1,
+   "eloVisitante": 1534.1
+  },
+  {
+   "rodada": 12,
+   "data": "2020-09-28",
+   "mandante": "Fluminense",
+   "visitante": "Coritiba",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1528.3,
+   "eloVisitante": 1468.8
+  },
+  {
+   "rodada": 1,
+   "data": "2020-09-30",
+   "mandante": "Corinthians",
+   "visitante": "Atlético-GO",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1549.6,
+   "eloVisitante": 1490.9
+  },
+  {
+   "rodada": 1,
+   "data": "2020-09-30",
+   "mandante": "Botafogo",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1502.6,
+   "eloVisitante": 1508.6
+  },
+  {
+   "rodada": 13,
+   "data": "2020-10-03",
+   "mandante": "Grêmio",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1606.7,
+   "eloVisitante": 1589.8
+  },
+  {
+   "rodada": 13,
+   "data": "2020-10-03",
+   "mandante": "Palmeiras",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1653.6,
+   "eloVisitante": 1534.7
+  },
+  {
+   "rodada": 13,
+   "data": "2020-10-03",
+   "mandante": "Bragantino",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1481.8,
+   "eloVisitante": 1547.3
+  },
+  {
+   "rodada": 13,
+   "data": "2020-10-04",
+   "mandante": "Botafogo",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1495.8,
+   "eloVisitante": 1534.2
+  },
+  {
+   "rodada": 13,
+   "data": "2020-10-04",
+   "mandante": "Coritiba",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1462.9,
+   "eloVisitante": 1572.3
+  },
+  {
+   "rodada": 13,
+   "data": "2020-10-04",
+   "mandante": "Flamengo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1690.7,
+   "eloVisitante": 1589.5
+  },
+  {
+   "rodada": 13,
+   "data": "2020-10-04",
+   "mandante": "Fortaleza",
+   "visitante": "Atlético-GO",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1536.2,
+   "eloVisitante": 1493.2
+  },
+  {
+   "rodada": 13,
+   "data": "2020-10-04",
+   "mandante": "Goiás",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1494.9,
+   "eloVisitante": 1577.0
+  },
+  {
+   "rodada": 13,
+   "data": "2020-10-04",
+   "mandante": "Bahia",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1515.4,
+   "eloVisitante": 1497.4
+  },
+  {
+   "rodada": 13,
+   "data": "2020-10-04",
+   "mandante": "Atlético-MG",
+   "visitante": "Vasco",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1593.2,
+   "eloVisitante": 1526.7
+  },
+  {
+   "rodada": 14,
+   "data": "2020-10-07",
+   "mandante": "Corinthians",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1547.8,
+   "eloVisitante": 1582.6
+  },
+  {
+   "rodada": 14,
+   "data": "2020-10-07",
+   "mandante": "Flamengo",
+   "visitante": "Sport",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1694.6,
+   "eloVisitante": 1504.5
+  },
+  {
+   "rodada": 14,
+   "data": "2020-10-07",
+   "mandante": "Bahia",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1508.2,
+   "eloVisitante": 1521.3
+  },
+  {
+   "rodada": 14,
+   "data": "2020-10-07",
+   "mandante": "Grêmio",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1605.0,
+   "eloVisitante": 1463.1
+  },
+  {
+   "rodada": 14,
+   "data": "2020-10-07",
+   "mandante": "São Paulo",
+   "visitante": "Atlético-GO",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1572.1,
+   "eloVisitante": 1495.2
+  },
+  {
+   "rodada": 14,
+   "data": "2020-10-07",
+   "mandante": "Goiás",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 4,
+   "eloMandante": 1489.3,
+   "eloVisitante": 1535.1
+  },
+  {
+   "rodada": 14,
+   "data": "2020-10-07",
+   "mandante": "Botafogo",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1494.8,
+   "eloVisitante": 1656.1
+  },
+  {
+   "rodada": 14,
+   "data": "2020-10-07",
+   "mandante": "Fortaleza",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1534.2,
+   "eloVisitante": 1598.6
+  },
+  {
+   "rodada": 14,
+   "data": "2020-10-08",
+   "mandante": "Athletico-PR",
+   "visitante": "Ceará",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1585.6,
+   "eloVisitante": 1532.3
+  },
+  {
+   "rodada": 14,
+   "data": "2020-10-08",
+   "mandante": "Bragantino",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1481.3,
+   "eloVisitante": 1591.6
+  },
+  {
+   "rodada": 15,
+   "data": "2020-10-10",
+   "mandante": "Vasco",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1514.1,
+   "eloVisitante": 1697.7
+  },
+  {
+   "rodada": 15,
+   "data": "2020-10-10",
+   "mandante": "Coritiba",
+   "visitante": "Fortaleza",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1460.9,
+   "eloVisitante": 1539.1
+  },
+  {
+   "rodada": 15,
+   "data": "2020-10-10",
+   "mandante": "Palmeiras",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1649.6,
+   "eloVisitante": 1577.2
+  },
+  {
+   "rodada": 15,
+   "data": "2020-10-10",
+   "mandante": "Atlético-MG",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1593.7,
+   "eloVisitante": 1479.9
+  },
+  {
+   "rodada": 15,
+   "data": "2020-10-11",
+   "mandante": "Fluminense",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1544.5,
+   "eloVisitante": 1515.5
+  },
+  {
+   "rodada": 15,
+   "data": "2020-10-11",
+   "mandante": "Santos",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1583.6,
+   "eloVisitante": 1607.2
+  },
+  {
+   "rodada": 15,
+   "data": "2020-10-11",
+   "mandante": "Sport",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1501.5,
+   "eloVisitante": 1501.3
+  },
+  {
+   "rodada": 15,
+   "data": "2020-10-11",
+   "mandante": "Atlético-GO",
+   "visitante": "Bragantino",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1490.1,
+   "eloVisitante": 1473.4
+  },
+  {
+   "rodada": 15,
+   "data": "2020-10-11",
+   "mandante": "Ceará",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1534.5,
+   "eloVisitante": 1546.8
+  },
+  {
+   "rodada": 15,
+   "data": "2020-10-11",
+   "mandante": "Internacional",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1599.4,
+   "eloVisitante": 1583.3
+  },
+  {
+   "rodada": 11,
+   "data": "2020-10-13",
+   "mandante": "Flamengo",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1701.8,
+   "eloVisitante": 1475.5
+  },
+  {
+   "rodada": 16,
+   "data": "2020-10-14",
+   "mandante": "Palmeiras",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1637.8,
+   "eloVisitante": 1460.6
+  },
+  {
+   "rodada": 16,
+   "data": "2020-10-14",
+   "mandante": "Grêmio",
+   "visitante": "Botafogo",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1602.9,
+   "eloVisitante": 1508.2
+  },
+  {
+   "rodada": 16,
+   "data": "2020-10-14",
+   "mandante": "Santos",
+   "visitante": "Atlético-GO",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1587.9,
+   "eloVisitante": 1493.8
+  },
+  {
+   "rodada": 16,
+   "data": "2020-10-14",
+   "mandante": "Athletico-PR",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1579.6,
+   "eloVisitante": 1542.7
+  },
+  {
+   "rodada": 16,
+   "data": "2020-10-14",
+   "mandante": "Atlético-MG",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1598.0,
+   "eloVisitante": 1548.1
+  },
+  {
+   "rodada": 16,
+   "data": "2020-10-14",
+   "mandante": "Sport",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 5,
+   "eloMandante": 1494.5,
+   "eloVisitante": 1603.2
+  },
+  {
+   "rodada": 16,
+   "data": "2020-10-15",
+   "mandante": "Flamengo",
+   "visitante": "Bragantino",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1703.3,
+   "eloVisitante": 1469.7
+  },
+  {
+   "rodada": 16,
+   "data": "2020-10-16",
+   "mandante": "Goiás",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1474.0,
+   "eloVisitante": 1511.9
+  },
+  {
+   "rodada": 17,
+   "data": "2020-10-17",
+   "mandante": "Atlético-GO",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1502.0,
+   "eloVisitante": 1572.1
+  },
+  {
+   "rodada": 17,
+   "data": "2020-10-17",
+   "mandante": "Coritiba",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1474.2,
+   "eloVisitante": 1579.7
+  },
+  {
+   "rodada": 17,
+   "data": "2020-10-17",
+   "mandante": "Fluminense",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1550.3,
+   "eloVisitante": 1538.7
+  },
+  {
+   "rodada": 17,
+   "data": "2020-10-17",
+   "mandante": "São Paulo",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1589.8,
+   "eloVisitante": 1606.9
+  },
+  {
+   "rodada": 17,
+   "data": "2020-10-18",
+   "mandante": "Corinthians",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 5,
+   "eloMandante": 1550.1,
+   "eloVisitante": 1699.3
+  },
+  {
+   "rodada": 17,
+   "data": "2020-10-18",
+   "mandante": "Internacional",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1611.1,
+   "eloVisitante": 1509.9
+  },
+  {
+   "rodada": 17,
+   "data": "2020-10-18",
+   "mandante": "Bragantino",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1473.7,
+   "eloVisitante": 1486.6
+  },
+  {
+   "rodada": 17,
+   "data": "2020-10-18",
+   "mandante": "Fortaleza",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1538.7,
+   "eloVisitante": 1624.2
+  },
+  {
+   "rodada": 17,
+   "data": "2020-10-19",
+   "mandante": "Bahia",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1512.9,
+   "eloVisitante": 1595.9
+  },
+  {
+   "rodada": 17,
+   "data": "2020-10-19",
+   "mandante": "Botafogo",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1504.2,
+   "eloVisitante": 1473.1
+  },
+  {
+   "rodada": 18,
+   "data": "2020-10-21",
+   "mandante": "Vasco",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1506.0,
+   "eloVisitante": 1541.4
+  },
+  {
+   "rodada": 18,
+   "data": "2020-10-24",
+   "mandante": "Bragantino",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1479.9,
+   "eloVisitante": 1475.0
+  },
+  {
+   "rodada": 18,
+   "data": "2020-10-24",
+   "mandante": "Ceará",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1540.3,
+   "eloVisitante": 1468.8
+  },
+  {
+   "rodada": 18,
+   "data": "2020-10-24",
+   "mandante": "Atlético-MG",
+   "visitante": "Sport",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1588.0,
+   "eloVisitante": 1480.4
+  },
+  {
+   "rodada": 18,
+   "data": "2020-10-25",
+   "mandante": "Atlético-GO",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1501.6,
+   "eloVisitante": 1616.3
+  },
+  {
+   "rodada": 18,
+   "data": "2020-10-25",
+   "mandante": "Fluminense",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1548.6,
+   "eloVisitante": 1585.1
+  },
+  {
+   "rodada": 18,
+   "data": "2020-10-25",
+   "mandante": "Athletico-PR",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1572.6,
+   "eloVisitante": 1608.2
+  },
+  {
+   "rodada": 18,
+   "data": "2020-10-25",
+   "mandante": "Internacional",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1615.0,
+   "eloVisitante": 1708.0
+  },
+  {
+   "rodada": 19,
+   "data": "2020-10-31",
+   "mandante": "Botafogo",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1494.1,
+   "eloVisitante": 1545.2
+  },
+  {
+   "rodada": 19,
+   "data": "2020-10-31",
+   "mandante": "Coritiba",
+   "visitante": "Atlético-GO",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1465.8,
+   "eloVisitante": 1487.6
+  },
+  {
+   "rodada": 19,
+   "data": "2020-10-31",
+   "mandante": "Corinthians",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1540.3,
+   "eloVisitante": 1619.9
+  },
+  {
+   "rodada": 19,
+   "data": "2020-10-31",
+   "mandante": "Fortaleza",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1548.6,
+   "eloVisitante": 1555.4
+  },
+  {
+   "rodada": 19,
+   "data": "2020-11-01",
+   "mandante": "Flamengo",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1712.6,
+   "eloVisitante": 1586.6
+  },
+  {
+   "rodada": 19,
+   "data": "2020-11-01",
+   "mandante": "Sport",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1483.3,
+   "eloVisitante": 1561.5
+  },
+  {
+   "rodada": 19,
+   "data": "2020-11-01",
+   "mandante": "Santos",
+   "visitante": "Bahia",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1576.4,
+   "eloVisitante": 1520.7
+  },
+  {
+   "rodada": 19,
+   "data": "2020-11-01",
+   "mandante": "Goiás",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1469.2,
+   "eloVisitante": 1499.6
+  },
+  {
+   "rodada": 19,
+   "data": "2020-11-02",
+   "mandante": "Palmeiras",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1632.3,
+   "eloVisitante": 1585.1
+  },
+  {
+   "rodada": 19,
+   "data": "2020-11-02",
+   "mandante": "Grêmio",
+   "visitante": "Bragantino",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1615.9,
+   "eloVisitante": 1478.8
+  },
+  {
+   "rodada": 20,
+   "data": "2020-11-07",
+   "mandante": "Athletico-PR",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1554.2,
+   "eloVisitante": 1541.8
+  },
+  {
+   "rodada": 20,
+   "data": "2020-11-07",
+   "mandante": "São Paulo",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1601.5,
+   "eloVisitante": 1468.2
+  },
+  {
+   "rodada": 20,
+   "data": "2020-11-07",
+   "mandante": "Atlético-GO",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1481.1,
+   "eloVisitante": 1546.2
+  },
+  {
+   "rodada": 20,
+   "data": "2020-11-08",
+   "mandante": "Vasco",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1500.6,
+   "eloVisitante": 1640.1
+  },
+  {
+   "rodada": 20,
+   "data": "2020-11-08",
+   "mandante": "Internacional",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1617.0,
+   "eloVisitante": 1470.1
+  },
+  {
+   "rodada": 20,
+   "data": "2020-11-08",
+   "mandante": "Bragantino",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1474.6,
+   "eloVisitante": 1576.8
+  },
+  {
+   "rodada": 20,
+   "data": "2020-11-08",
+   "mandante": "Atlético-MG",
+   "visitante": "Flamengo",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1579.3,
+   "eloVisitante": 1699.8
+  },
+  {
+   "rodada": 20,
+   "data": "2020-11-08",
+   "mandante": "Bahia",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1515.9,
+   "eloVisitante": 1493.6
+  },
+  {
+   "rodada": 20,
+   "data": "2020-11-08",
+   "mandante": "Fluminense",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1562.2,
+   "eloVisitante": 1621.5
+  },
+  {
+   "rodada": 20,
+   "data": "2020-11-08",
+   "mandante": "Ceará",
+   "visitante": "Sport",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1550.3,
+   "eloVisitante": 1488.4
+  },
+  {
+   "rodada": 18,
+   "data": "2020-11-11",
+   "mandante": "Bahia",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1519.6,
+   "eloVisitante": 1538.0
+  },
+  {
+   "rodada": 21,
+   "data": "2020-11-14",
+   "mandante": "Sport",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1490.8,
+   "eloVisitante": 1495.8
+  },
+  {
+   "rodada": 21,
+   "data": "2020-11-14",
+   "mandante": "Santos",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1576.7,
+   "eloVisitante": 1605.4
+  },
+  {
+   "rodada": 21,
+   "data": "2020-11-14",
+   "mandante": "Goiás",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1465.9,
+   "eloVisitante": 1558.0
+  },
+  {
+   "rodada": 21,
+   "data": "2020-11-14",
+   "mandante": "Corinthians",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1546.7,
+   "eloVisitante": 1590.2
+  },
+  {
+   "rodada": 21,
+   "data": "2020-11-14",
+   "mandante": "Fortaleza",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1533.7,
+   "eloVisitante": 1611.7
+  },
+  {
+   "rodada": 21,
+   "data": "2020-11-14",
+   "mandante": "Grêmio",
+   "visitante": "Ceará",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1630.9,
+   "eloVisitante": 1543.4
+  },
+  {
+   "rodada": 21,
+   "data": "2020-11-14",
+   "mandante": "Palmeiras",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1649.5,
+   "eloVisitante": 1556.2
+  },
+  {
+   "rodada": 21,
+   "data": "2020-11-14",
+   "mandante": "Flamengo",
+   "visitante": "Atlético-GO",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1681.1,
+   "eloVisitante": 1480.6
+  },
+  {
+   "rodada": 21,
+   "data": "2020-11-16",
+   "mandante": "Coritiba",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1473.4,
+   "eloVisitante": 1523.8
+  },
+  {
+   "rodada": 21,
+   "data": "2020-11-16",
+   "mandante": "Botafogo",
+   "visitante": "Bragantino",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1490.0,
+   "eloVisitante": 1474.7
+  },
+  {
+   "rodada": 6,
+   "data": "2020-11-18",
+   "mandante": "Atlético-MG",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1596.5,
+   "eloVisitante": 1563.6
+  },
+  {
+   "rodada": 16,
+   "data": "2020-11-19",
+   "mandante": "Vasco",
+   "visitante": "Fortaleza",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1506.1,
+   "eloVisitante": 1528.0
+  },
+  {
+   "rodada": 22,
+   "data": "2020-11-20",
+   "mandante": "Bragantino",
+   "visitante": "Bahia",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1481.8,
+   "eloVisitante": 1530.0
+  },
+  {
+   "rodada": 22,
+   "data": "2020-11-21",
+   "mandante": "Athletico-PR",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1574.7,
+   "eloVisitante": 1583.3
+  },
+  {
+   "rodada": 22,
+   "data": "2020-11-21",
+   "mandante": "Flamengo",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1669.0,
+   "eloVisitante": 1467.3
+  },
+  {
+   "rodada": 22,
+   "data": "2020-11-21",
+   "mandante": "Goiás",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1460.4,
+   "eloVisitante": 1653.3
+  },
+  {
+   "rodada": 22,
+   "data": "2020-11-22",
+   "mandante": "São Paulo",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1625.7,
+   "eloVisitante": 1505.0
+  },
+  {
+   "rodada": 22,
+   "data": "2020-11-22",
+   "mandante": "Ceará",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1539.5,
+   "eloVisitante": 1585.4
+  },
+  {
+   "rodada": 22,
+   "data": "2020-11-22",
+   "mandante": "Internacional",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1604.1,
+   "eloVisitante": 1552.1
+  },
+  {
+   "rodada": 22,
+   "data": "2020-11-22",
+   "mandante": "Botafogo",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1482.8,
+   "eloVisitante": 1529.1
+  },
+  {
+   "rodada": 22,
+   "data": "2020-11-22",
+   "mandante": "Corinthians",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1540.4,
+   "eloVisitante": 1637.2
+  },
+  {
+   "rodada": 22,
+   "data": "2020-11-23",
+   "mandante": "Sport",
+   "visitante": "Atlético-GO",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1480.5,
+   "eloVisitante": 1484.4
+  },
+  {
+   "rodada": 16,
+   "data": "2020-11-25",
+   "mandante": "Ceará",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1538.7,
+   "eloVisitante": 1622.7
+  },
+  {
+   "rodada": 23,
+   "data": "2020-11-25",
+   "mandante": "Atlético-MG",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1586.2,
+   "eloVisitante": 1476.6
+  },
+  {
+   "rodada": 23,
+   "data": "2020-11-25",
+   "mandante": "Coritiba",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1464.8,
+   "eloVisitante": 1540.4
+  },
+  {
+   "rodada": 23,
+   "data": "2020-11-26",
+   "mandante": "Fortaleza",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1535.4,
+   "eloVisitante": 1467.3
+  },
+  {
+   "rodada": 23,
+   "data": "2020-11-28",
+   "mandante": "Palmeiras",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1646.4,
+   "eloVisitante": 1578.7
+  },
+  {
+   "rodada": 23,
+   "data": "2020-11-28",
+   "mandante": "Santos",
+   "visitante": "Sport",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1579.2,
+   "eloVisitante": 1473.6
+  },
+  {
+   "rodada": 23,
+   "data": "2020-11-28",
+   "mandante": "Bahia",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1521.2,
+   "eloVisitante": 1622.9
+  },
+  {
+   "rodada": 23,
+   "data": "2020-11-28",
+   "mandante": "Atlético-GO",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1491.3,
+   "eloVisitante": 1596.4
+  },
+  {
+   "rodada": 6,
+   "data": "2020-11-30",
+   "mandante": "Grêmio",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1637.2,
+   "eloVisitante": 1469.7
+  },
+  {
+   "rodada": 23,
+   "data": "2020-11-30",
+   "mandante": "Vasco",
+   "visitante": "Ceará",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1508.0,
+   "eloVisitante": 1538.5
+  },
+  {
+   "rodada": 23,
+   "data": "2020-11-30",
+   "mandante": "Fluminense",
+   "visitante": "Bragantino",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1559.7,
+   "eloVisitante": 1490.6
+  },
+  {
+   "rodada": 24,
+   "data": "2020-12-02",
+   "mandante": "Fortaleza",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1533.0,
+   "eloVisitante": 1546.2
+  },
+  {
+   "rodada": 1,
+   "data": "2020-12-03",
+   "mandante": "Goiás",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1467.7,
+   "eloVisitante": 1631.0
+  },
+  {
+   "rodada": 24,
+   "data": "2020-12-05",
+   "mandante": "Santos",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1583.1,
+   "eloVisitante": 1651.7
+  },
+  {
+   "rodada": 24,
+   "data": "2020-12-05",
+   "mandante": "Botafogo",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1474.0,
+   "eloVisitante": 1671.5
+  },
+  {
+   "rodada": 24,
+   "data": "2020-12-05",
+   "mandante": "Fluminense",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1557.3,
+   "eloVisitante": 1573.4
+  },
+  {
+   "rodada": 24,
+   "data": "2020-12-05",
+   "mandante": "Bahia",
+   "visitante": "Ceará",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1513.1,
+   "eloVisitante": 1549.8
+  },
+  {
+   "rodada": 24,
+   "data": "2020-12-05",
+   "mandante": "Coritiba",
+   "visitante": "Bragantino",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1459.0,
+   "eloVisitante": 1493.1
+  },
+  {
+   "rodada": 24,
+   "data": "2020-12-06",
+   "mandante": "São Paulo",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1638.7,
+   "eloVisitante": 1469.7
+  },
+  {
+   "rodada": 24,
+   "data": "2020-12-06",
+   "mandante": "Grêmio",
+   "visitante": "Vasco",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1639.1,
+   "eloVisitante": 1496.6
+  },
+  {
+   "rodada": 24,
+   "data": "2020-12-06",
+   "mandante": "Atlético-MG",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1588.8,
+   "eloVisitante": 1596.3
+  },
+  {
+   "rodada": 24,
+   "data": "2020-12-07",
+   "mandante": "Atlético-GO",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1491.4,
+   "eloVisitante": 1460.0
+  },
+  {
+   "rodada": 18,
+   "data": "2020-12-09",
+   "mandante": "São Paulo",
+   "visitante": "Botafogo",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1640.6,
+   "eloVisitante": 1470.1
+  },
+  {
+   "rodada": 25,
+   "data": "2020-12-12",
+   "mandante": "Athletico-PR",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1567.1,
+   "eloVisitante": 1587.4
+  },
+  {
+   "rodada": 25,
+   "data": "2020-12-12",
+   "mandante": "Bragantino",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1494.0,
+   "eloVisitante": 1531.7
+  },
+  {
+   "rodada": 25,
+   "data": "2020-12-12",
+   "mandante": "Internacional",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1597.7,
+   "eloVisitante": 1466.5
+  },
+  {
+   "rodada": 25,
+   "data": "2020-12-12",
+   "mandante": "Palmeiras",
+   "visitante": "Bahia",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1652.2,
+   "eloVisitante": 1503.5
+  },
+  {
+   "rodada": 25,
+   "data": "2020-12-12",
+   "mandante": "Goiás",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1467.4,
+   "eloVisitante": 1643.2
+  },
+  {
+   "rodada": 25,
+   "data": "2020-12-12",
+   "mandante": "Ceará",
+   "visitante": "Atlético-GO",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1559.4,
+   "eloVisitante": 1484.0
+  },
+  {
+   "rodada": 25,
+   "data": "2020-12-13",
+   "mandante": "Flamengo",
+   "visitante": "Santos",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1675.4,
+   "eloVisitante": 1582.6
+  },
+  {
+   "rodada": 25,
+   "data": "2020-12-13",
+   "mandante": "Corinthians",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1547.5,
+   "eloVisitante": 1644.3
+  },
+  {
+   "rodada": 25,
+   "data": "2020-12-13",
+   "mandante": "Sport",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1467.8,
+   "eloVisitante": 1458.0
+  },
+  {
+   "rodada": 25,
+   "data": "2020-12-13",
+   "mandante": "Vasco",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1492.5,
+   "eloVisitante": 1563.6
+  },
+  {
+   "rodada": 26,
+   "data": "2020-12-16",
+   "mandante": "São Paulo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1638.8,
+   "eloVisitante": 1594.0
+  },
+  {
+   "rodada": 26,
+   "data": "2020-12-16",
+   "mandante": "Atlético-GO",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1492.0,
+   "eloVisitante": 1564.0
+  },
+  {
+   "rodada": 26,
+   "data": "2020-12-19",
+   "mandante": "Sport",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1471.6,
+   "eloVisitante": 1642.0
+  },
+  {
+   "rodada": 26,
+   "data": "2020-12-19",
+   "mandante": "Internacional",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1600.0,
+   "eloVisitante": 1655.9
+  },
+  {
+   "rodada": 26,
+   "data": "2020-12-19",
+   "mandante": "Coritiba",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1454.2,
+   "eloVisitante": 1464.2
+  },
+  {
+   "rodada": 26,
+   "data": "2020-12-20",
+   "mandante": "Bragantino",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1498.6,
+   "eloVisitante": 1560.5
+  },
+  {
+   "rodada": 26,
+   "data": "2020-12-20",
+   "mandante": "Vasco",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1492.1,
+   "eloVisitante": 1577.9
+  },
+  {
+   "rodada": 26,
+   "data": "2020-12-20",
+   "mandante": "Flamengo",
+   "visitante": "Bahia",
+   "golsMandante": 4,
+   "golsVisitante": 3,
+   "eloMandante": 1680.2,
+   "eloVisitante": 1499.8
+  },
+  {
+   "rodada": 26,
+   "data": "2020-12-20",
+   "mandante": "Fortaleza",
+   "visitante": "Ceará",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1527.2,
+   "eloVisitante": 1551.4
+  },
+  {
+   "rodada": 26,
+   "data": "2020-12-21",
+   "mandante": "Corinthians",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1552.9,
+   "eloVisitante": 1468.6
+  },
+  {
+   "rodada": 27,
+   "data": "2020-12-26",
+   "mandante": "Atlético-MG",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1588.2,
+   "eloVisitante": 1447.4
+  },
+  {
+   "rodada": 27,
+   "data": "2020-12-26",
+   "mandante": "Goiás",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1465.7,
+   "eloVisitante": 1472.7
+  },
+  {
+   "rodada": 27,
+   "data": "2020-12-26",
+   "mandante": "Fortaleza",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1517.3,
+   "eloVisitante": 1682.0
+  },
+  {
+   "rodada": 27,
+   "data": "2020-12-26",
+   "mandante": "Fluminense",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1559.0,
+   "eloVisitante": 1640.7
+  },
+  {
+   "rodada": 27,
+   "data": "2020-12-27",
+   "mandante": "Botafogo",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1471.0,
+   "eloVisitante": 1555.8
+  },
+  {
+   "rodada": 27,
+   "data": "2020-12-27",
+   "mandante": "Bahia",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1498.0,
+   "eloVisitante": 1607.2
+  },
+  {
+   "rodada": 27,
+   "data": "2020-12-27",
+   "mandante": "Athletico-PR",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1566.5,
+   "eloVisitante": 1497.4
+  },
+  {
+   "rodada": 27,
+   "data": "2020-12-27",
+   "mandante": "Palmeiras",
+   "visitante": "Bragantino",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1645.5,
+   "eloVisitante": 1492.6
+  },
+  {
+   "rodada": 27,
+   "data": "2020-12-27",
+   "mandante": "Santos",
+   "visitante": "Ceará",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1572.6,
+   "eloVisitante": 1561.3
+  },
+  {
+   "rodada": 27,
+   "data": "2020-12-27",
+   "mandante": "Grêmio",
+   "visitante": "Atlético-GO",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1644.8,
+   "eloVisitante": 1497.0
+  },
+  {
+   "rodada": 28,
+   "data": "2021-01-06",
+   "mandante": "Grêmio",
+   "visitante": "Bahia",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1648.4,
+   "eloVisitante": 1492.7
+  },
+  {
+   "rodada": 28,
+   "data": "2021-01-06",
+   "mandante": "Botafogo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1462.5,
+   "eloVisitante": 1571.8
+  },
+  {
+   "rodada": 28,
+   "data": "2021-01-06",
+   "mandante": "Coritiba",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1444.1,
+   "eloVisitante": 1469.8
+  },
+  {
+   "rodada": 28,
+   "data": "2021-01-06",
+   "mandante": "Sport",
+   "visitante": "Fortaleza",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1468.7,
+   "eloVisitante": 1518.3
+  },
+  {
+   "rodada": 28,
+   "data": "2021-01-06",
+   "mandante": "Flamengo",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1681.0,
+   "eloVisitante": 1553.3
+  },
+  {
+   "rodada": 28,
+   "data": "2021-01-06",
+   "mandante": "Bragantino",
+   "visitante": "São Paulo",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1490.5,
+   "eloVisitante": 1645.0
+  },
+  {
+   "rodada": 28,
+   "data": "2021-01-07",
+   "mandante": "Ceará",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1563.0,
+   "eloVisitante": 1612.4
+  },
+  {
+   "rodada": 28,
+   "data": "2021-01-07",
+   "mandante": "Atlético-GO",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1494.9,
+   "eloVisitante": 1492.1
+  },
+  {
+   "rodada": 29,
+   "data": "2021-01-09",
+   "mandante": "Sport",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1473.4,
+   "eloVisitante": 1654.6
+  },
+  {
+   "rodada": 29,
+   "data": "2021-01-09",
+   "mandante": "Coritiba",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1437.5,
+   "eloVisitante": 1579.7
+  },
+  {
+   "rodada": 29,
+   "data": "2021-01-09",
+   "mandante": "Fortaleza",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1513.6,
+   "eloVisitante": 1650.4
+  },
+  {
+   "rodada": 29,
+   "data": "2021-01-10",
+   "mandante": "São Paulo",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1635.5,
+   "eloVisitante": 1570.9
+  },
+  {
+   "rodada": 29,
+   "data": "2021-01-10",
+   "mandante": "Flamengo",
+   "visitante": "Ceará",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1672.4,
+   "eloVisitante": 1553.7
+  },
+  {
+   "rodada": 29,
+   "data": "2021-01-10",
+   "mandante": "Atlético-GO",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1493.4,
+   "eloVisitante": 1490.6
+  },
+  {
+   "rodada": 29,
+   "data": "2021-01-10",
+   "mandante": "Internacional",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1621.7,
+   "eloVisitante": 1476.4
+  },
+  {
+   "rodada": 29,
+   "data": "2021-01-10",
+   "mandante": "Vasco",
+   "visitante": "Botafogo",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1493.6,
+   "eloVisitante": 1454.6
+  },
+  {
+   "rodada": 29,
+   "data": "2021-01-11",
+   "mandante": "Bragantino",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1500.0,
+   "eloVisitante": 1591.5
+  },
+  {
+   "rodada": 29,
+   "data": "2021-01-13",
+   "mandante": "Corinthians",
+   "visitante": "Fluminense",
+   "golsMandante": 5,
+   "golsVisitante": 0,
+   "eloMandante": 1564.3,
+   "eloVisitante": 1561.8
+  },
+  {
+   "rodada": 30,
+   "data": "2021-01-15",
+   "mandante": "Palmeiras",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1658.8,
+   "eloVisitante": 1649.8
+  },
+  {
+   "rodada": 30,
+   "data": "2021-01-16",
+   "mandante": "Fluminense",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1554.0,
+   "eloVisitante": 1469.2
+  },
+  {
+   "rodada": 30,
+   "data": "2021-01-16",
+   "mandante": "Vasco",
+   "visitante": "Coritiba",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1499.6,
+   "eloVisitante": 1438.2
+  },
+  {
+   "rodada": 30,
+   "data": "2021-01-17",
+   "mandante": "Athletico-PR",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1579.0,
+   "eloVisitante": 1627.7
+  },
+  {
+   "rodada": 30,
+   "data": "2021-01-17",
+   "mandante": "Santos",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1578.8,
+   "eloVisitante": 1448.7
+  },
+  {
+   "rodada": 30,
+   "data": "2021-01-17",
+   "mandante": "Atlético-MG",
+   "visitante": "Atlético-GO",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1591.6,
+   "eloVisitante": 1491.8
+  },
+  {
+   "rodada": 30,
+   "data": "2021-01-17",
+   "mandante": "Ceará",
+   "visitante": "Bragantino",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1566.4,
+   "eloVisitante": 1499.9
+  },
+  {
+   "rodada": 30,
+   "data": "2021-01-17",
+   "mandante": "Internacional",
+   "visitante": "Fortaleza",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1623.9,
+   "eloVisitante": 1514.2
+  },
+  {
+   "rodada": 28,
+   "data": "2021-01-18",
+   "mandante": "Palmeiras",
+   "visitante": "Corinthians",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1657.2,
+   "eloVisitante": 1572.1
+  },
+  {
+   "rodada": 30,
+   "data": "2021-01-18",
+   "mandante": "Goiás",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1474.2,
+   "eloVisitante": 1659.7
+  },
+  {
+   "rodada": 31,
+   "data": "2021-01-20",
+   "mandante": "Botafogo",
+   "visitante": "Atlético-GO",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1446.3,
+   "eloVisitante": 1487.8
+  },
+  {
+   "rodada": 31,
+   "data": "2021-01-20",
+   "mandante": "Bahia",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1492.2,
+   "eloVisitante": 1578.2
+  },
+  {
+   "rodada": 31,
+   "data": "2021-01-20",
+   "mandante": "Grêmio",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1651.4,
+   "eloVisitante": 1595.6
+  },
+  {
+   "rodada": 31,
+   "data": "2021-01-20",
+   "mandante": "Coritiba",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1446.0,
+   "eloVisitante": 1556.8
+  },
+  {
+   "rodada": 31,
+   "data": "2021-01-20",
+   "mandante": "São Paulo",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 5,
+   "eloMandante": 1628.4,
+   "eloVisitante": 1627.7
+  },
+  {
+   "rodada": 31,
+   "data": "2021-01-20",
+   "mandante": "Bragantino",
+   "visitante": "Vasco",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1507.7,
+   "eloVisitante": 1491.8
+  },
+  {
+   "rodada": 31,
+   "data": "2021-01-21",
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1666.9,
+   "eloVisitante": 1662.5
+  },
+  {
+   "rodada": 31,
+   "data": "2021-01-21",
+   "mandante": "Fortaleza",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1510.4,
+   "eloVisitante": 1581.1
+  },
+  {
+   "rodada": 31,
+   "data": "2021-01-21",
+   "mandante": "Goiás",
+   "visitante": "Ceará",
+   "golsMandante": 0,
+   "golsVisitante": 4,
+   "eloMandante": 1467.0,
+   "eloVisitante": 1558.5
+  },
+  {
+   "rodada": 31,
+   "data": "2021-01-21",
+   "mandante": "Corinthians",
+   "visitante": "Sport",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1566.8,
+   "eloVisitante": 1466.4
+  },
+  {
+   "rodada": 32,
+   "data": "2021-01-23",
+   "mandante": "São Paulo",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1615.4,
+   "eloVisitante": 1446.2
+  },
+  {
+   "rodada": 32,
+   "data": "2021-01-23",
+   "mandante": "Vasco",
+   "visitante": "Atlético-MG",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1485.3,
+   "eloVisitante": 1597.8
+  },
+  {
+   "rodada": 32,
+   "data": "2021-01-24",
+   "mandante": "Internacional",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1640.7,
+   "eloVisitante": 1649.2
+  },
+  {
+   "rodada": 32,
+   "data": "2021-01-24",
+   "mandante": "Athletico-PR",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1572.9,
+   "eloVisitante": 1672.7
+  },
+  {
+   "rodada": 32,
+   "data": "2021-01-24",
+   "mandante": "Ceará",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1568.9,
+   "eloVisitante": 1656.6
+  },
+  {
+   "rodada": 32,
+   "data": "2021-01-24",
+   "mandante": "Atlético-GO",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1497.3,
+   "eloVisitante": 1518.0
+  },
+  {
+   "rodada": 32,
+   "data": "2021-01-24",
+   "mandante": "Sport",
+   "visitante": "Bahia",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1461.8,
+   "eloVisitante": 1497.4
+  },
+  {
+   "rodada": 32,
+   "data": "2021-01-24",
+   "mandante": "Santos",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 4,
+   "eloMandante": 1573.5,
+   "eloVisitante": 1456.7
+  },
+  {
+   "rodada": 32,
+   "data": "2021-01-24",
+   "mandante": "Fluminense",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1556.6,
+   "eloVisitante": 1436.9
+  },
+  {
+   "rodada": 32,
+   "data": "2021-01-25",
+   "mandante": "Corinthians",
+   "visitante": "Bragantino",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1571.4,
+   "eloVisitante": 1514.3
+  },
+  {
+   "rodada": 1,
+   "data": "2021-01-26",
+   "mandante": "Palmeiras",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1651.3,
+   "eloVisitante": 1491.0
+  },
+  {
+   "rodada": 28,
+   "data": "2021-01-26",
+   "mandante": "Atlético-MG",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1592.1,
+   "eloVisitante": 1565.1
+  },
+  {
+   "rodada": 23,
+   "data": "2021-01-28",
+   "mandante": "Grêmio",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 4,
+   "eloMandante": 1645.1,
+   "eloVisitante": 1667.2
+  },
+  {
+   "rodada": 30,
+   "data": "2021-01-28",
+   "mandante": "Bahia",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1490.7,
+   "eloVisitante": 1559.9
+  },
+  {
+   "rodada": 33,
+   "data": "2021-01-31",
+   "mandante": "Vasco",
+   "visitante": "Bahia",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1494.4,
+   "eloVisitante": 1495.7
+  },
+  {
+   "rodada": 33,
+   "data": "2021-01-31",
+   "mandante": "Ceará",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1574.2,
+   "eloVisitante": 1578.4
+  },
+  {
+   "rodada": 33,
+   "data": "2021-01-31",
+   "mandante": "Atlético-GO",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1503.7,
+   "eloVisitante": 1611.9
+  },
+  {
+   "rodada": 33,
+   "data": "2021-01-31",
+   "mandante": "Coritiba",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1449.7,
+   "eloVisitante": 1635.2
+  },
+  {
+   "rodada": 33,
+   "data": "2021-01-31",
+   "mandante": "Atlético-MG",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1597.5,
+   "eloVisitante": 1511.6
+  },
+  {
+   "rodada": 33,
+   "data": "2021-01-31",
+   "mandante": "Internacional",
+   "visitante": "Bragantino",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1644.8,
+   "eloVisitante": 1525.9
+  },
+  {
+   "rodada": 33,
+   "data": "2021-01-31",
+   "mandante": "Fluminense",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1560.2,
+   "eloVisitante": 1465.1
+  },
+  {
+   "rodada": 33,
+   "data": "2021-02-01",
+   "mandante": "Sport",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1468.5,
+   "eloVisitante": 1677.2
+  },
+  {
+   "rodada": 33,
+   "data": "2021-02-02",
+   "mandante": "Palmeiras",
+   "visitante": "Botafogo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1647.9,
+   "eloVisitante": 1433.2
+  },
+  {
+   "rodada": 34,
+   "data": "2021-02-03",
+   "mandante": "Grêmio",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1633.8,
+   "eloVisitante": 1559.7
+  },
+  {
+   "rodada": 34,
+   "data": "2021-02-03",
+   "mandante": "Bragantino",
+   "visitante": "Atlético-GO",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1523.4,
+   "eloVisitante": 1509.4
+  },
+  {
+   "rodada": 34,
+   "data": "2021-02-03",
+   "mandante": "Corinthians",
+   "visitante": "Ceará",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1554.8,
+   "eloVisitante": 1563.9
+  },
+  {
+   "rodada": 34,
+   "data": "2021-02-03",
+   "mandante": "Goiás",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1460.4,
+   "eloVisitante": 1601.7
+  },
+  {
+   "rodada": 34,
+   "data": "2021-02-03",
+   "mandante": "Bahia",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1497.2,
+   "eloVisitante": 1565.0
+  },
+  {
+   "rodada": 34,
+   "data": "2021-02-04",
+   "mandante": "Fortaleza",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1507.3,
+   "eloVisitante": 1451.1
+  },
+  {
+   "rodada": 34,
+   "data": "2021-02-04",
+   "mandante": "Flamengo",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1683.7,
+   "eloVisitante": 1492.9
+  },
+  {
+   "rodada": 34,
+   "data": "2021-02-04",
+   "mandante": "Athletico-PR",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1588.7,
+   "eloVisitante": 1647.3
+  },
+  {
+   "rodada": 34,
+   "data": "2021-02-05",
+   "mandante": "Botafogo",
+   "visitante": "Sport",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1437.1,
+   "eloVisitante": 1461.9
+  },
+  {
+   "rodada": 35,
+   "data": "2021-02-06",
+   "mandante": "Bahia",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1491.3,
+   "eloVisitante": 1466.5
+  },
+  {
+   "rodada": 35,
+   "data": "2021-02-06",
+   "mandante": "Atlético-GO",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1503.7,
+   "eloVisitante": 1562.2
+  },
+  {
+   "rodada": 35,
+   "data": "2021-02-07",
+   "mandante": "Bragantino",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1529.1,
+   "eloVisitante": 1686.4
+  },
+  {
+   "rodada": 35,
+   "data": "2021-02-08",
+   "mandante": "Botafogo",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 5,
+   "eloMandante": 1430.5,
+   "eloVisitante": 1631.3
+  },
+  {
+   "rodada": 35,
+   "data": "2021-02-10",
+   "mandante": "Internacional",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1647.9,
+   "eloVisitante": 1468.5
+  },
+  {
+   "rodada": 35,
+   "data": "2021-02-10",
+   "mandante": "Fortaleza",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1512.1,
+   "eloVisitante": 1490.3
+  },
+  {
+   "rodada": 35,
+   "data": "2021-02-10",
+   "mandante": "São Paulo",
+   "visitante": "Ceará",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1606.2,
+   "eloVisitante": 1559.8
+  },
+  {
+   "rodada": 35,
+   "data": "2021-02-10",
+   "mandante": "Fluminense",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1570.9,
+   "eloVisitante": 1595.6
+  },
+  {
+   "rodada": 35,
+   "data": "2021-02-10",
+   "mandante": "Corinthians",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1558.9,
+   "eloVisitante": 1588.1
+  },
+  {
+   "rodada": 36,
+   "data": "2021-02-13",
+   "mandante": "Goiás",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1468.3,
+   "eloVisitante": 1423.8
+  },
+  {
+   "rodada": 36,
+   "data": "2021-02-13",
+   "mandante": "Atlético-MG",
+   "visitante": "Bahia",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1596.7,
+   "eloVisitante": 1489.4
+  },
+  {
+   "rodada": 36,
+   "data": "2021-02-13",
+   "mandante": "Santos",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1562.8,
+   "eloVisitante": 1446.3
+  },
+  {
+   "rodada": 36,
+   "data": "2021-02-14",
+   "mandante": "Flamengo",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1685.4,
+   "eloVisitante": 1557.9
+  },
+  {
+   "rodada": 36,
+   "data": "2021-02-14",
+   "mandante": "Vasco",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1483.9,
+   "eloVisitante": 1638.8
+  },
+  {
+   "rodada": 36,
+   "data": "2021-02-14",
+   "mandante": "Athletico-PR",
+   "visitante": "Atlético-GO",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1589.2,
+   "eloVisitante": 1503.1
+  },
+  {
+   "rodada": 36,
+   "data": "2021-02-14",
+   "mandante": "Palmeiras",
+   "visitante": "Fortaleza",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1644.0,
+   "eloVisitante": 1518.5
+  },
+  {
+   "rodada": 36,
+   "data": "2021-02-14",
+   "mandante": "Grêmio",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1638.1,
+   "eloVisitante": 1604.1
+  },
+  {
+   "rodada": 36,
+   "data": "2021-02-15",
+   "mandante": "Ceará",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1561.9,
+   "eloVisitante": 1569.8
+  },
+  {
+   "rodada": 36,
+   "data": "2021-02-15",
+   "mandante": "Sport",
+   "visitante": "Bragantino",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1477.6,
+   "eloVisitante": 1530.0
+  },
+  {
+   "rodada": 33,
+   "data": "2021-02-17",
+   "mandante": "Santos",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1566.5,
+   "eloVisitante": 1555.5
+  },
+  {
+   "rodada": 35,
+   "data": "2021-02-17",
+   "mandante": "Coritiba",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1442.6,
+   "eloVisitante": 1648.2
+  },
+  {
+   "rodada": 34,
+   "data": "2021-02-19",
+   "mandante": "São Paulo",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1611.5,
+   "eloVisitante": 1641.0
+  },
+  {
+   "rodada": 37,
+   "data": "2021-02-20",
+   "mandante": "Coritiba",
+   "visitante": "Ceará",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1449.7,
+   "eloVisitante": 1551.7
+  },
+  {
+   "rodada": 37,
+   "data": "2021-02-20",
+   "mandante": "Fortaleza",
+   "visitante": "Bahia",
+   "golsMandante": 0,
+   "golsVisitante": 4,
+   "eloMandante": 1514.4,
+   "eloVisitante": 1492.3
+  },
+  {
+   "rodada": 37,
+   "data": "2021-02-21",
+   "mandante": "Sport",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1476.9,
+   "eloVisitante": 1593.8
+  },
+  {
+   "rodada": 37,
+   "data": "2021-02-21",
+   "mandante": "Corinthians",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1551.7,
+   "eloVisitante": 1477.1
+  },
+  {
+   "rodada": 37,
+   "data": "2021-02-21",
+   "mandante": "Flamengo",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1687.8,
+   "eloVisitante": 1645.6
+  },
+  {
+   "rodada": 37,
+   "data": "2021-02-21",
+   "mandante": "Santos",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1570.3,
+   "eloVisitante": 1580.0
+  },
+  {
+   "rodada": 37,
+   "data": "2021-02-21",
+   "mandante": "Grêmio",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1630.7,
+   "eloVisitante": 1592.0
+  },
+  {
+   "rodada": 37,
+   "data": "2021-02-21",
+   "mandante": "Goiás",
+   "visitante": "Bragantino",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1473.4,
+   "eloVisitante": 1530.7
+  },
+  {
+   "rodada": 37,
+   "data": "2021-02-22",
+   "mandante": "Palmeiras",
+   "visitante": "Atlético-GO",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1642.1,
+   "eloVisitante": 1500.3
+  },
+  {
+   "rodada": 37,
+   "data": "2021-02-22",
+   "mandante": "Botafogo",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1418.8,
+   "eloVisitante": 1610.5
+  },
+  {
+   "rodada": 38,
+   "data": "2021-02-25",
+   "mandante": "Bragantino",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1531.3,
+   "eloVisitante": 1634.1
+  },
+  {
+   "rodada": 38,
+   "data": "2021-02-25",
+   "mandante": "Bahia",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1505.9,
+   "eloVisitante": 1569.0
+  },
+  {
+   "rodada": 38,
+   "data": "2021-02-25",
+   "mandante": "Athletico-PR",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1588.6,
+   "eloVisitante": 1471.7
+  },
+  {
+   "rodada": 38,
+   "data": "2021-02-25",
+   "mandante": "Atlético-GO",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1503.5,
+   "eloVisitante": 1441.6
+  },
+  {
+   "rodada": 38,
+   "data": "2021-02-25",
+   "mandante": "Internacional",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1642.3,
+   "eloVisitante": 1549.2
+  },
+  {
+   "rodada": 38,
+   "data": "2021-02-25",
+   "mandante": "Ceará",
+   "visitante": "Botafogo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1559.8,
+   "eloVisitante": 1425.7
+  },
+  {
+   "rodada": 38,
+   "data": "2021-02-25",
+   "mandante": "São Paulo",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1603.6,
+   "eloVisitante": 1691.1
+  },
+  {
+   "rodada": 38,
+   "data": "2021-02-25",
+   "mandante": "Atlético-MG",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1599.0,
+   "eloVisitante": 1638.8
+  },
+  {
+   "rodada": 38,
+   "data": "2021-02-25",
+   "mandante": "Vasco",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1479.6,
+   "eloVisitante": 1472.7
+  },
+  {
+   "rodada": 38,
+   "data": "2021-02-25",
+   "mandante": "Fluminense",
+   "visitante": "Fortaleza",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1581.3,
+   "eloVisitante": 1500.8
+  }
+ ]
 }

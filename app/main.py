@@ -1,26 +1,50 @@
 """API de leitura com os resultados derivados do projeto Estatística do Brasileirão."""
 
+from contextlib import asynccontextmanager
 from typing import Literal
 
-from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi import APIRouter, FastAPI, HTTPException, Query, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import JSONResponse
+from pydantic import ValidationError
 
 from . import dados
-from .modelos import Avaliacao, ChanceNaRodada, Erro, LinhaTabela, SerieChance, TemporadaResumo
+from .modelos import (Avaliacao, ChanceNaRodada, ClubeHistorico, ClubeResumo, ClubeTemporada, Erro, Jogo, LinhaRodada,
+                      LinhaTabela, PaginaJogos, SerieChance, TemporadaResumo)
+from .protecao import protecao
+
+VERSAO = "1.0.0"
+
+
+@asynccontextmanager
+async def ciclo(_):
+    dados.validar_tudo()
+    yield
+
 
 app = FastAPI(
     title="Brasileirão em números",
-    version="0.1.0",
-    description="Tabelas, chances de título e rebaixamento rodada a rodada e avaliação do modelo. "
-                "Só dados derivados: nenhuma base bruta de terceiros é servida.",
+    version=VERSAO,
+    description="Tabelas, jogos, chances de título e rebaixamento rodada a rodada e avaliação do modelo. "
+                "Só dados derivados. As rotas sem /v1 seguem funcionando, mas estão obsoletas.",
+    lifespan=ciclo,
 )
+app.middleware("http")(protecao)
 
 
-@app.middleware("http")
-async def cache_curto(request: Request, call_next):
-    resposta = await call_next(request)
-    if request.method == "GET" and resposta.status_code == 200 and request.url.path != "/saude":
-        resposta.headers["Cache-Control"] = "public, max-age=3600"
-    return resposta
+@app.exception_handler(HTTPException)
+async def erro_http(_, e: HTTPException):
+    return JSONResponse({"detalhe": e.detail}, e.status_code)
+
+
+@app.exception_handler(RequestValidationError)
+async def erro_parametro(_, e: RequestValidationError):
+    return JSONResponse({"detalhe": "; ".join(f"{'.'.join(map(str, x['loc'][1:]))}: {x['msg']}" for x in e.errors())}, 422)
+
+
+@app.exception_handler(ValidationError)
+async def erro_dados(_, e: ValidationError):  # arquivo fora do contrato lido depois da subida
+    return JSONResponse({"detalhe": "Os dados desta temporada estão fora do contrato."}, 500)
 
 
 def _temporada(ano: int) -> dict:
@@ -30,12 +54,19 @@ def _temporada(ano: int) -> dict:
     return t
 
 
-@app.get("/saude")
-def saude() -> dict:
-    return {"estado": "ok", "temporadas": dados.temporadas()}
+def _clube(nome: str) -> str | None:
+    """Nome oficial do clube, sem diferenciar maiúsculas."""
+    return next((c for c in _nomes() if c.lower() == nome.lower()), None)
 
 
-@app.get("/temporadas", response_model=list[TemporadaResumo])
+def _nomes() -> list[str]:
+    return sorted({l["clube"] for a in dados.temporadas() for l in dados.temporada(a)["tabelaFinal"]})
+
+
+api = APIRouter()
+
+
+@api.get("/temporadas", response_model=list[TemporadaResumo])
 def listar_temporadas():
     resumo = []
     for ano in dados.temporadas():
@@ -44,7 +75,7 @@ def listar_temporadas():
     return resumo
 
 
-@app.get("/temporadas/{ano}/tabela", response_model=list[LinhaTabela], responses={404: {"model": Erro}})
+@api.get("/temporadas/{ano}/tabela", response_model=list[LinhaTabela], responses={404: {"model": Erro}})
 def tabela(ano: int, primeiros: int | None = Query(None, ge=1, le=40, description="Só os N primeiros")):
     linhas = _temporada(ano)["tabelaFinal"]
     if primeiros:
@@ -52,19 +83,95 @@ def tabela(ano: int, primeiros: int | None = Query(None, ge=1, le=40, descriptio
     return [LinhaTabela(**l, jogos=l["vitorias"] + l["empates"] + l["derrotas"]) for l in linhas]
 
 
-@app.get("/temporadas/{ano}/chances", response_model=list[SerieChance] | list[ChanceNaRodada], responses={404: {"model": Erro}})
+def classificar(jogos: list[dict], ate: int) -> list[dict]:
+    """Tabela com os jogos da rodada 1 até `ate`. Desempate: pontos, vitórias, saldo, gols pró (sem confronto direto)."""
+    t: dict[str, dict] = {}
+    for j in jogos:
+        if j["rodada"] > ate:
+            continue
+        for clube, pro, contra in ((j["mandante"], j["golsMandante"], j["golsVisitante"]), (j["visitante"], j["golsVisitante"], j["golsMandante"])):
+            l = t.setdefault(clube, dict(clube=clube, jogos=0, pontos=0, vitorias=0, empates=0, derrotas=0, golsPro=0, golsContra=0))
+            l["jogos"] += 1
+            l["golsPro"] += pro
+            l["golsContra"] += contra
+            ganho = (pro > contra) - (pro < contra)
+            l["pontos"] += (3, 1, 0)[1 - ganho]
+            l[("derrotas", "empates", "vitorias")[ganho + 1]] += 1
+    for l in t.values():
+        l["saldoGols"] = l["golsPro"] - l["golsContra"]
+    ordem = sorted(t.values(), key=lambda l: (-l["pontos"], -l["vitorias"], -l["saldoGols"], -l["golsPro"], l["clube"]))
+    return [dict(l, posicao=i) for i, l in enumerate(ordem, 1)]
+
+
+@api.get("/temporadas/{ano}/rodadas/{rodada}", response_model=list[LinhaRodada], responses={404: {"model": Erro}})
+def tabela_na_rodada(ano: int, rodada: int):
+    t = _temporada(ano)
+    if not 1 <= rodada <= t["rodadas"]:
+        raise HTTPException(404, f"A temporada {ano} tem rodadas de 1 a {t['rodadas']}.")
+    return classificar(t["jogos"], rodada)
+
+
+@api.get("/temporadas/{ano}/jogos", response_model=PaginaJogos, responses={404: {"model": Erro}})
+def jogos(ano: int,
+          clube: str | None = Query(None, description="Mandante ou visitante, sem diferenciar maiúsculas"),
+          rodada: int | None = Query(None, ge=1, le=46),
+          limite: int = Query(100, ge=1, le=500),
+          inicio: int = Query(0, ge=0)):
+    lista = [j for j in _temporada(ano)["jogos"]
+             if (rodada is None or j["rodada"] == rodada) and (not clube or clube.lower() in (j["mandante"].lower(), j["visitante"].lower()))]
+    return PaginaJogos(total=len(lista), itens=lista[inicio:inicio + limite])
+
+
+@api.get("/temporadas/{ano}/chances", response_model=list[SerieChance] | list[ChanceNaRodada], responses={404: {"model": Erro}})
 def chances(ano: int,
             clube: str | None = Query(None, description="Nome do clube, sem diferenciar maiúsculas"),
             tipo: Literal["titulo", "rebaixamento"] | None = None,
-            rodada: int | None = Query(None, ge=0, le=38, description="Se informada, devolve só o valor naquela rodada")):
-    series = _temporada(ano)["chances"]["series"]
-    series = [s for s in series if (not clube or s["clube"].lower() == clube.lower()) and (not tipo or s["tipo"] == tipo)]
+            rodada: int | None = Query(None, ge=0, le=46, description="Se informada, devolve só o valor naquela rodada")):
+    t = _temporada(ano)
+    if rodada is not None and rodada > t["rodadas"]:
+        raise HTTPException(404, f"A temporada {ano} tem rodadas de 0 a {t['rodadas']}.")
+    series = [s for s in t["chances"]["series"] if (not clube or s["clube"].lower() == clube.lower()) and (not tipo or s["tipo"] == tipo)]
     if rodada is None:
-        return [SerieChance(**s) for s in series]
+        return series
     return [ChanceNaRodada(clube=s["clube"], tipo=s["tipo"], rodada=rodada, chance=s["porRodada"][rodada]) for s in series]
 
 
-@app.get("/temporadas/{ano}/avaliacao", response_model=list[Avaliacao], responses={404: {"model": Erro}})
+@api.get("/temporadas/{ano}/avaliacao", response_model=list[Avaliacao], responses={404: {"model": Erro}})
 def avaliacao(ano: int, versao: Literal["Modelo", "Mercado", "Combinado", "Ingênuo"] | None = None):
-    linhas = _temporada(ano)["avaliacaoModelo"]
-    return [Avaliacao(**l) for l in linhas if not versao or l["versao"] == versao]
+    return [l for l in _temporada(ano)["avaliacaoModelo"] if not versao or l["versao"] == versao]
+
+
+@api.get("/clubes", response_model=list[ClubeResumo])
+def clubes():
+    return [_resumo(c) for c in _nomes()]
+
+
+def _resumo(clube: str) -> ClubeResumo:
+    anos = [a for a in dados.temporadas() if any(l["clube"] == clube for l in dados.temporada(a)["tabelaFinal"])]
+    return ClubeResumo(clube=clube, temporadas=len(anos), titulos=sum(dados.temporada(a)["tabelaFinal"][0]["clube"] == clube for a in anos))
+
+
+@api.get("/clubes/{nome}", response_model=ClubeHistorico, responses={404: {"model": Erro}})
+def clube(nome: str):
+    oficial = _clube(nome)
+    if oficial is None:
+        raise HTTPException(404, f"Clube {nome} não encontrado.")
+    historico = []
+    for ano in dados.temporadas():
+        t = dados.temporada(ano)
+        linha = next((l for l in t["tabelaFinal"] if l["clube"] == oficial), None)
+        if linha:
+            meus = [j for j in t["jogos"] if oficial in (j["mandante"], j["visitante"])]
+            elo = [j["eloMandante"] if j["mandante"] == oficial else j["eloVisitante"] for j in meus]
+            historico.append(ClubeTemporada(temporada=ano, posicao=linha["posicao"], pontos=linha["pontos"],
+                                            jogos=linha["vitorias"] + linha["empates"] + linha["derrotas"], eloFinal=next((e for e in reversed(elo) if e), None)))
+    return ClubeHistorico(**_resumo(oficial).model_dump(), historico=historico)
+
+
+@app.get("/saude")
+def saude() -> dict:
+    return {"estado": "ok", "versao": VERSAO, "temporadas": dados.temporadas()}
+
+
+app.include_router(api, prefix="/v1")
+app.include_router(api, deprecated=True)  # ponytail: rotas antigas até alguém precisar remover

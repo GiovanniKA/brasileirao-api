@@ -188,5 +188,3807 @@
   "descricao": "Não calculado para esta temporada.",
   "series": []
  },
- "avaliacaoModelo": []
+ "avaliacaoModelo": [],
+ "jogos": [
+  {
+   "rodada": 1,
+   "data": "2015-05-09",
+   "mandante": "Chapecoense",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1512.9,
+   "eloVisitante": 1530.5
+  },
+  {
+   "rodada": 1,
+   "data": "2015-05-09",
+   "mandante": "Palmeiras",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1522.0,
+   "eloVisitante": 1601.8
+  },
+  {
+   "rodada": 1,
+   "data": "2015-05-09",
+   "mandante": "Fluminense",
+   "visitante": "Joinville",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1564.0,
+   "eloVisitante": 1483.5
+  },
+  {
+   "rodada": 1,
+   "data": "2015-05-10",
+   "mandante": "Grêmio",
+   "visitante": "Ponte Preta",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1569.1,
+   "eloVisitante": 1496.4
+  },
+  {
+   "rodada": 1,
+   "data": "2015-05-10",
+   "mandante": "Athletico-PR",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1542.2,
+   "eloVisitante": 1584.2
+  },
+  {
+   "rodada": 1,
+   "data": "2015-05-10",
+   "mandante": "São Paulo",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1586.6,
+   "eloVisitante": 1579.7
+  },
+  {
+   "rodada": 1,
+   "data": "2015-05-10",
+   "mandante": "Cruzeiro",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1630.4,
+   "eloVisitante": 1607.1
+  },
+  {
+   "rodada": 1,
+   "data": "2015-05-10",
+   "mandante": "Sport",
+   "visitante": "Figueirense",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1503.9,
+   "eloVisitante": 1495.6
+  },
+  {
+   "rodada": 1,
+   "data": "2015-05-10",
+   "mandante": "Avaí",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1457.7,
+   "eloVisitante": 1593.1
+  },
+  {
+   "rodada": 1,
+   "data": "2015-05-10",
+   "mandante": "Vasco",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1537.8,
+   "eloVisitante": 1522.5
+  },
+  {
+   "rodada": 2,
+   "data": "2015-05-16",
+   "mandante": "Goiás",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1526.9,
+   "eloVisitante": 1550.3
+  },
+  {
+   "rodada": 2,
+   "data": "2015-05-16",
+   "mandante": "Coritiba",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1528.2,
+   "eloVisitante": 1572.1
+  },
+  {
+   "rodada": 2,
+   "data": "2015-05-16",
+   "mandante": "Corinthians",
+   "visitante": "Chapecoense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1614.3,
+   "eloVisitante": 1511.2
+  },
+  {
+   "rodada": 2,
+   "data": "2015-05-17",
+   "mandante": "Figueirense",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1494.1,
+   "eloVisitante": 1534.1
+  },
+  {
+   "rodada": 2,
+   "data": "2015-05-17",
+   "mandante": "Atlético-MG",
+   "visitante": "Fluminense",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1602.0,
+   "eloVisitante": 1566.9
+  },
+  {
+   "rodada": 2,
+   "data": "2015-05-17",
+   "mandante": "Flamengo",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1575.8,
+   "eloVisitante": 1516.6
+  },
+  {
+   "rodada": 2,
+   "data": "2015-05-17",
+   "mandante": "Santos",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1593.6,
+   "eloVisitante": 1623.2
+  },
+  {
+   "rodada": 2,
+   "data": "2015-05-17",
+   "mandante": "Joinville",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1480.6,
+   "eloVisitante": 1526.8
+  },
+  {
+   "rodada": 2,
+   "data": "2015-05-17",
+   "mandante": "Ponte Preta",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1501.7,
+   "eloVisitante": 1590.5
+  },
+  {
+   "rodada": 2,
+   "data": "2015-05-17",
+   "mandante": "Internacional",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1576.1,
+   "eloVisitante": 1453.2
+  },
+  {
+   "rodada": 3,
+   "data": "2015-05-23",
+   "mandante": "São Paulo",
+   "visitante": "Joinville",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1585.1,
+   "eloVisitante": 1479.8
+  },
+  {
+   "rodada": 3,
+   "data": "2015-05-23",
+   "mandante": "Vasco",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1531.1,
+   "eloVisitante": 1578.5
+  },
+  {
+   "rodada": 3,
+   "data": "2015-05-23",
+   "mandante": "Grêmio",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1565.2,
+   "eloVisitante": 1491.7
+  },
+  {
+   "rodada": 3,
+   "data": "2015-05-24",
+   "mandante": "Palmeiras",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1527.6,
+   "eloVisitante": 1523.4
+  },
+  {
+   "rodada": 3,
+   "data": "2015-05-24",
+   "mandante": "Chapecoense",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1508.6,
+   "eloVisitante": 1592.9
+  },
+  {
+   "rodada": 3,
+   "data": "2015-05-24",
+   "mandante": "Athletico-PR",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1543.8,
+   "eloVisitante": 1608.1
+  },
+  {
+   "rodada": 3,
+   "data": "2015-05-24",
+   "mandante": "Fluminense",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1560.9,
+   "eloVisitante": 1617.0
+  },
+  {
+   "rodada": 3,
+   "data": "2015-05-24",
+   "mandante": "Avaí",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1450.8,
+   "eloVisitante": 1573.5
+  },
+  {
+   "rodada": 3,
+   "data": "2015-05-24",
+   "mandante": "Cruzeiro",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1618.8,
+   "eloVisitante": 1507.1
+  },
+  {
+   "rodada": 3,
+   "data": "2015-05-24",
+   "mandante": "Sport",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1523.9,
+   "eloVisitante": 1535.1
+  },
+  {
+   "rodada": 4,
+   "data": "2015-05-30",
+   "mandante": "Ponte Preta",
+   "visitante": "Chapecoense",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1506.4,
+   "eloVisitante": 1513.9
+  },
+  {
+   "rodada": 4,
+   "data": "2015-05-30",
+   "mandante": "Coritiba",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1534.6,
+   "eloVisitante": 1456.6
+  },
+  {
+   "rodada": 4,
+   "data": "2015-05-30",
+   "mandante": "Joinville",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1475.3,
+   "eloVisitante": 1548.7
+  },
+  {
+   "rodada": 4,
+   "data": "2015-05-31",
+   "mandante": "Santos",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1587.7,
+   "eloVisitante": 1528.1
+  },
+  {
+   "rodada": 4,
+   "data": "2015-05-31",
+   "mandante": "Goiás",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1533.2,
+   "eloVisitante": 1568.2
+  },
+  {
+   "rodada": 4,
+   "data": "2015-05-31",
+   "mandante": "Atlético-MG",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1603.2,
+   "eloVisitante": 1530.3
+  },
+  {
+   "rodada": 4,
+   "data": "2015-05-31",
+   "mandante": "Corinthians",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1617.6,
+   "eloVisitante": 1516.8
+  },
+  {
+   "rodada": 4,
+   "data": "2015-05-31",
+   "mandante": "Internacional",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1579.3,
+   "eloVisitante": 1589.7
+  },
+  {
+   "rodada": 4,
+   "data": "2015-05-31",
+   "mandante": "Flamengo",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1564.4,
+   "eloVisitante": 1560.2
+  },
+  {
+   "rodada": 4,
+   "data": "2015-05-31",
+   "mandante": "Figueirense",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1488.7,
+   "eloVisitante": 1615.8
+  },
+  {
+   "rodada": 5,
+   "data": "2015-06-03",
+   "mandante": "Athletico-PR",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1554.6,
+   "eloVisitante": 1494.7
+  },
+  {
+   "rodada": 5,
+   "data": "2015-06-03",
+   "mandante": "Vasco",
+   "visitante": "Ponte Preta",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1525.1,
+   "eloVisitante": 1512.5
+  },
+  {
+   "rodada": 5,
+   "data": "2015-06-03",
+   "mandante": "Chapecoense",
+   "visitante": "Joinville",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1507.8,
+   "eloVisitante": 1469.5
+  },
+  {
+   "rodada": 5,
+   "data": "2015-06-03",
+   "mandante": "São Paulo",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1591.0,
+   "eloVisitante": 1585.4
+  },
+  {
+   "rodada": 5,
+   "data": "2015-06-03",
+   "mandante": "Cruzeiro",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1609.9,
+   "eloVisitante": 1557.4
+  },
+  {
+   "rodada": 5,
+   "data": "2015-06-03",
+   "mandante": "Avaí",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1464.6,
+   "eloVisitante": 1608.4
+  },
+  {
+   "rodada": 5,
+   "data": "2015-06-03",
+   "mandante": "Grêmio",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1569.1,
+   "eloVisitante": 1605.2
+  },
+  {
+   "rodada": 5,
+   "data": "2015-06-04",
+   "mandante": "Fluminense",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1567.2,
+   "eloVisitante": 1526.6
+  },
+  {
+   "rodada": 5,
+   "data": "2015-06-04",
+   "mandante": "Sport",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1530.4,
+   "eloVisitante": 1532.2
+  },
+  {
+   "rodada": 5,
+   "data": "2015-06-04",
+   "mandante": "Palmeiras",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1529.2,
+   "eloVisitante": 1578.0
+  },
+  {
+   "rodada": 6,
+   "data": "2015-06-06",
+   "mandante": "Atlético-MG",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1616.7,
+   "eloVisitante": 1613.2
+  },
+  {
+   "rodada": 6,
+   "data": "2015-06-06",
+   "mandante": "Flamengo",
+   "visitante": "Chapecoense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1554.1,
+   "eloVisitante": 1512.9
+  },
+  {
+   "rodada": 6,
+   "data": "2015-06-06",
+   "mandante": "Santos",
+   "visitante": "Ponte Preta",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1581.5,
+   "eloVisitante": 1525.0
+  },
+  {
+   "rodada": 6,
+   "data": "2015-06-06",
+   "mandante": "Athletico-PR",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1557.7,
+   "eloVisitante": 1512.6
+  },
+  {
+   "rodada": 6,
+   "data": "2015-06-06",
+   "mandante": "Joinville",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1464.3,
+   "eloVisitante": 1598.5
+  },
+  {
+   "rodada": 6,
+   "data": "2015-06-06",
+   "mandante": "São Paulo",
+   "visitante": "Grêmio",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1594.9,
+   "eloVisitante": 1575.9
+  },
+  {
+   "rodada": 6,
+   "data": "2015-06-07",
+   "mandante": "Internacional",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1578.7,
+   "eloVisitante": 1521.5
+  },
+  {
+   "rodada": 6,
+   "data": "2015-06-07",
+   "mandante": "Figueirense",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1491.5,
+   "eloVisitante": 1528.5
+  },
+  {
+   "rodada": 6,
+   "data": "2015-06-07",
+   "mandante": "Goiás",
+   "visitante": "Avaí",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1528.2,
+   "eloVisitante": 1456.4
+  },
+  {
+   "rodada": 6,
+   "data": "2015-06-07",
+   "mandante": "Fluminense",
+   "visitante": "Sport",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1572.3,
+   "eloVisitante": 1534.4
+  },
+  {
+   "rodada": 7,
+   "data": "2015-06-10",
+   "mandante": "Atlético-MG",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1606.2,
+   "eloVisitante": 1579.2
+  },
+  {
+   "rodada": 7,
+   "data": "2015-06-13",
+   "mandante": "Coritiba",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1516.7,
+   "eloVisitante": 1557.5
+  },
+  {
+   "rodada": 7,
+   "data": "2015-06-13",
+   "mandante": "Chapecoense",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1509.5,
+   "eloVisitante": 1600.4
+  },
+  {
+   "rodada": 7,
+   "data": "2015-06-13",
+   "mandante": "Corinthians",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1603.3,
+   "eloVisitante": 1583.5
+  },
+  {
+   "rodada": 7,
+   "data": "2015-06-13",
+   "mandante": "Sport",
+   "visitante": "Joinville",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1536.4,
+   "eloVisitante": 1459.5
+  },
+  {
+   "rodada": 7,
+   "data": "2015-06-13",
+   "mandante": "Vasco",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1507.6,
+   "eloVisitante": 1623.6
+  },
+  {
+   "rodada": 7,
+   "data": "2015-06-14",
+   "mandante": "Ponte Preta",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1527.3,
+   "eloVisitante": 1520.3
+  },
+  {
+   "rodada": 7,
+   "data": "2015-06-14",
+   "mandante": "Avaí",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1464.3,
+   "eloVisitante": 1496.0
+  },
+  {
+   "rodada": 7,
+   "data": "2015-06-14",
+   "mandante": "Palmeiras",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1524.0,
+   "eloVisitante": 1570.3
+  },
+  {
+   "rodada": 7,
+   "data": "2015-06-14",
+   "mandante": "Grêmio",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1570.4,
+   "eloVisitante": 1562.7
+  },
+  {
+   "rodada": 8,
+   "data": "2015-06-18",
+   "mandante": "Figueirense",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1497.0,
+   "eloVisitante": 1579.8
+  },
+  {
+   "rodada": 8,
+   "data": "2015-06-20",
+   "mandante": "Sport",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1539.3,
+   "eloVisitante": 1499.9
+  },
+  {
+   "rodada": 8,
+   "data": "2015-06-20",
+   "mandante": "Flamengo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1563.9,
+   "eloVisitante": 1604.3
+  },
+  {
+   "rodada": 8,
+   "data": "2015-06-20",
+   "mandante": "Santos",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1581.1,
+   "eloVisitante": 1607.0
+  },
+  {
+   "rodada": 8,
+   "data": "2015-06-20",
+   "mandante": "Grêmio",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1574.2,
+   "eloVisitante": 1528.6
+  },
+  {
+   "rodada": 8,
+   "data": "2015-06-21",
+   "mandante": "Cruzeiro",
+   "visitante": "Chapecoense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1631.4,
+   "eloVisitante": 1504.0
+  },
+  {
+   "rodada": 8,
+   "data": "2015-06-21",
+   "mandante": "Joinville",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1456.5,
+   "eloVisitante": 1521.9
+  },
+  {
+   "rodada": 8,
+   "data": "2015-06-21",
+   "mandante": "Athletico-PR",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1558.8,
+   "eloVisitante": 1510.4
+  },
+  {
+   "rodada": 8,
+   "data": "2015-06-21",
+   "mandante": "São Paulo",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1606.0,
+   "eloVisitante": 1463.3
+  },
+  {
+   "rodada": 8,
+   "data": "2015-06-24",
+   "mandante": "Fluminense",
+   "visitante": "Ponte Preta",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1565.6,
+   "eloVisitante": 1525.7
+  },
+  {
+   "rodada": 9,
+   "data": "2015-06-27",
+   "mandante": "Avaí",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1466.5,
+   "eloVisitante": 1577.5
+  },
+  {
+   "rodada": 9,
+   "data": "2015-06-27",
+   "mandante": "Chapecoense",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1512.5,
+   "eloVisitante": 1542.7
+  },
+  {
+   "rodada": 9,
+   "data": "2015-06-27",
+   "mandante": "Corinthians",
+   "visitante": "Figueirense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1602.7,
+   "eloVisitante": 1496.8
+  },
+  {
+   "rodada": 9,
+   "data": "2015-06-28",
+   "mandante": "Atlético-MG",
+   "visitante": "Joinville",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1613.8,
+   "eloVisitante": 1461.5
+  },
+  {
+   "rodada": 9,
+   "data": "2015-06-28",
+   "mandante": "Palmeiras",
+   "visitante": "São Paulo",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1525.3,
+   "eloVisitante": 1602.7
+  },
+  {
+   "rodada": 9,
+   "data": "2015-06-28",
+   "mandante": "Goiás",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1516.9,
+   "eloVisitante": 1570.7
+  },
+  {
+   "rodada": 9,
+   "data": "2015-06-28",
+   "mandante": "Ponte Preta",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1520.6,
+   "eloVisitante": 1556.7
+  },
+  {
+   "rodada": 9,
+   "data": "2015-06-28",
+   "mandante": "Coritiba",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1512.6,
+   "eloVisitante": 1622.8
+  },
+  {
+   "rodada": 9,
+   "data": "2015-06-28",
+   "mandante": "Vasco",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1496.5,
+   "eloVisitante": 1554.4
+  },
+  {
+   "rodada": 9,
+   "data": "2015-06-28",
+   "mandante": "Internacional",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1580.0,
+   "eloVisitante": 1585.4
+  },
+  {
+   "rodada": 10,
+   "data": "2015-07-01",
+   "mandante": "Sport",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1543.8,
+   "eloVisitante": 1584.1
+  },
+  {
+   "rodada": 10,
+   "data": "2015-07-01",
+   "mandante": "Vasco",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1501.3,
+   "eloVisitante": 1461.3
+  },
+  {
+   "rodada": 10,
+   "data": "2015-07-01",
+   "mandante": "Palmeiras",
+   "visitante": "Chapecoense",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1534.9,
+   "eloVisitante": 1511.5
+  },
+  {
+   "rodada": 10,
+   "data": "2015-07-01",
+   "mandante": "Atlético-MG",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1615.9,
+   "eloVisitante": 1518.2
+  },
+  {
+   "rodada": 10,
+   "data": "2015-07-01",
+   "mandante": "Joinville",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1459.4,
+   "eloVisitante": 1549.5
+  },
+  {
+   "rodada": 10,
+   "data": "2015-07-01",
+   "mandante": "Grêmio",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1582.8,
+   "eloVisitante": 1617.2
+  },
+  {
+   "rodada": 10,
+   "data": "2015-07-01",
+   "mandante": "Athletico-PR",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1552.2,
+   "eloVisitante": 1593.1
+  },
+  {
+   "rodada": 10,
+   "data": "2015-07-02",
+   "mandante": "Corinthians",
+   "visitante": "Ponte Preta",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1605.2,
+   "eloVisitante": 1525.1
+  },
+  {
+   "rodada": 10,
+   "data": "2015-07-02",
+   "mandante": "Figueirense",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1494.2,
+   "eloVisitante": 1510.8
+  },
+  {
+   "rodada": 10,
+   "data": "2015-07-02",
+   "mandante": "Fluminense",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1576.9,
+   "eloVisitante": 1581.4
+  },
+  {
+   "rodada": 11,
+   "data": "2015-07-04",
+   "mandante": "Coritiba",
+   "visitante": "Joinville",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1514.2,
+   "eloVisitante": 1453.8
+  },
+  {
+   "rodada": 11,
+   "data": "2015-07-04",
+   "mandante": "Chapecoense",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1506.0,
+   "eloVisitante": 1504.7
+  },
+  {
+   "rodada": 11,
+   "data": "2015-07-04",
+   "mandante": "Cruzeiro",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1612.7,
+   "eloVisitante": 1556.8
+  },
+  {
+   "rodada": 11,
+   "data": "2015-07-05",
+   "mandante": "Avaí",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1457.9,
+   "eloVisitante": 1551.8
+  },
+  {
+   "rodada": 11,
+   "data": "2015-07-05",
+   "mandante": "Goiás",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1504.5,
+   "eloVisitante": 1609.6
+  },
+  {
+   "rodada": 11,
+   "data": "2015-07-05",
+   "mandante": "São Paulo",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1588.5,
+   "eloVisitante": 1580.9
+  },
+  {
+   "rodada": 11,
+   "data": "2015-07-05",
+   "mandante": "Santos",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1577.4,
+   "eloVisitante": 1587.3
+  },
+  {
+   "rodada": 11,
+   "data": "2015-07-05",
+   "mandante": "Ponte Preta",
+   "visitante": "Palmeiras",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1520.7,
+   "eloVisitante": 1540.4
+  },
+  {
+   "rodada": 11,
+   "data": "2015-07-05",
+   "mandante": "Flamengo",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1555.1,
+   "eloVisitante": 1500.6
+  },
+  {
+   "rodada": 11,
+   "data": "2015-07-05",
+   "mandante": "Internacional",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1576.1,
+   "eloVisitante": 1619.9
+  },
+  {
+   "rodada": 12,
+   "data": "2015-07-08",
+   "mandante": "Chapecoense",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1510.0,
+   "eloVisitante": 1597.4
+  },
+  {
+   "rodada": 12,
+   "data": "2015-07-08",
+   "mandante": "Goiás",
+   "visitante": "Santos",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1504.6,
+   "eloVisitante": 1567.2
+  },
+  {
+   "rodada": 12,
+   "data": "2015-07-08",
+   "mandante": "Coritiba",
+   "visitante": "Ponte Preta",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1511.9,
+   "eloVisitante": 1510.8
+  },
+  {
+   "rodada": 12,
+   "data": "2015-07-08",
+   "mandante": "Figueirense",
+   "visitante": "Joinville",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1508.2,
+   "eloVisitante": 1456.1
+  },
+  {
+   "rodada": 12,
+   "data": "2015-07-08",
+   "mandante": "Palmeiras",
+   "visitante": "Avaí",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1550.4,
+   "eloVisitante": 1457.8
+  },
+  {
+   "rodada": 12,
+   "data": "2015-07-08",
+   "mandante": "Atlético-MG",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1629.3,
+   "eloVisitante": 1551.8
+  },
+  {
+   "rodada": 12,
+   "data": "2015-07-08",
+   "mandante": "Internacional",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1566.6,
+   "eloVisitante": 1547.4
+  },
+  {
+   "rodada": 12,
+   "data": "2015-07-08",
+   "mandante": "Vasco",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 4,
+   "eloMandante": 1500.8,
+   "eloVisitante": 1586.9
+  },
+  {
+   "rodada": 12,
+   "data": "2015-07-09",
+   "mandante": "Corinthians",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1609.5,
+   "eloVisitante": 1552.0
+  },
+  {
+   "rodada": 12,
+   "data": "2015-07-09",
+   "mandante": "Fluminense",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1582.5,
+   "eloVisitante": 1617.5
+  },
+  {
+   "rodada": 13,
+   "data": "2015-07-11",
+   "mandante": "Santos",
+   "visitante": "Figueirense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1558.6,
+   "eloVisitante": 1496.8
+  },
+  {
+   "rodada": 13,
+   "data": "2015-07-11",
+   "mandante": "Grêmio",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1592.1,
+   "eloVisitante": 1490.2
+  },
+  {
+   "rodada": 13,
+   "data": "2015-07-11",
+   "mandante": "Ponte Preta",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1512.3,
+   "eloVisitante": 1632.3
+  },
+  {
+   "rodada": 13,
+   "data": "2015-07-12",
+   "mandante": "São Paulo",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1597.4,
+   "eloVisitante": 1510.4
+  },
+  {
+   "rodada": 13,
+   "data": "2015-07-12",
+   "mandante": "Joinville",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1467.6,
+   "eloVisitante": 1559.4
+  },
+  {
+   "rodada": 13,
+   "data": "2015-07-12",
+   "mandante": "Flamengo",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1554.6,
+   "eloVisitante": 1614.2
+  },
+  {
+   "rodada": 13,
+   "data": "2015-07-12",
+   "mandante": "Athletico-PR",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1547.2,
+   "eloVisitante": 1587.0
+  },
+  {
+   "rodada": 13,
+   "data": "2015-07-12",
+   "mandante": "Cruzeiro",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1613.0,
+   "eloVisitante": 1513.2
+  },
+  {
+   "rodada": 13,
+   "data": "2015-07-12",
+   "mandante": "Sport",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1548.9,
+   "eloVisitante": 1555.2
+  },
+  {
+   "rodada": 13,
+   "data": "2015-07-12",
+   "mandante": "Avaí",
+   "visitante": "Chapecoense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1453.0,
+   "eloVisitante": 1515.3
+  },
+  {
+   "rodada": 14,
+   "data": "2015-07-18",
+   "mandante": "Internacional",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1567.7,
+   "eloVisitante": 1510.5
+  },
+  {
+   "rodada": 14,
+   "data": "2015-07-18",
+   "mandante": "Flamengo",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1551.4,
+   "eloVisitante": 1587.3
+  },
+  {
+   "rodada": 14,
+   "data": "2015-07-18",
+   "mandante": "Corinthians",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1624.8,
+   "eloVisitante": 1639.9
+  },
+  {
+   "rodada": 14,
+   "data": "2015-07-19",
+   "mandante": "Athletico-PR",
+   "visitante": "Chapecoense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1540.9,
+   "eloVisitante": 1510.4
+  },
+  {
+   "rodada": 14,
+   "data": "2015-07-19",
+   "mandante": "Figueirense",
+   "visitante": "Coritiba",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1498.2,
+   "eloVisitante": 1506.2
+  },
+  {
+   "rodada": 14,
+   "data": "2015-07-19",
+   "mandante": "Sport",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1547.5,
+   "eloVisitante": 1601.7
+  },
+  {
+   "rodada": 14,
+   "data": "2015-07-19",
+   "mandante": "Fluminense",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1593.3,
+   "eloVisitante": 1490.2
+  },
+  {
+   "rodada": 14,
+   "data": "2015-07-19",
+   "mandante": "Palmeiras",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1559.8,
+   "eloVisitante": 1564.0
+  },
+  {
+   "rodada": 14,
+   "data": "2015-07-19",
+   "mandante": "Cruzeiro",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1615.6,
+   "eloVisitante": 1457.9
+  },
+  {
+   "rodada": 14,
+   "data": "2015-07-19",
+   "mandante": "Joinville",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1459.3,
+   "eloVisitante": 1504.6
+  },
+  {
+   "rodada": 15,
+   "data": "2015-07-25",
+   "mandante": "Avaí",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1461.3,
+   "eloVisitante": 1544.4
+  },
+  {
+   "rodada": 15,
+   "data": "2015-07-25",
+   "mandante": "Grêmio",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1587.4,
+   "eloVisitante": 1549.0
+  },
+  {
+   "rodada": 15,
+   "data": "2015-07-25",
+   "mandante": "Atlético-MG",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1635.7,
+   "eloVisitante": 1496.8
+  },
+  {
+   "rodada": 15,
+   "data": "2015-07-26",
+   "mandante": "Chapecoense",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1506.8,
+   "eloVisitante": 1585.0
+  },
+  {
+   "rodada": 15,
+   "data": "2015-07-26",
+   "mandante": "Santos",
+   "visitante": "Joinville",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1565.7,
+   "eloVisitante": 1458.5
+  },
+  {
+   "rodada": 15,
+   "data": "2015-07-26",
+   "mandante": "Ponte Preta",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1509.3,
+   "eloVisitante": 1570.9
+  },
+  {
+   "rodada": 15,
+   "data": "2015-07-26",
+   "mandante": "Coritiba",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1503.6,
+   "eloVisitante": 1629.0
+  },
+  {
+   "rodada": 15,
+   "data": "2015-07-26",
+   "mandante": "São Paulo",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1594.5,
+   "eloVisitante": 1612.2
+  },
+  {
+   "rodada": 15,
+   "data": "2015-07-26",
+   "mandante": "Goiás",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1507.4,
+   "eloVisitante": 1555.9
+  },
+  {
+   "rodada": 15,
+   "data": "2015-07-26",
+   "mandante": "Vasco",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1503.5,
+   "eloVisitante": 1563.9
+  },
+  {
+   "rodada": 16,
+   "data": "2015-07-29",
+   "mandante": "Corinthians",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1628.5,
+   "eloVisitante": 1493.0
+  },
+  {
+   "rodada": 16,
+   "data": "2015-07-29",
+   "mandante": "Atlético-MG",
+   "visitante": "São Paulo",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1637.9,
+   "eloVisitante": 1598.7
+  },
+  {
+   "rodada": 16,
+   "data": "2015-08-01",
+   "mandante": "Fluminense",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1579.9,
+   "eloVisitante": 1585.4
+  },
+  {
+   "rodada": 16,
+   "data": "2015-08-02",
+   "mandante": "Coritiba",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1504.1,
+   "eloVisitante": 1501.2
+  },
+  {
+   "rodada": 16,
+   "data": "2015-08-02",
+   "mandante": "Palmeiras",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1574.4,
+   "eloVisitante": 1550.1
+  },
+  {
+   "rodada": 16,
+   "data": "2015-08-02",
+   "mandante": "Joinville",
+   "visitante": "Avaí",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1454.7,
+   "eloVisitante": 1455.7
+  },
+  {
+   "rodada": 16,
+   "data": "2015-08-02",
+   "mandante": "Internacional",
+   "visitante": "Chapecoense",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1571.5,
+   "eloVisitante": 1512.0
+  },
+  {
+   "rodada": 16,
+   "data": "2015-08-02",
+   "mandante": "Figueirense",
+   "visitante": "Ponte Preta",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1494.6,
+   "eloVisitante": 1508.8
+  },
+  {
+   "rodada": 16,
+   "data": "2015-08-02",
+   "mandante": "Flamengo",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1562.1,
+   "eloVisitante": 1569.5
+  },
+  {
+   "rodada": 16,
+   "data": "2015-08-02",
+   "mandante": "Sport",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1551.0,
+   "eloVisitante": 1608.0
+  },
+  {
+   "rodada": 17,
+   "data": "2015-08-08",
+   "mandante": "Avaí",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1449.7,
+   "eloVisitante": 1583.9
+  },
+  {
+   "rodada": 17,
+   "data": "2015-08-08",
+   "mandante": "Santos",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1570.9,
+   "eloVisitante": 1502.6
+  },
+  {
+   "rodada": 17,
+   "data": "2015-08-09",
+   "mandante": "Athletico-PR",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1557.3,
+   "eloVisitante": 1550.4
+  },
+  {
+   "rodada": 17,
+   "data": "2015-08-09",
+   "mandante": "Vasco",
+   "visitante": "Joinville",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1489.0,
+   "eloVisitante": 1460.6
+  },
+  {
+   "rodada": 17,
+   "data": "2015-08-09",
+   "mandante": "São Paulo",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1593.6,
+   "eloVisitante": 1632.5
+  },
+  {
+   "rodada": 17,
+   "data": "2015-08-09",
+   "mandante": "Cruzeiro",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1608.6,
+   "eloVisitante": 1567.1
+  },
+  {
+   "rodada": 17,
+   "data": "2015-08-09",
+   "mandante": "Ponte Preta",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1502.5,
+   "eloVisitante": 1560.8
+  },
+  {
+   "rodada": 17,
+   "data": "2015-08-09",
+   "mandante": "Goiás",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1502.7,
+   "eloVisitante": 1643.1
+  },
+  {
+   "rodada": 17,
+   "data": "2015-08-09",
+   "mandante": "Grêmio",
+   "visitante": "Internacional",
+   "golsMandante": 5,
+   "golsVisitante": 0,
+   "eloMandante": 1581.3,
+   "eloVisitante": 1569.2
+  },
+  {
+   "rodada": 17,
+   "data": "2015-08-09",
+   "mandante": "Chapecoense",
+   "visitante": "Figueirense",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1514.3,
+   "eloVisitante": 1500.8
+  },
+  {
+   "rodada": 18,
+   "data": "2015-08-12",
+   "mandante": "Coritiba",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1497.2,
+   "eloVisitante": 1563.7
+  },
+  {
+   "rodada": 18,
+   "data": "2015-08-12",
+   "mandante": "Flamengo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1555.9,
+   "eloVisitante": 1555.8
+  },
+  {
+   "rodada": 18,
+   "data": "2015-08-12",
+   "mandante": "Santos",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1576.2,
+   "eloVisitante": 1487.1
+  },
+  {
+   "rodada": 18,
+   "data": "2015-08-12",
+   "mandante": "Goiás",
+   "visitante": "Chapecoense",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1503.4,
+   "eloVisitante": 1512.6
+  },
+  {
+   "rodada": 18,
+   "data": "2015-08-12",
+   "mandante": "Figueirense",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1502.5,
+   "eloVisitante": 1592.7
+  },
+  {
+   "rodada": 18,
+   "data": "2015-08-12",
+   "mandante": "Internacional",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1561.6,
+   "eloVisitante": 1577.9
+  },
+  {
+   "rodada": 18,
+   "data": "2015-08-12",
+   "mandante": "Corinthians",
+   "visitante": "Sport",
+   "golsMandante": 4,
+   "golsVisitante": 3,
+   "eloMandante": 1633.4,
+   "eloVisitante": 1552.0
+  },
+  {
+   "rodada": 18,
+   "data": "2015-08-13",
+   "mandante": "Ponte Preta",
+   "visitante": "Avaí",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1507.4,
+   "eloVisitante": 1455.7
+  },
+  {
+   "rodada": 18,
+   "data": "2015-08-13",
+   "mandante": "Joinville",
+   "visitante": "Cruzeiro",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1462.5,
+   "eloVisitante": 1612.0
+  },
+  {
+   "rodada": 18,
+   "data": "2015-08-13",
+   "mandante": "Atlético-MG",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1642.4,
+   "eloVisitante": 1588.9
+  },
+  {
+   "rodada": 19,
+   "data": "2015-08-15",
+   "mandante": "Vasco",
+   "visitante": "Coritiba",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1484.3,
+   "eloVisitante": 1502.2
+  },
+  {
+   "rodada": 19,
+   "data": "2015-08-15",
+   "mandante": "Athletico-PR",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1551.8,
+   "eloVisitante": 1579.0
+  },
+  {
+   "rodada": 19,
+   "data": "2015-08-15",
+   "mandante": "São Paulo",
+   "visitante": "Goiás",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1601.0,
+   "eloVisitante": 1502.0
+  },
+  {
+   "rodada": 19,
+   "data": "2015-08-16",
+   "mandante": "Palmeiras",
+   "visitante": "Flamengo",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1558.8,
+   "eloVisitante": 1559.9
+  },
+  {
+   "rodada": 19,
+   "data": "2015-08-16",
+   "mandante": "Avaí",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1450.9,
+   "eloVisitante": 1636.3
+  },
+  {
+   "rodada": 19,
+   "data": "2015-08-16",
+   "mandante": "Fluminense",
+   "visitante": "Figueirense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1573.7,
+   "eloVisitante": 1494.2
+  },
+  {
+   "rodada": 19,
+   "data": "2015-08-16",
+   "mandante": "Cruzeiro",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1601.0,
+   "eloVisitante": 1565.8
+  },
+  {
+   "rodada": 19,
+   "data": "2015-08-16",
+   "mandante": "Sport",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1549.1,
+   "eloVisitante": 1512.2
+  },
+  {
+   "rodada": 19,
+   "data": "2015-08-16",
+   "mandante": "Grêmio",
+   "visitante": "Joinville",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1600.4,
+   "eloVisitante": 1473.5
+  },
+  {
+   "rodada": 19,
+   "data": "2015-08-16",
+   "mandante": "Chapecoense",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1514.0,
+   "eloVisitante": 1630.9
+  },
+  {
+   "rodada": 20,
+   "data": "2015-08-22",
+   "mandante": "Goiás",
+   "visitante": "Vasco",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1516.4,
+   "eloVisitante": 1485.4
+  },
+  {
+   "rodada": 20,
+   "data": "2015-08-22",
+   "mandante": "Santos",
+   "visitante": "Avaí",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "eloMandante": 1587.2,
+   "eloVisitante": 1446.8
+  },
+  {
+   "rodada": 20,
+   "data": "2015-08-22",
+   "mandante": "Figueirense",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1494.4,
+   "eloVisitante": 1547.1
+  },
+  {
+   "rodada": 20,
+   "data": "2015-08-23",
+   "mandante": "Coritiba",
+   "visitante": "Chapecoense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1503.5,
+   "eloVisitante": 1519.7
+  },
+  {
+   "rodada": 20,
+   "data": "2015-08-23",
+   "mandante": "Ponte Preta",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1514.2,
+   "eloVisitante": 1608.1
+  },
+  {
+   "rodada": 20,
+   "data": "2015-08-23",
+   "mandante": "Joinville",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1471.1,
+   "eloVisitante": 1578.5
+  },
+  {
+   "rodada": 20,
+   "data": "2015-08-23",
+   "mandante": "Internacional",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1570.1,
+   "eloVisitante": 1550.7
+  },
+  {
+   "rodada": 20,
+   "data": "2015-08-23",
+   "mandante": "Corinthians",
+   "visitante": "Cruzeiro",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1633.2,
+   "eloVisitante": 1594.7
+  },
+  {
+   "rodada": 20,
+   "data": "2015-08-23",
+   "mandante": "Flamengo",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1546.1,
+   "eloVisitante": 1577.6
+  },
+  {
+   "rodada": 20,
+   "data": "2015-08-23",
+   "mandante": "Atlético-MG",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1622.0,
+   "eloVisitante": 1569.1
+  },
+  {
+   "rodada": 21,
+   "data": "2015-08-29",
+   "mandante": "Vasco",
+   "visitante": "Figueirense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1478.8,
+   "eloVisitante": 1504.9
+  },
+  {
+   "rodada": 21,
+   "data": "2015-08-29",
+   "mandante": "São Paulo",
+   "visitante": "Ponte Preta",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1580.5,
+   "eloVisitante": 1514.2
+  },
+  {
+   "rodada": 21,
+   "data": "2015-08-30",
+   "mandante": "Grêmio",
+   "visitante": "Coritiba",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1612.0,
+   "eloVisitante": 1503.9
+  },
+  {
+   "rodada": 21,
+   "data": "2015-08-30",
+   "mandante": "Avaí",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1442.9,
+   "eloVisitante": 1579.1
+  },
+  {
+   "rodada": 21,
+   "data": "2015-08-30",
+   "mandante": "Palmeiras",
+   "visitante": "Joinville",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1572.9,
+   "eloVisitante": 1476.8
+  },
+  {
+   "rodada": 21,
+   "data": "2015-08-30",
+   "mandante": "Fluminense",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1577.3,
+   "eloVisitante": 1619.5
+  },
+  {
+   "rodada": 21,
+   "data": "2015-08-30",
+   "mandante": "Sport",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1542.3,
+   "eloVisitante": 1551.0
+  },
+  {
+   "rodada": 21,
+   "data": "2015-08-30",
+   "mandante": "Chapecoense",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1515.5,
+   "eloVisitante": 1631.8
+  },
+  {
+   "rodada": 21,
+   "data": "2015-08-30",
+   "mandante": "Cruzeiro",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1581.6,
+   "eloVisitante": 1598.5
+  },
+  {
+   "rodada": 21,
+   "data": "2015-08-30",
+   "mandante": "Athletico-PR",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1545.2,
+   "eloVisitante": 1522.6
+  },
+  {
+   "rodada": 22,
+   "data": "2015-09-02",
+   "mandante": "Joinville",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1474.1,
+   "eloVisitante": 1585.9
+  },
+  {
+   "rodada": 22,
+   "data": "2015-09-02",
+   "mandante": "Ponte Preta",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1508.8,
+   "eloVisitante": 1575.0
+  },
+  {
+   "rodada": 22,
+   "data": "2015-09-02",
+   "mandante": "Internacional",
+   "visitante": "Vasco",
+   "golsMandante": 6,
+   "golsVisitante": 0,
+   "eloMandante": 1568.4,
+   "eloVisitante": 1472.3
+  },
+  {
+   "rodada": 22,
+   "data": "2015-09-02",
+   "mandante": "Flamengo",
+   "visitante": "Avaí",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1557.8,
+   "eloVisitante": 1453.5
+  },
+  {
+   "rodada": 22,
+   "data": "2015-09-02",
+   "mandante": "Atlético-MG",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1625.8,
+   "eloVisitante": 1551.6
+  },
+  {
+   "rodada": 22,
+   "data": "2015-09-02",
+   "mandante": "Coritiba",
+   "visitante": "Sport",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1506.8,
+   "eloVisitante": 1535.5
+  },
+  {
+   "rodada": 22,
+   "data": "2015-09-02",
+   "mandante": "Corinthians",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1639.6,
+   "eloVisitante": 1571.0
+  },
+  {
+   "rodada": 22,
+   "data": "2015-09-02",
+   "mandante": "Goiás",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1516.2,
+   "eloVisitante": 1575.6
+  },
+  {
+   "rodada": 22,
+   "data": "2015-09-03",
+   "mandante": "Santos",
+   "visitante": "Chapecoense",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1605.2,
+   "eloVisitante": 1507.8
+  },
+  {
+   "rodada": 22,
+   "data": "2015-09-03",
+   "mandante": "Figueirense",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1511.4,
+   "eloVisitante": 1609.2
+  },
+  {
+   "rodada": 23,
+   "data": "2015-09-05",
+   "mandante": "São Paulo",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1585.6,
+   "eloVisitante": 1574.2
+  },
+  {
+   "rodada": 23,
+   "data": "2015-09-05",
+   "mandante": "Vasco",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1466.6,
+   "eloVisitante": 1617.9
+  },
+  {
+   "rodada": 23,
+   "data": "2015-09-05",
+   "mandante": "Athletico-PR",
+   "visitante": "Joinville",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1559.5,
+   "eloVisitante": 1474.3
+  },
+  {
+   "rodada": 23,
+   "data": "2015-09-06",
+   "mandante": "Cruzeiro",
+   "visitante": "Figueirense",
+   "golsMandante": 5,
+   "golsVisitante": 1,
+   "eloMandante": 1580.9,
+   "eloVisitante": 1503.3
+  },
+  {
+   "rodada": 23,
+   "data": "2015-09-06",
+   "mandante": "Chapecoense",
+   "visitante": "Ponte Preta",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1503.8,
+   "eloVisitante": 1502.9
+  },
+  {
+   "rodada": 23,
+   "data": "2015-09-06",
+   "mandante": "Grêmio",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1617.3,
+   "eloVisitante": 1521.1
+  },
+  {
+   "rodada": 23,
+   "data": "2015-09-06",
+   "mandante": "Palmeiras",
+   "visitante": "Corinthians",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1570.8,
+   "eloVisitante": 1644.1
+  },
+  {
+   "rodada": 23,
+   "data": "2015-09-06",
+   "mandante": "Avaí",
+   "visitante": "Coritiba",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1448.9,
+   "eloVisitante": 1505.7
+  },
+  {
+   "rodada": 23,
+   "data": "2015-09-06",
+   "mandante": "Fluminense",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1566.4,
+   "eloVisitante": 1562.3
+  },
+  {
+   "rodada": 23,
+   "data": "2015-09-06",
+   "mandante": "Sport",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1536.6,
+   "eloVisitante": 1609.2
+  },
+  {
+   "rodada": 24,
+   "data": "2015-09-09",
+   "mandante": "Ponte Preta",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1504.4,
+   "eloVisitante": 1461.9
+  },
+  {
+   "rodada": 24,
+   "data": "2015-09-09",
+   "mandante": "Atlético-MG",
+   "visitante": "Avaí",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1622.5,
+   "eloVisitante": 1439.8
+  },
+  {
+   "rodada": 24,
+   "data": "2015-09-09",
+   "mandante": "Internacional",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1568.5,
+   "eloVisitante": 1570.4
+  },
+  {
+   "rodada": 24,
+   "data": "2015-09-09",
+   "mandante": "Figueirense",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1497.8,
+   "eloVisitante": 1556.9
+  },
+  {
+   "rodada": 24,
+   "data": "2015-09-09",
+   "mandante": "Coritiba",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1514.8,
+   "eloVisitante": 1555.9
+  },
+  {
+   "rodada": 24,
+   "data": "2015-09-09",
+   "mandante": "Santos",
+   "visitante": "São Paulo",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1609.6,
+   "eloVisitante": 1591.3
+  },
+  {
+   "rodada": 24,
+   "data": "2015-09-09",
+   "mandante": "Corinthians",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1644.5,
+   "eloVisitante": 1620.0
+  },
+  {
+   "rodada": 24,
+   "data": "2015-09-10",
+   "mandante": "Goiás",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1518.4,
+   "eloVisitante": 1536.2
+  },
+  {
+   "rodada": 24,
+   "data": "2015-09-10",
+   "mandante": "Joinville",
+   "visitante": "Chapecoense",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1476.9,
+   "eloVisitante": 1502.3
+  },
+  {
+   "rodada": 24,
+   "data": "2015-09-10",
+   "mandante": "Flamengo",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1572.8,
+   "eloVisitante": 1586.4
+  },
+  {
+   "rodada": 25,
+   "data": "2015-09-12",
+   "mandante": "Coritiba",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1514.0,
+   "eloVisitante": 1572.5
+  },
+  {
+   "rodada": 25,
+   "data": "2015-09-12",
+   "mandante": "Palmeiras",
+   "visitante": "Figueirense",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1566.4,
+   "eloVisitante": 1497.2
+  },
+  {
+   "rodada": 25,
+   "data": "2015-09-13",
+   "mandante": "Ponte Preta",
+   "visitante": "Santos",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1496.9,
+   "eloVisitante": 1616.1
+  },
+  {
+   "rodada": 25,
+   "data": "2015-09-13",
+   "mandante": "Corinthians",
+   "visitante": "Joinville",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1642.6,
+   "eloVisitante": 1475.8
+  },
+  {
+   "rodada": 25,
+   "data": "2015-09-13",
+   "mandante": "Cruzeiro",
+   "visitante": "Atlético-MG",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1580.1,
+   "eloVisitante": 1625.2
+  },
+  {
+   "rodada": 25,
+   "data": "2015-09-13",
+   "mandante": "Grêmio",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1621.8,
+   "eloVisitante": 1584.8
+  },
+  {
+   "rodada": 25,
+   "data": "2015-09-13",
+   "mandante": "Chapecoense",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1503.4,
+   "eloVisitante": 1579.1
+  },
+  {
+   "rodada": 25,
+   "data": "2015-09-13",
+   "mandante": "Vasco",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1469.5,
+   "eloVisitante": 1557.5
+  },
+  {
+   "rodada": 25,
+   "data": "2015-09-13",
+   "mandante": "Avaí",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1437.1,
+   "eloVisitante": 1522.6
+  },
+  {
+   "rodada": 25,
+   "data": "2015-09-13",
+   "mandante": "Sport",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1532.0,
+   "eloVisitante": 1556.8
+  },
+  {
+   "rodada": 26,
+   "data": "2015-09-16",
+   "mandante": "Joinville",
+   "visitante": "Sport",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1472.4,
+   "eloVisitante": 1536.3
+  },
+  {
+   "rodada": 26,
+   "data": "2015-09-16",
+   "mandante": "Fluminense",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1552.4,
+   "eloVisitante": 1570.9
+  },
+  {
+   "rodada": 26,
+   "data": "2015-09-16",
+   "mandante": "Goiás",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1517.4,
+   "eloVisitante": 1505.6
+  },
+  {
+   "rodada": 26,
+   "data": "2015-09-16",
+   "mandante": "Figueirense",
+   "visitante": "Avaí",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1492.7,
+   "eloVisitante": 1442.4
+  },
+  {
+   "rodada": 26,
+   "data": "2015-09-16",
+   "mandante": "Athletico-PR",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1549.5,
+   "eloVisitante": 1614.4
+  },
+  {
+   "rodada": 26,
+   "data": "2015-09-16",
+   "mandante": "Santos",
+   "visitante": "Atlético-MG",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "eloMandante": 1607.4,
+   "eloVisitante": 1626.0
+  },
+  {
+   "rodada": 26,
+   "data": "2015-09-16",
+   "mandante": "Internacional",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1578.5,
+   "eloVisitante": 1646.1
+  },
+  {
+   "rodada": 26,
+   "data": "2015-09-16",
+   "mandante": "Cruzeiro",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1579.3,
+   "eloVisitante": 1477.4
+  },
+  {
+   "rodada": 26,
+   "data": "2015-09-17",
+   "mandante": "São Paulo",
+   "visitante": "Chapecoense",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1592.3,
+   "eloVisitante": 1494.7
+  },
+  {
+   "rodada": 26,
+   "data": "2015-09-17",
+   "mandante": "Flamengo",
+   "visitante": "Coritiba",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1587.8,
+   "eloVisitante": 1507.9
+  },
+  {
+   "rodada": 27,
+   "data": "2015-09-19",
+   "mandante": "Palmeiras",
+   "visitante": "Grêmio",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1582.6,
+   "eloVisitante": 1620.3
+  },
+  {
+   "rodada": 27,
+   "data": "2015-09-19",
+   "mandante": "Internacional",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1583.5,
+   "eloVisitante": 1485.0
+  },
+  {
+   "rodada": 27,
+   "data": "2015-09-19",
+   "mandante": "Ponte Preta",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1512.7,
+   "eloVisitante": 1540.8
+  },
+  {
+   "rodada": 27,
+   "data": "2015-09-20",
+   "mandante": "Goiás",
+   "visitante": "Joinville",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1510.2,
+   "eloVisitante": 1471.9
+  },
+  {
+   "rodada": 27,
+   "data": "2015-09-20",
+   "mandante": "Corinthians",
+   "visitante": "Santos",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1641.1,
+   "eloVisitante": 1615.3
+  },
+  {
+   "rodada": 27,
+   "data": "2015-09-20",
+   "mandante": "Vasco",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1480.3,
+   "eloVisitante": 1536.8
+  },
+  {
+   "rodada": 27,
+   "data": "2015-09-20",
+   "mandante": "Atlético-MG",
+   "visitante": "Flamengo",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1618.1,
+   "eloVisitante": 1575.7
+  },
+  {
+   "rodada": 27,
+   "data": "2015-09-20",
+   "mandante": "Avaí",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1450.0,
+   "eloVisitante": 1589.5
+  },
+  {
+   "rodada": 27,
+   "data": "2015-09-20",
+   "mandante": "Chapecoense",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1497.5,
+   "eloVisitante": 1576.5
+  },
+  {
+   "rodada": 27,
+   "data": "2015-09-20",
+   "mandante": "Coritiba",
+   "visitante": "Athletico-PR",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1519.9,
+   "eloVisitante": 1543.6
+  },
+  {
+   "rodada": 28,
+   "data": "2015-09-26",
+   "mandante": "Fluminense",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1534.0,
+   "eloVisitante": 1516.2
+  },
+  {
+   "rodada": 28,
+   "data": "2015-09-26",
+   "mandante": "Grêmio",
+   "visitante": "Avaí",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1616.0,
+   "eloVisitante": 1456.1
+  },
+  {
+   "rodada": 28,
+   "data": "2015-09-27",
+   "mandante": "Athletico-PR",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1537.1,
+   "eloVisitante": 1519.2
+  },
+  {
+   "rodada": 28,
+   "data": "2015-09-27",
+   "mandante": "Santos",
+   "visitante": "Internacional",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1614.9,
+   "eloVisitante": 1579.4
+  },
+  {
+   "rodada": 28,
+   "data": "2015-09-27",
+   "mandante": "Flamengo",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1569.8,
+   "eloVisitante": 1480.5
+  },
+  {
+   "rodada": 28,
+   "data": "2015-09-27",
+   "mandante": "Joinville",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1465.9,
+   "eloVisitante": 1624.0
+  },
+  {
+   "rodada": 28,
+   "data": "2015-09-27",
+   "mandante": "Figueirense",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1482.9,
+   "eloVisitante": 1646.5
+  },
+  {
+   "rodada": 28,
+   "data": "2015-09-27",
+   "mandante": "São Paulo",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1588.0,
+   "eloVisitante": 1588.5
+  },
+  {
+   "rodada": 28,
+   "data": "2015-09-27",
+   "mandante": "Sport",
+   "visitante": "Chapecoense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1532.0,
+   "eloVisitante": 1488.9
+  },
+  {
+   "rodada": 28,
+   "data": "2015-09-27",
+   "mandante": "Cruzeiro",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1585.1,
+   "eloVisitante": 1526.4
+  },
+  {
+   "rodada": 29,
+   "data": "2015-10-03",
+   "mandante": "Internacional",
+   "visitante": "Sport",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1570.5,
+   "eloVisitante": 1537.9
+  },
+  {
+   "rodada": 29,
+   "data": "2015-10-03",
+   "mandante": "Coritiba",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1521.7,
+   "eloVisitante": 1623.0
+  },
+  {
+   "rodada": 29,
+   "data": "2015-10-03",
+   "mandante": "São Paulo",
+   "visitante": "Athletico-PR",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1586.5,
+   "eloVisitante": 1529.9
+  },
+  {
+   "rodada": 29,
+   "data": "2015-10-04",
+   "mandante": "Avaí",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1453.1,
+   "eloVisitante": 1488.7
+  },
+  {
+   "rodada": 29,
+   "data": "2015-10-04",
+   "mandante": "Flamengo",
+   "visitante": "Joinville",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1561.7,
+   "eloVisitante": 1466.8
+  },
+  {
+   "rodada": 29,
+   "data": "2015-10-04",
+   "mandante": "Santos",
+   "visitante": "Fluminense",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1622.2,
+   "eloVisitante": 1542.0
+  },
+  {
+   "rodada": 29,
+   "data": "2015-10-04",
+   "mandante": "Cruzeiro",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1589.8,
+   "eloVisitante": 1616.6
+  },
+  {
+   "rodada": 29,
+   "data": "2015-10-04",
+   "mandante": "Goiás",
+   "visitante": "Figueirense",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1510.7,
+   "eloVisitante": 1474.1
+  },
+  {
+   "rodada": 29,
+   "data": "2015-10-04",
+   "mandante": "Ponte Preta",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1526.4,
+   "eloVisitante": 1653.1
+  },
+  {
+   "rodada": 29,
+   "data": "2015-10-04",
+   "mandante": "Chapecoense",
+   "visitante": "Palmeiras",
+   "golsMandante": 5,
+   "golsVisitante": 1,
+   "eloMandante": 1483.0,
+   "eloVisitante": 1593.6
+  },
+  {
+   "rodada": 30,
+   "data": "2015-10-14",
+   "mandante": "Atlético-MG",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1632.4,
+   "eloVisitante": 1574.0
+  },
+  {
+   "rodada": 30,
+   "data": "2015-10-14",
+   "mandante": "Sport",
+   "visitante": "Avaí",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1534.4,
+   "eloVisitante": 1452.1
+  },
+  {
+   "rodada": 30,
+   "data": "2015-10-14",
+   "mandante": "Joinville",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1462.7,
+   "eloVisitante": 1512.2
+  },
+  {
+   "rodada": 30,
+   "data": "2015-10-14",
+   "mandante": "Figueirense",
+   "visitante": "Flamengo",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1481.6,
+   "eloVisitante": 1565.8
+  },
+  {
+   "rodada": 30,
+   "data": "2015-10-14",
+   "mandante": "Palmeiras",
+   "visitante": "Ponte Preta",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1583.0,
+   "eloVisitante": 1526.9
+  },
+  {
+   "rodada": 30,
+   "data": "2015-10-14",
+   "mandante": "Fluminense",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1537.7,
+   "eloVisitante": 1589.7
+  },
+  {
+   "rodada": 30,
+   "data": "2015-10-14",
+   "mandante": "Athletico-PR",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1526.7,
+   "eloVisitante": 1588.7
+  },
+  {
+   "rodada": 30,
+   "data": "2015-10-15",
+   "mandante": "Vasco",
+   "visitante": "Chapecoense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1489.6,
+   "eloVisitante": 1493.6
+  },
+  {
+   "rodada": 30,
+   "data": "2015-10-15",
+   "mandante": "Corinthians",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1652.6,
+   "eloVisitante": 1503.2
+  },
+  {
+   "rodada": 30,
+   "data": "2015-10-15",
+   "mandante": "Grêmio",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1617.7,
+   "eloVisitante": 1626.5
+  },
+  {
+   "rodada": 31,
+   "data": "2015-10-17",
+   "mandante": "Avaí",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1447.1,
+   "eloVisitante": 1575.3
+  },
+  {
+   "rodada": 31,
+   "data": "2015-10-17",
+   "mandante": "Joinville",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1469.8,
+   "eloVisitante": 1490.8
+  },
+  {
+   "rodada": 31,
+   "data": "2015-10-18",
+   "mandante": "Ponte Preta",
+   "visitante": "Coritiba",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1534.6,
+   "eloVisitante": 1505.2
+  },
+  {
+   "rodada": 31,
+   "data": "2015-10-18",
+   "mandante": "Cruzeiro",
+   "visitante": "Fluminense",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1589.3,
+   "eloVisitante": 1544.8
+  },
+  {
+   "rodada": 31,
+   "data": "2015-10-18",
+   "mandante": "Athletico-PR",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "eloMandante": 1526.2,
+   "eloVisitante": 1656.4
+  },
+  {
+   "rodada": 31,
+   "data": "2015-10-18",
+   "mandante": "Flamengo",
+   "visitante": "Internacional",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1556.6,
+   "eloVisitante": 1570.9
+  },
+  {
+   "rodada": 31,
+   "data": "2015-10-18",
+   "mandante": "São Paulo",
+   "visitante": "Vasco",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1582.5,
+   "eloVisitante": 1488.2
+  },
+  {
+   "rodada": 31,
+   "data": "2015-10-18",
+   "mandante": "Grêmio",
+   "visitante": "Chapecoense",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1621.8,
+   "eloVisitante": 1495.0
+  },
+  {
+   "rodada": 31,
+   "data": "2015-10-18",
+   "mandante": "Santos",
+   "visitante": "Goiás",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1622.4,
+   "eloVisitante": 1499.5
+  },
+  {
+   "rodada": 31,
+   "data": "2015-10-18",
+   "mandante": "Sport",
+   "visitante": "Atlético-MG",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1539.4,
+   "eloVisitante": 1635.6
+  },
+  {
+   "rodada": 32,
+   "data": "2015-10-24",
+   "mandante": "Fluminense",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1544.3,
+   "eloVisitante": 1517.5
+  },
+  {
+   "rodada": 32,
+   "data": "2015-10-24",
+   "mandante": "Internacional",
+   "visitante": "Joinville",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1577.6,
+   "eloVisitante": 1474.1
+  },
+  {
+   "rodada": 32,
+   "data": "2015-10-24",
+   "mandante": "Figueirense",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1486.5,
+   "eloVisitante": 1635.1
+  },
+  {
+   "rodada": 32,
+   "data": "2015-10-24",
+   "mandante": "Palmeiras",
+   "visitante": "Sport",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1578.2,
+   "eloVisitante": 1548.9
+  },
+  {
+   "rodada": 32,
+   "data": "2015-10-25",
+   "mandante": "Corinthians",
+   "visitante": "Flamengo",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1665.0,
+   "eloVisitante": 1549.9
+  },
+  {
+   "rodada": 32,
+   "data": "2015-10-25",
+   "mandante": "Coritiba",
+   "visitante": "São Paulo",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1499.0,
+   "eloVisitante": 1570.7
+  },
+  {
+   "rodada": 32,
+   "data": "2015-10-25",
+   "mandante": "Chapecoense",
+   "visitante": "Avaí",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1503.6,
+   "eloVisitante": 1439.7
+  },
+  {
+   "rodada": 32,
+   "data": "2015-10-25",
+   "mandante": "Vasco",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1490.9,
+   "eloVisitante": 1613.2
+  },
+  {
+   "rodada": 32,
+   "data": "2015-10-25",
+   "mandante": "Goiás",
+   "visitante": "Cruzeiro",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1495.9,
+   "eloVisitante": 1594.3
+  },
+  {
+   "rodada": 32,
+   "data": "2015-10-25",
+   "mandante": "Atlético-MG",
+   "visitante": "Ponte Preta",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1626.1,
+   "eloVisitante": 1540.8
+  },
+  {
+   "rodada": 33,
+   "data": "2015-10-31",
+   "mandante": "São Paulo",
+   "visitante": "Sport",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1571.9,
+   "eloVisitante": 1559.9
+  },
+  {
+   "rodada": 33,
+   "data": "2015-10-31",
+   "mandante": "Avaí",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1442.0,
+   "eloVisitante": 1599.7
+  },
+  {
+   "rodada": 33,
+   "data": "2015-10-31",
+   "mandante": "Ponte Preta",
+   "visitante": "Joinville",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1538.0,
+   "eloVisitante": 1471.5
+  },
+  {
+   "rodada": 33,
+   "data": "2015-10-31",
+   "mandante": "Coritiba",
+   "visitante": "Figueirense",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1493.1,
+   "eloVisitante": 1487.3
+  },
+  {
+   "rodada": 33,
+   "data": "2015-11-01",
+   "mandante": "Chapecoense",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1501.2,
+   "eloVisitante": 1524.8
+  },
+  {
+   "rodada": 33,
+   "data": "2015-11-01",
+   "mandante": "Santos",
+   "visitante": "Palmeiras",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1639.0,
+   "eloVisitante": 1570.6
+  },
+  {
+   "rodada": 33,
+   "data": "2015-11-01",
+   "mandante": "Grêmio",
+   "visitante": "Flamengo",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1612.8,
+   "eloVisitante": 1547.4
+  },
+  {
+   "rodada": 33,
+   "data": "2015-11-01",
+   "mandante": "Atlético-MG",
+   "visitante": "Corinthians",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "eloMandante": 1628.9,
+   "eloVisitante": 1667.5
+  },
+  {
+   "rodada": 33,
+   "data": "2015-11-01",
+   "mandante": "Vasco",
+   "visitante": "Fluminense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1491.3,
+   "eloVisitante": 1533.5
+  },
+  {
+   "rodada": 33,
+   "data": "2015-11-01",
+   "mandante": "Goiás",
+   "visitante": "Internacional",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1490.5,
+   "eloVisitante": 1580.2
+  },
+  {
+   "rodada": 34,
+   "data": "2015-11-07",
+   "mandante": "Internacional",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1574.9,
+   "eloVisitante": 1541.0
+  },
+  {
+   "rodada": 34,
+   "data": "2015-11-07",
+   "mandante": "Corinthians",
+   "visitante": "Coritiba",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1678.6,
+   "eloVisitante": 1491.5
+  },
+  {
+   "rodada": 34,
+   "data": "2015-11-07",
+   "mandante": "Athletico-PR",
+   "visitante": "Avaí",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1526.0,
+   "eloVisitante": 1443.0
+  },
+  {
+   "rodada": 34,
+   "data": "2015-11-07",
+   "mandante": "Fluminense",
+   "visitante": "Chapecoense",
+   "golsMandante": 2,
+   "golsVisitante": 3,
+   "eloMandante": 1539.8,
+   "eloVisitante": 1500.1
+  },
+  {
+   "rodada": 34,
+   "data": "2015-11-08",
+   "mandante": "Palmeiras",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1567.6,
+   "eloVisitante": 1485.0
+  },
+  {
+   "rodada": 34,
+   "data": "2015-11-08",
+   "mandante": "Flamengo",
+   "visitante": "Goiás",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "eloMandante": 1542.8,
+   "eloVisitante": 1495.8
+  },
+  {
+   "rodada": 34,
+   "data": "2015-11-08",
+   "mandante": "Cruzeiro",
+   "visitante": "São Paulo",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1598.8,
+   "eloVisitante": 1578.6
+  },
+  {
+   "rodada": 34,
+   "data": "2015-11-08",
+   "mandante": "Figueirense",
+   "visitante": "Atlético-MG",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1488.9,
+   "eloVisitante": 1617.8
+  },
+  {
+   "rodada": 34,
+   "data": "2015-11-08",
+   "mandante": "Joinville",
+   "visitante": "Santos",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1468.4,
+   "eloVisitante": 1642.0
+  },
+  {
+   "rodada": 34,
+   "data": "2015-11-08",
+   "mandante": "Sport",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1553.3,
+   "eloVisitante": 1617.4
+  },
+  {
+   "rodada": 35,
+   "data": "2015-11-15",
+   "mandante": "Cruzeiro",
+   "visitante": "Sport",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1602.5,
+   "eloVisitante": 1558.2
+  },
+  {
+   "rodada": 35,
+   "data": "2015-11-18",
+   "mandante": "Goiás",
+   "visitante": "Coritiba",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1490.0,
+   "eloVisitante": 1489.8
+  },
+  {
+   "rodada": 35,
+   "data": "2015-11-18",
+   "mandante": "Ponte Preta",
+   "visitante": "Figueirense",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1537.6,
+   "eloVisitante": 1483.9
+  },
+  {
+   "rodada": 35,
+   "data": "2015-11-18",
+   "mandante": "Avaí",
+   "visitante": "Joinville",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1440.1,
+   "eloVisitante": 1469.6
+  },
+  {
+   "rodada": 35,
+   "data": "2015-11-18",
+   "mandante": "Athletico-PR",
+   "visitante": "Palmeiras",
+   "golsMandante": 3,
+   "golsVisitante": 3,
+   "eloMandante": 1528.8,
+   "eloVisitante": 1555.5
+  },
+  {
+   "rodada": 35,
+   "data": "2015-11-19",
+   "mandante": "Grêmio",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1612.5,
+   "eloVisitante": 1532.3
+  },
+  {
+   "rodada": 35,
+   "data": "2015-11-19",
+   "mandante": "Chapecoense",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1507.6,
+   "eloVisitante": 1578.4
+  },
+  {
+   "rodada": 35,
+   "data": "2015-11-19",
+   "mandante": "São Paulo",
+   "visitante": "Atlético-MG",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "eloMandante": 1574.9,
+   "eloVisitante": 1622.7
+  },
+  {
+   "rodada": 35,
+   "data": "2015-11-19",
+   "mandante": "Santos",
+   "visitante": "Flamengo",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1640.8,
+   "eloVisitante": 1548.6
+  },
+  {
+   "rodada": 35,
+   "data": "2015-11-19",
+   "mandante": "Vasco",
+   "visitante": "Corinthians",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1497.1,
+   "eloVisitante": 1680.4
+  },
+  {
+   "rodada": 36,
+   "data": "2015-11-21",
+   "mandante": "Palmeiras",
+   "visitante": "Cruzeiro",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1556.6,
+   "eloVisitante": 1608.3
+  },
+  {
+   "rodada": 36,
+   "data": "2015-11-22",
+   "mandante": "Joinville",
+   "visitante": "Vasco",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1465.2,
+   "eloVisitante": 1498.4
+  },
+  {
+   "rodada": 36,
+   "data": "2015-11-22",
+   "mandante": "Atlético-MG",
+   "visitante": "Goiás",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "eloMandante": 1615.7,
+   "eloVisitante": 1479.6
+  },
+  {
+   "rodada": 36,
+   "data": "2015-11-22",
+   "mandante": "Internacional",
+   "visitante": "Grêmio",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1573.3,
+   "eloVisitante": 1615.4
+  },
+  {
+   "rodada": 36,
+   "data": "2015-11-22",
+   "mandante": "Figueirense",
+   "visitante": "Chapecoense",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1491.6,
+   "eloVisitante": 1512.6
+  },
+  {
+   "rodada": 36,
+   "data": "2015-11-22",
+   "mandante": "Corinthians",
+   "visitante": "São Paulo",
+   "golsMandante": 6,
+   "golsVisitante": 1,
+   "eloMandante": 1679.1,
+   "eloVisitante": 1581.9
+  },
+  {
+   "rodada": 36,
+   "data": "2015-11-22",
+   "mandante": "Flamengo",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1551.3,
+   "eloVisitante": 1529.9
+  },
+  {
+   "rodada": 36,
+   "data": "2015-11-22",
+   "mandante": "Fluminense",
+   "visitante": "Avaí",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "eloMandante": 1529.4,
+   "eloVisitante": 1444.5
+  },
+  {
+   "rodada": 36,
+   "data": "2015-11-22",
+   "mandante": "Coritiba",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1500.2,
+   "eloVisitante": 1638.1
+  },
+  {
+   "rodada": 36,
+   "data": "2015-11-22",
+   "mandante": "Sport",
+   "visitante": "Athletico-PR",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1552.4,
+   "eloVisitante": 1527.7
+  },
+  {
+   "rodada": 37,
+   "data": "2015-11-28",
+   "mandante": "São Paulo",
+   "visitante": "Figueirense",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "eloMandante": 1576.5,
+   "eloVisitante": 1490.4
+  },
+  {
+   "rodada": 37,
+   "data": "2015-11-28",
+   "mandante": "Fluminense",
+   "visitante": "Internacional",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1533.7,
+   "eloVisitante": 1577.9
+  },
+  {
+   "rodada": 37,
+   "data": "2015-11-28",
+   "mandante": "Avaí",
+   "visitante": "Ponte Preta",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1440.3,
+   "eloVisitante": 1531.7
+  },
+  {
+   "rodada": 37,
+   "data": "2015-11-29",
+   "mandante": "Sport",
+   "visitante": "Corinthians",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1550.5,
+   "eloVisitante": 1684.4
+  },
+  {
+   "rodada": 37,
+   "data": "2015-11-29",
+   "mandante": "Cruzeiro",
+   "visitante": "Joinville",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1609.0,
+   "eloVisitante": 1458.7
+  },
+  {
+   "rodada": 37,
+   "data": "2015-11-29",
+   "mandante": "Grêmio",
+   "visitante": "Atlético-MG",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "eloMandante": 1610.8,
+   "eloVisitante": 1612.5
+  },
+  {
+   "rodada": 37,
+   "data": "2015-11-29",
+   "mandante": "Chapecoense",
+   "visitante": "Goiás",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "eloMandante": 1513.8,
+   "eloVisitante": 1482.8
+  },
+  {
+   "rodada": 37,
+   "data": "2015-11-29",
+   "mandante": "Vasco",
+   "visitante": "Santos",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1504.8,
+   "eloVisitante": 1634.9
+  },
+  {
+   "rodada": 37,
+   "data": "2015-11-29",
+   "mandante": "Palmeiras",
+   "visitante": "Coritiba",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1553.1,
+   "eloVisitante": 1506.3
+  },
+  {
+   "rodada": 37,
+   "data": "2015-11-29",
+   "mandante": "Athletico-PR",
+   "visitante": "Flamengo",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1529.6,
+   "eloVisitante": 1549.5
+  },
+  {
+   "rodada": 38,
+   "data": "2015-12-06",
+   "mandante": "Internacional",
+   "visitante": "Cruzeiro",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "eloMandante": 1578.8,
+   "eloVisitante": 1612.7
+  },
+  {
+   "rodada": 38,
+   "data": "2015-12-06",
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "eloMandante": 1542.0,
+   "eloVisitante": 1546.8
+  },
+  {
+   "rodada": 38,
+   "data": "2015-12-06",
+   "mandante": "Figueirense",
+   "visitante": "Fluminense",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "eloMandante": 1487.6,
+   "eloVisitante": 1532.9
+  },
+  {
+   "rodada": 38,
+   "data": "2015-12-06",
+   "mandante": "Santos",
+   "visitante": "Athletico-PR",
+   "golsMandante": 5,
+   "golsVisitante": 1,
+   "eloMandante": 1623.7,
+   "eloVisitante": 1537.0
+  },
+  {
+   "rodada": 38,
+   "data": "2015-12-06",
+   "mandante": "Ponte Preta",
+   "visitante": "Sport",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1526.3,
+   "eloVisitante": 1559.6
+  },
+  {
+   "rodada": 38,
+   "data": "2015-12-06",
+   "mandante": "Goiás",
+   "visitante": "São Paulo",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "eloMandante": 1493.9,
+   "eloVisitante": 1579.3
+  },
+  {
+   "rodada": 38,
+   "data": "2015-12-06",
+   "mandante": "Corinthians",
+   "visitante": "Avaí",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "eloMandante": 1675.4,
+   "eloVisitante": 1445.6
+  },
+  {
+   "rodada": 38,
+   "data": "2015-12-06",
+   "mandante": "Atlético-MG",
+   "visitante": "Chapecoense",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "eloMandante": 1608.5,
+   "eloVisitante": 1502.7
+  },
+  {
+   "rodada": 38,
+   "data": "2015-12-06",
+   "mandante": "Joinville",
+   "visitante": "Grêmio",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "eloMandante": 1455.0,
+   "eloVisitante": 1614.8
+  },
+  {
+   "rodada": 38,
+   "data": "2015-12-06",
+   "mandante": "Coritiba",
+   "visitante": "Vasco",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "eloMandante": 1517.6,
+   "eloVisitante": 1510.8
+  }
+ ]
 }
