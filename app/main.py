@@ -9,8 +9,8 @@ from fastapi.responses import JSONResponse
 from pydantic import ValidationError
 
 from . import dados
-from .modelos import (Avaliacao, ChanceNaRodada, ClubeHistorico, ClubeResumo, ClubeTemporada, Erro, Jogo, LinhaRodada,
-                      LinhaTabela, PaginaJogos, SerieChance, TemporadaResumo)
+from .modelos import (Artilheiro, Avaliacao, ChanceNaRodada, ClubeHistorico, ClubeResumo, ClubeTemporada, Erro, JogoCompleto,
+                      LinhaRodada, LinhaTabela, PaginaCartoes, PaginaGols, PaginaJogos, SerieChance, TemporadaResumo)
 from .protecao import protecao
 
 VERSAO = "1.0.0"
@@ -120,6 +120,46 @@ def jogos(ano: int,
     lista = [j for j in _temporada(ano)["jogos"]
              if (rodada is None or j["rodada"] == rodada) and (not clube or clube.lower() in (j["mandante"].lower(), j["visitante"].lower()))]
     return PaginaJogos(total=len(lista), itens=lista[inicio:inicio + limite])
+
+
+@api.get("/temporadas/{ano}/jogos/{id}", response_model=JogoCompleto, responses={404: {"model": Erro}})
+def jogo(ano: int, id: int):
+    t = _temporada(ano)
+    j = next((j for j in t["jogos"] if j["id"] == id), None)
+    if j is None:
+        raise HTTPException(404, f"Não há o jogo {id} na temporada {ano}.")
+    return dict(j, gols=[g for g in t["gols"] if g["jogo"] == id], cartoes=[c for c in t["cartoes"] if c["jogo"] == id])
+
+
+def _eventos(ano: int, chave: str, clube: str | None, atleta: str | None, limite: int, inicio: int) -> dict:
+    lista = [e for e in _temporada(ano)[chave]
+             if (not clube or e["clube"].lower() == clube.lower()) and (not atleta or atleta.lower() in (e["atleta"] or "").lower())]
+    return {"total": len(lista), "itens": lista[inicio:inicio + limite]}
+
+
+@api.get("/temporadas/{ano}/gols", response_model=PaginaGols, responses={404: {"model": Erro}})
+def gols(ano: int, clube: str | None = None, atleta: str | None = Query(None, description="Parte do nome"),
+         limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
+    return _eventos(ano, "gols", clube, atleta, limite, inicio)
+
+
+@api.get("/temporadas/{ano}/cartoes", response_model=PaginaCartoes, responses={404: {"model": Erro}})
+def cartoes(ano: int, clube: str | None = None, atleta: str | None = Query(None, description="Parte do nome"),
+            limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
+    return _eventos(ano, "cartoes", clube, atleta, limite, inicio)
+
+
+@api.get("/temporadas/{ano}/artilheiros", response_model=list[Artilheiro], responses={404: {"model": Erro}})
+def artilheiros(ano: int, primeiros: int = Query(10, ge=1, le=100)):
+    """Gols contra não contam. A fonte só lista gols a partir de 2014."""
+    total: dict[tuple, list] = {}
+    for g in _temporada(ano)["gols"]:
+        if g["tipo"] != "Gol Contra" and g["atleta"]:
+            l = total.setdefault((g["atleta"], g["clube"]), [0, 0])
+            l[0] += 1
+            l[1] += g["tipo"] == "Penalty"
+    ordem = sorted(total.items(), key=lambda kv: (-kv[1][0], kv[0]))[:primeiros]
+    return [Artilheiro(atleta=a, clube=c, gols=n, penaltis=p) for (a, c), (n, p) in ordem]
 
 
 @api.get("/temporadas/{ano}/chances", response_model=list[SerieChance] | list[ChanceNaRodada], responses={404: {"model": Erro}})
