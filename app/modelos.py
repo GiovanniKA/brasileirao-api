@@ -1,8 +1,16 @@
 """Formato das respostas da API."""
 
-from typing import Literal
+from typing import Generic, Literal, TypeVar
 
 from pydantic import BaseModel, Field, model_validator
+
+
+T = TypeVar("T")
+
+
+class Pagina(BaseModel, Generic[T]):
+    total: int = Field(description="Quantos itens o filtro achou, antes de paginar")
+    itens: list[T]
 
 
 class LinhaTabela(BaseModel):
@@ -13,18 +21,22 @@ class LinhaTabela(BaseModel):
     empates: int
     derrotas: int
     saldoGols: int
+    ajustePontos: int = Field(0, description="Pontos dados ou tirados pelo STJD, já somados em `pontos`")
     jogos: int = Field(description="vitórias + empates + derrotas")
+    libertadores: bool | None = Field(None, description="Classificado à Libertadores seguinte, por esta posição ou por uma copa")
+    sulAmericana: bool | None = Field(None, description="Nulo quando a fonte não informa")
+    rebaixado: bool | None = None
 
 
 class SerieChance(BaseModel):
     clube: str
-    tipo: Literal["titulo", "rebaixamento"]
+    tipo: Literal["titulo", "g4", "g6", "rebaixamento"]
     porRodada: list[float] = Field(description="Chance em %, uma por rodada; o índice 0 é antes da 1ª rodada.")
 
 
 class ChanceNaRodada(BaseModel):
     clube: str
-    tipo: Literal["titulo", "rebaixamento"]
+    tipo: Literal["titulo", "g4", "g6", "rebaixamento"]
     rodada: int
     chance: float
 
@@ -72,6 +84,13 @@ class EstatClube(BaseModel):
     escanteios: int | None = None
 
 
+class Clima(BaseModel):
+    temperatura: float | None = Field(None, description="°C na hora do início")
+    chuva: float | None = Field(None, description="mm na hora do início")
+    umidade: float | None = Field(None, description="%")
+    vento: float | None = Field(None, description="km/h")
+
+
 class Jogo(BaseModel):
     id: int
     rodada: int
@@ -81,7 +100,9 @@ class Jogo(BaseModel):
     visitante: str
     golsMandante: int
     golsVisitante: int
-    arena: str | None = None
+    arena: str | None = Field(None, description="Nome como a fonte do jogo escreve")
+    estadio: str | None = Field(None, description="`id` em /estadios, que junta apelidos do mesmo estádio")
+    clima: Clima | None = Field(None, description="Reanálise Open-Meteo para o local e a hora do início")
     arbitro: str | None = None
     placarIntervaloMandante: int | None = None
     placarIntervaloVisitante: int | None = None
@@ -158,11 +179,6 @@ class Arbitro(BaseModel):
     vitoriasVisitante: int
 
 
-class PaginaArbitros(BaseModel):
-    total: int
-    itens: list[Arbitro]
-
-
 class Jogador(BaseModel):
     id: int = Field(description="Código do Transfermarkt")
     atleta: str
@@ -177,36 +193,6 @@ class Jogador(BaseModel):
     valores: list[tuple[str, int]] = Field(description="Histórico: [data, euros]")
 
 
-class PaginaElencos(BaseModel):
-    total: int
-    itens: list[Jogador]
-
-
-class PaginaEscalacoes(BaseModel):
-    total: int
-    itens: list[Escalacao]
-
-
-class PaginaScoutsTemporada(BaseModel):
-    total: int
-    itens: list[ScoutTemporada]
-
-
-class PaginaJogos(BaseModel):
-    total: int
-    itens: list[Jogo]
-
-
-class PaginaGols(BaseModel):
-    total: int
-    itens: list[Gol]
-
-
-class PaginaCartoes(BaseModel):
-    total: int
-    itens: list[Cartao]
-
-
 class JogoCompleto(Jogo):
     gols: list[Gol]
     cartoes: list[Cartao]
@@ -218,11 +204,19 @@ class Artilheiro(BaseModel):
     atleta: str
     clube: str
     gols: int
-    penaltis: int
+    penaltis: int | None = Field(None, description="Nulo antes de 2014, quando a fonte não separa")
 
 
-class ClubeResumo(BaseModel):
+class ClubeInfo(BaseModel):
     clube: str
+    nomeCompleto: str | None = None
+    cidade: str | None = None
+    uf: str | None = None
+    fundacao: str | None = Field(None, description="AAAA-MM-DD ou AAAA")
+    wikidata: str | None = None
+
+
+class ClubeResumo(ClubeInfo):
     temporadas: int
     titulos: int
 
@@ -239,6 +233,81 @@ class ClubeHistorico(ClubeResumo):
     historico: list[ClubeTemporada]
 
 
+class Estadio(BaseModel):
+    id: str = Field(description="Código do Wikidata")
+    nome: str
+    nomes: list[str] = Field(description="Grafias usadas em `arena`")
+    cidade: str | None = None
+    uf: str | None = None
+    latitude: float | None = None
+    longitude: float | None = None
+    capacidade: int | None = None
+    inauguracao: str | None = None
+
+
+class Confronto(BaseModel):
+    clube: str
+    adversario: str
+    jogos: int
+    vitorias: int
+    empates: int
+    derrotas: int
+    golsPro: int
+    golsContra: int
+    partidas: list["JogoNaTemporada"]
+
+
+class JogoNaTemporada(Jogo):
+    temporada: int
+
+
+class PublicoClube(BaseModel):
+    clube: str
+    media: int = Field(description="Como mandante")
+
+
+class Publico(BaseModel):
+    temporada: int
+    total: int | None
+    jogos: int | None = Field(description="Jogos com público informado e maior que zero")
+    media: int | None
+    fonte: str
+    clubes: list[PublicoClube]
+
+
+class TrocaTecnico(BaseModel):
+    clube: str
+    saiu: str | None = None
+    entrou: str | None = None
+    data: str | None = Field(None, description="Da saída")
+    motivo: str | None = Field(None, description="demitido, pediu para sair, fim da interinidade ou contratado por outro clube")
+
+
+class ArtilheiroWikipedia(BaseModel):
+    atleta: str
+    clube: str
+    gols: int
+
+
+class Vaga(BaseModel):
+    clube: str
+    libertadores: bool | None = None
+    sulAmericana: bool | None = None
+    rebaixado: bool | None = None
+
+
+class ComplementoTemporada(BaseModel):
+    """dados/wikipedia.json, sob CC BY-SA 4.0."""
+    temporada: int
+    fontes: list[str]
+    artilheiros: list[ArtilheiroWikipedia]
+    publicoTotal: int | None = None
+    publicoJogos: int | None = None
+    publicoPorClube: list[PublicoClube]
+    trocas: list[TrocaTecnico]
+    vagas: list[Vaga]
+
+
 # Arquivo de dados (docs/contrato-dados.md): a leitura recusa o que não cumprir o contrato.
 class _Linha(BaseModel):
     posicao: int
@@ -248,10 +317,11 @@ class _Linha(BaseModel):
     empates: int
     derrotas: int
     saldoGols: int
+    ajustePontos: int = 0
 
     @model_validator(mode="after")
     def _pontos(self):
-        assert self.pontos == 3 * self.vitorias + self.empates, f"{self.clube}: pontos != 3*vitorias + empates"
+        assert self.pontos == 3 * self.vitorias + self.empates + self.ajustePontos, f"{self.clube}: pontos != 3*vitorias + empates + ajustePontos"
         return self
 
 
@@ -316,31 +386,137 @@ class JogadorJogo(BaseModel):
     saves: float | None = None
 
 
-class ScoutCartola(BaseModel):
-    atleta: str | None = None
-    clube: str
-    desarmes: float | None = None
-    faltasSofridas: float | None = None
-    faltasCometidas: float | None = None
-    defesasDificeis: float | None = None
-    finalizacoesFora: float | None = None
+class EstatFotmob(BaseModel):
+    posse: float | None = Field(None, description="%")
+    xg: float | None = None
+    xgBolaRolando: float | None = None
+    xgBolaParada: float | None = None
+    xgSemPenalti: float | None = None
+    xgNoAlvo: float | None = None
+    chutes: float | None = None
+    chutesNoAlvo: float | None = None
+    chutesParaFora: float | None = None
+    chutesBloqueados: float | None = None
+    chutesNaArea: float | None = None
+    chutesForaArea: float | None = None
     trave: float | None = None
-    defesas: float | None = None
-    passesErrados: float | None = None
+    grandesChances: float | None = None
+    grandesChancesPerdidas: float | None = None
+    toquesAreaRival: float | None = None
+    passes: float | None = None
+    passesCertos: float | None = None
+    bolasLongasCertas: float | None = None
+    cruzamentosCertos: float | None = None
+    escanteios: float | None = None
+    faltas: float | None = None
     impedimentos: float | None = None
+    desarmes: float | None = None
+    interceptacoes: float | None = None
+    cortes: float | None = None
+    defesas: float | None = None
+    duelosGanhos: float | None = None
+    duelosAereosGanhos: float | None = None
+    dribles: float | None = None
+    cartoesAmarelos: float | None = None
+    cartoesVermelhos: float | None = None
+
+
+class JogoFotmob(BaseModel):
+    jogo: int = Field(description="Identificação do jogo no FotMob")
+    jogoApi: int | None = Field(None, description="`id` do jogo nos outros endpoints; nulo se não casou")
+    rodada: int
+    data: str = Field(description="AAAA-MM-DD, em UTC")
+    mandante: str
+    visitante: str
+    golsMandante: int | None = None
+    golsVisitante: int | None = None
+    arbitro: str | None = None
+    estadio: str | None = None
+    cidade: str | None = None
+    publico: int | None = None
+    tecnicoMandante: str | None = None
+    tecnicoVisitante: str | None = None
+    formacaoMandante: str | None = None
+    formacaoVisitante: str | None = None
+    estatMandante: EstatFotmob | None = None
+    estatVisitante: EstatFotmob | None = None
+
+
+class Chute(BaseModel):
+    jogo: int
+    clube: str | None = None
+    jogadorFm: int | None = None
+    nome: str | None = None
+    minuto: int | None = None
+    x: float = Field(description="Metros num campo de 105 x 68, atacando para x = 105")
+    y: float
+    xg: float | None = None
+    xgNoAlvo: float | None = None
+    resultado: str | None = Field(None, description="Goal, AttemptSaved, Miss ou Post")
+    situacao: str | None = None
+    parte: str | None = None
+    gol: bool | None = None
+    contra: bool | None = Field(None, description="Gol contra: `clube` é o de quem chutou; o gol vale para o adversário")
+
+
+class PosicaoTitular(BaseModel):
+    jogo: int
+    clube: str
+    jogadorFm: int | None = None
+    nome: str | None = None
+    formacao: str | None = None
+    posicaoId: int | None = None
+    x: float | None = Field(None, description="Profundidade: 0 no próprio gol, 1 no do rival")
+    y: float | None = Field(None, description="Largura, de 0 a 1")
+
+
+class EventoFotmob(BaseModel):
+    jogo: int
+    clube: str | None = None
+    minuto: int | None = None
+    acrescimo: int | None = None
+    tipo: str = Field(description="Goal, Card, Substitution ou VAR")
+    jogadorFm: int | None = Field(None, description="Na substituição, quem entrou")
+    nome: str | None = None
+    saiuFm: int | None = None
+    cartao: str | None = None
+    motivo: str | None = None
+    var: str | None = None
+    golContra: bool | None = None
+    lesao: bool | None = None
+
+
+class StatusCartola(BaseModel):
+    rodada: int = Field(description="A situação vale antes desta rodada")
+    atletaId: int
+    apelido: str | None = None
+    clube: str | None = None
+    posicaoId: int | None = None
+    status: str | None = None
+    preco: float | None = None
+    media: float | None = None
+    jogos: int | None = None
+
+
+class Lesionado(BaseModel):
+    dataColeta: str
+    tmId: int
+    jogadorId: int | None = None
+    nome: str
+    posicao: str | None = None
+    clube: str | None = None
+    lesao: str | None = None
+    ate: str | None = None
+    valorEur: float | None = None
 
 
 class ArquivoPrivado(BaseModel):
     temporada: int
     jogadoresJogo: list[JogadorJogo]
-    cartola: list[ScoutCartola]
-
-
-class PaginaJogadoresJogo(BaseModel):
-    total: int
-    itens: list[JogadorJogo]
-
-
-class PaginaScouts(BaseModel):
-    total: int
-    itens: list[ScoutCartola]
+    cartola: list[ScoutTemporada]
+    jogosFotmob: list[JogoFotmob] = []
+    chutes: list[Chute] = []
+    posicoesTitulares: list[PosicaoTitular] = []
+    eventos: list[EventoFotmob] = []
+    statusCartola: list[StatusCartola] = []
+    lesionados: list[Lesionado] = []

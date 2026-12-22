@@ -13,7 +13,7 @@ log = logging.getLogger("api")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
 
 LIMITE = int(os.environ.get("BRASILEIRAO_LIMITE_POR_MINUTO", "120"))  # 0 desliga
-_janelas: dict[str, tuple[int, int]] = {}  # ip -> (minuto, pedidos); ponytail: um processo só, Redis se houver réplicas
+_janelas: dict[str, tuple[int, int]] = {}  # ip -> (minuto, pedidos); shortcut: um processo só, Redis se houver réplicas
 
 
 def _estourou(ip: str) -> bool:
@@ -36,13 +36,15 @@ async def protecao(request: Request, call_next):
         resposta = await call_next(request)
         if request.method == "GET" and resposta.status_code == 200 and request.url.path != "/saude":
             corpo = b"".join([c async for c in resposta.body_iterator])
-            etag = '"' + hashlib.sha256(corpo).hexdigest()[:20] + '"'
+            etag = 'W/"' + hashlib.sha256(corpo).hexdigest()[:20] + '"'  # fraco: vale para o corpo comprimido e o normal
             cabecalhos = {k: v for k, v in resposta.headers.items() if k.lower() != "content-length"}
             cabecalhos.update({"ETag": etag, "Cache-Control": "private, no-store" if "/privado/" in request.url.path else "public, max-age=3600"})
-            if request.headers.get("if-none-match") == etag:
+            if etag[2:] in {t.strip().removeprefix("W/") for t in request.headers.get("if-none-match", "").split(",")}:
                 resposta = Response(status_code=304, headers={"ETag": etag, "Cache-Control": cabecalhos["Cache-Control"]})
             else:
                 resposta = Response(corpo, 200, cabecalhos, resposta.media_type)
+    if "/privado/" not in request.url.path:  # dado público pode ser lido por qualquer página; o privado, nunca
+        resposta.headers["Access-Control-Allow-Origin"] = "*"
     resposta.headers["X-Request-Id"] = id_
     resposta.headers["X-Content-Type-Options"] = "nosniff"
     resposta.headers["Referrer-Policy"] = "no-referrer"
