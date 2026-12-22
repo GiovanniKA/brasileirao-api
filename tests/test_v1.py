@@ -143,3 +143,19 @@ class Privado(unittest.TestCase):
                 self.assertEqual(cliente.get("/v1/privado/temporadas/2025/scouts").status_code, 404)
             finally:
                 dados.PRIVADA = antigo
+
+
+class Complementos(unittest.TestCase):
+    def test_escalacao_do_jogo_e_filtros(self):
+        j = cliente.get("/v1/temporadas/2025/jogos?rodada=1").json()["itens"][0]
+        d = cliente.get(f"/v1/temporadas/2025/jogos/{j['id']}").json()
+        self.assertTrue(len(d["escalacoes"]) >= 22)
+        self.assertIn(sum(e["titular"] for e in d["escalacoes"]), range(20, 25))  # a fonte tem raros times com 10 ou 12 titulares
+        pagina = cliente.get(f"/v1/temporadas/2025/escalacoes?jogo={j['id']}&clube={j['mandante']}").json()
+        self.assertTrue(pagina["total"] >= 11 and all(e["clube"] == j["mandante"] for e in pagina["itens"]))
+        self.assertEqual(cliente.get("/v1/temporadas/2020/escalacoes").json()["total"], 0)
+
+    def test_cartola_publico_ate_2025(self):
+        self.assertTrue(cliente.get("/v1/temporadas/2018/cartola?clube=flamengo").json()["total"] > 10)
+        self.assertEqual(cliente.get("/v1/temporadas/2026/cartola").json()["total"], 0)  # 2026 vem da API da Globo: fica só no privado
+        self.assertEqual(cliente.get("/v1/temporadas/2021/cartola").json()["total"], 0)
