@@ -38,7 +38,7 @@ async def protecao(request: Request, call_next):
             corpo = b"".join([c async for c in resposta.body_iterator])
             etag = '"' + hashlib.sha256(corpo).hexdigest()[:20] + '"'
             cabecalhos = {k: v for k, v in resposta.headers.items() if k.lower() != "content-length"}
-            cabecalhos.update({"ETag": etag, "Cache-Control": "public, max-age=3600"})
+            cabecalhos.update({"ETag": etag, "Cache-Control": "private, no-store" if "/privado/" in request.url.path else "public, max-age=3600"})
             if request.headers.get("if-none-match") == etag:
                 resposta = Response(status_code=304, headers={"ETag": etag, "Cache-Control": cabecalhos["Cache-Control"]})
             else:

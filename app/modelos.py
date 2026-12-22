@@ -200,3 +200,60 @@ class ArquivoTemporada(BaseModel):
         assert len(ids) == len(self.jogos), "ids de jogos repetidos"
         assert all(e.jogo in ids for e in self.gols + self.cartoes), "gol ou cartão de um jogo que não existe"
         return self
+
+
+# Pasta privada (veja scripts/exportar_privado.py): nunca versionada.
+class JogadorJogo(BaseModel):
+    jogo: int = Field(description="Identificação do jogo no FotMob, não a dos outros endpoints")
+    rodada: int
+    data: str
+    nome: str
+    time: str
+    fotmob_rating: float | None = None
+    minutes_played: float | None = None
+    goals: float | None = None
+    assists: float | None = None
+    expected_goals__xg: float | None = None
+    expected_assists__xa: float | None = None
+    total_shots: float | None = None
+    shots_on_target: float | None = None
+    accurate_passes: float | None = None
+    chances_created: float | None = None
+    touches: float | None = None
+    successful_dribbles: float | None = None
+    tackles: float | None = None
+    interceptions: float | None = None
+    clearances: float | None = None
+    duels_won: float | None = None
+    duels_lost: float | None = None
+    saves: float | None = None
+
+
+class ScoutCartola(BaseModel):
+    atleta: str | None = None
+    clube: str
+    desarmes: float | None = None
+    faltasSofridas: float | None = None
+    faltasCometidas: float | None = None
+    defesasDificeis: float | None = None
+    finalizacoesFora: float | None = None
+    trave: float | None = None
+    defesas: float | None = None
+    passesErrados: float | None = None
+    impedimentos: float | None = None
+
+
+class ArquivoPrivado(BaseModel):
+    temporada: int
+    jogadoresJogo: list[JogadorJogo]
+    cartola: list[ScoutCartola]
+
+
+class PaginaJogadoresJogo(BaseModel):
+    total: int
+    itens: list[JogadorJogo]
+
+
+class PaginaScouts(BaseModel):
+    total: int
+    itens: list[ScoutCartola]
