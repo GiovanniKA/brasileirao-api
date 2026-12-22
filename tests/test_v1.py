@@ -125,3 +125,21 @@ class Contrato(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Privado(unittest.TestCase):
+    def test_sem_pasta_privada_da_404_e_com_pasta_serve_sem_cache_publico(self):
+        self.assertEqual(cliente.get("/v1/privado/temporadas/2026/jogadores").status_code, 404)
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "privado_2026.json").write_text(json.dumps({
+                "temporada": 2026,
+                "jogadoresJogo": [{"jogo": 1, "rodada": 1, "data": "2026-01-28", "nome": "Fulano", "time": "Vasco da Gama", "goals": 1.0}],
+                "cartola": [{"atleta": "Fulano", "clube": "Vasco", "desarmes": 3.0}]}))
+            antigo, dados.PRIVADA = dados.PRIVADA, tmp
+            try:
+                r = cliente.get("/v1/privado/temporadas/2026/jogadores?clube=vasco&atleta=ful")
+                self.assertEqual((r.json()["total"], r.headers["cache-control"]), (1, "private, no-store"))
+                self.assertEqual(cliente.get("/v1/privado/temporadas/2026/scouts?clube=flamengo").json()["total"], 0)
+                self.assertEqual(cliente.get("/v1/privado/temporadas/2025/scouts").status_code, 404)
+            finally:
+                dados.PRIVADA = antigo

@@ -35,6 +35,10 @@ pip install -r requirements-dev.txt && coverage run -m unittest discover -s test
 
 A pasta de dados troca com `BRASILEIRAO_DADOS`. A cada envio, o GitHub roda os testes, constrói a imagem, consulta `/saude` no contêiner e roda a [vistoria-publica](https://github.com/GiovanniKA/vistoria-publica).
 
+## Dados privados
+
+FotMob, Cartola FC e Transfermarkt autorizaram a coleta só para uso pessoal, sem redistribuir. Por isso a estatística por jogador deles não está no repositório nem na imagem. Quem coletou gera uma pasta fora do Git com `scripts/exportar_privado.py` e aponta `BRASILEIRAO_DADOS_PRIVADOS` para ela. Só então existem `GET /v1/privado/temporadas/{ano}/jogadores` (FotMob, por jogo) e `/scouts` (Cartola, por temporada); sem a pasta, respondem 404. A coleta tem limite de 400 jogos por dia e para ao primeiro 403.
+
 ## Dados
 
 O formato dos arquivos está em [docs/contrato-dados.md](docs/contrato-dados.md). Tabela final e jogos vão de 2003 a 2026 (gols e cartões desde 2014, estatísticas por clube desde 2015, público e renda desde 2018), e chances e avaliação do modelo existem só em 2026. A API recusa subir se um arquivo fugir do contrato.

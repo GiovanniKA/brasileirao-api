@@ -10,7 +10,7 @@ from pydantic import ValidationError
 
 from . import dados
 from .modelos import (Artilheiro, Avaliacao, ChanceNaRodada, ClubeHistorico, ClubeResumo, ClubeTemporada, Erro, JogoCompleto,
-                      LinhaRodada, LinhaTabela, PaginaCartoes, PaginaGols, PaginaJogos, SerieChance, TemporadaResumo)
+                      LinhaRodada, LinhaTabela, PaginaCartoes, PaginaGols, PaginaJogadoresJogo, PaginaJogos, PaginaScouts, SerieChance, TemporadaResumo)
 from .protecao import protecao
 
 VERSAO = "1.0.0"
@@ -208,10 +208,40 @@ def clube(nome: str):
     return ClubeHistorico(**_resumo(oficial).model_dump(), historico=historico)
 
 
+def _privado(ano: int) -> dict:
+    p = dados.privado(ano)
+    if p is None:
+        raise HTTPException(404, f"Sem dados privados da temporada {ano}. Eles só existem na máquina de quem coletou.")
+    return p
+
+
+def _pagina(lista: list, clube: str | None, campo_clube: str, atleta: str | None, campo_atleta: str, limite: int, inicio: int) -> dict:
+    lista = [e for e in lista if (not clube or clube.lower() in e[campo_clube].lower()) and (not atleta or atleta.lower() in (e[campo_atleta] or "").lower())]
+    return {"total": len(lista), "itens": lista[inicio:inicio + limite]}
+
+
+privado = APIRouter(prefix="/privado/temporadas/{ano}", tags=["privado"])
+
+
+@privado.get("/jogadores", response_model=PaginaJogadoresJogo, responses={404: {"model": Erro}})
+def jogadores_fotmob(ano: int, clube: str | None = Query(None, description="Parte do nome, como o FotMob escreve"), atleta: str | None = None,
+                     limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
+    """Estatística por jogador e jogo (FotMob). Só com BRASILEIRAO_DADOS_PRIVADOS."""
+    return _pagina(_privado(ano)["jogadoresJogo"], clube, "time", atleta, "nome", limite, inicio)
+
+
+@privado.get("/scouts", response_model=PaginaScouts, responses={404: {"model": Erro}})
+def scouts_cartola(ano: int, clube: str | None = None, atleta: str | None = None,
+                   limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
+    """Scouts da temporada por jogador (Cartola FC). Só com BRASILEIRAO_DADOS_PRIVADOS."""
+    return _pagina(_privado(ano)["cartola"], clube, "clube", atleta, "atleta", limite, inicio)
+
+
 @app.get("/saude")
 def saude() -> dict:
     return {"estado": "ok", "versao": VERSAO, "temporadas": dados.temporadas()}
 
 
 app.include_router(api, prefix="/v1")
+app.include_router(privado, prefix="/v1")
 app.include_router(api, deprecated=True)  # ponytail: rotas antigas até alguém precisar remover
