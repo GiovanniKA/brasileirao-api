@@ -25,6 +25,7 @@ A API só lê arquivos `dados/temporada_AAAA.json`. Quem gera esses arquivos (ho
   "cartoes": [{"jogo": 9001, "clube": "Santos", "atleta": "Beltrano", "minuto": "30", "cartao": "Amarelo"}],
   "escalacoes": [{"jogo": 9001, "clube": "Flamengo", "atleta": "Fulano", "numero": "9", "posicao": "F", "titular": true}],
   "cartola": [{"atleta": "Fulano", "clube": "Flamengo", "desarmes": 30.0, "faltasSofridas": 25.0}],
+  "arbitragem": [{"jogo": 9001, "funcao": "arbitro", "nome": "Fulano"}],
   "avaliacaoModelo": [
     {"versao": "Modelo", "recorte": "jogos com odds", "jogos": 341, "perdaLog": 0.996, "brier": 0.595, "acertoFavorito": 0.516}
   ]
@@ -36,10 +37,13 @@ Regras:
 - `porRodada` tem `rodadas + 1` valores, em %, e o índice 0 vale antes da 1ª rodada.
 - `pontos` é igual a `3 * vitorias + empates`.
 - `jogos` tem `id` único; só `id`, `rodada`, `data`, clubes e placar são obrigatórios. Elo, estatísticas, público e o resto são nulos quando a fonte não informa. `gols` e `cartoes` apontam para um `id` existente (o atleta pode faltar).
-- `escalacoes` (2024 em diante, a fonte tem 2026 só até a metade do campeonato e raros times com 10 ou 12 titulares) e `cartola` (2014 a 2025, sem 2021) são opcionais e valem `[]` quando não há dado.
+- `escalacoes` (2024 em diante, a fonte tem 2026 só até a metade do campeonato e raros times com 10 ou 12 titulares) e `cartola` (2014 a 2026, sem 2021) são opcionais e valem `[]` quando não há dado.
+- `arbitragem` existe de 2018 em diante. Dois arquivos ficam fora das temporadas: `dados/arbitros.json` (lista de árbitros) e `dados/elencos.json` (jogadores com valor de mercado), gerados por `scripts/exportar_jogos.py` e `scripts/exportar_elencos.py`.
 - A API valida tudo isso ao subir: arquivo fora do contrato impede o serviço de iniciar.
 - `versao` é `Modelo`, `Mercado`, `Combinado` ou `Ingênuo`.
 
 ## O que entra
 
-Resultados e dados abertos: classificação, jogos, gols, cartões, estatísticas por clube, público e renda (Brasileirao_Dataset, CC BY 4.0), mais rating do modelo, probabilidades e medidas de acerto. Nada de escalação, árbitro, odds ou dados de FotMob, Cartola FC e Transfermarkt, cujas autorizações proíbem redistribuir. O arquivo de 2026 é o único com chances e avaliação. As temporadas de 2003 a 2025 têm tabela final e jogos, e nelas `chances.series` e `avaliacaoModelo` ficam vazios. `scripts/gerar_temporadas.py classificacao_hist.csv` gera a tabela final e `scripts/exportar_jogos.py PASTA_DOS_CSV brasileirao.db` acrescenta jogos, gols e cartões, e `scripts/exportar_complementos.py` acrescenta escalações e scouts do Cartola. Em 2003 um placar difere entre fontes e em 2005 houve jogos anulados e refeitos: a classificação calculada dos jogos não fecha com a tabela final desses dois anos.
+Resultados e dados de fontes abertas, com crédito em [creditos.md](creditos.md): classificação, jogos, gols, cartões, estatísticas por clube, público, renda, arbitragem, escalações, scouts do Cartola e valores de mercado, mais rating do modelo, probabilidades e medidas de acerto. Dados do FotMob ficam só na camada privada. O arquivo de 2026 é o único com chances e avaliação; as temporadas de 2003 a 2025 as têm vazias.
+
+Como os arquivos nascem: `scripts/gerar_temporadas.py classificacao_hist.csv` gera a tabela final; `scripts/exportar_jogos.py PASTA_DOS_CSV brasileirao.db` acrescenta jogos, gols, cartões, arbitragem e `arbitros.json`; `scripts/exportar_complementos.py` acrescenta escalações e scouts do Cartola; `scripts/exportar_elencos.py` gera `elencos.json`.
