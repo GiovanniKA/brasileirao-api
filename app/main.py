@@ -1,19 +1,25 @@
 """API de leitura com os resultados derivados do projeto Estatística do Brasileirão."""
 
+import unicodedata
 from contextlib import asynccontextmanager
+from difflib import get_close_matches
 from typing import Literal
 
 from fastapi import APIRouter, FastAPI, HTTPException, Query, Request
 from fastapi.exceptions import RequestValidationError
+from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import JSONResponse
 from pydantic import ValidationError
+from starlette.exceptions import HTTPException as ErroHTTP
 
 from . import dados
-from .modelos import (Artilheiro, Jogador, PaginaArbitros, PaginaElencos, Avaliacao, ChanceNaRodada, ClubeHistorico, ClubeResumo, ClubeTemporada, Erro, JogoCompleto,
-                      LinhaRodada, LinhaTabela, PaginaCartoes, PaginaEscalacoes, PaginaScoutsTemporada, PaginaGols, PaginaJogadoresJogo, PaginaJogos, PaginaScouts, SerieChance, TemporadaResumo)
+from . import modelos as m
+from .modelos import (Arbitro, Artilheiro, Avaliacao, Cartao, ChanceNaRodada, ClubeHistorico, ClubeResumo, ClubeTemporada, Confronto, Erro, Escalacao, Estadio,
+                      Gol, JogadorJogo, Jogador, Jogo, JogoCompleto, LinhaRodada, LinhaTabela, Pagina, Publico, ScoutTemporada, SerieChance, TemporadaResumo,
+                      TrocaTecnico)
 from .protecao import protecao
 
-VERSAO = "1.0.0"
+VERSAO = "1.1.0"
 
 
 @asynccontextmanager
@@ -30,16 +36,27 @@ app = FastAPI(
     lifespan=ciclo,
 )
 app.middleware("http")(protecao)
+app.add_middleware(GZipMiddleware, minimum_size=1000)
 
 
-@app.exception_handler(HTTPException)
-async def erro_http(_, e: HTTPException):
-    return JSONResponse({"detalhe": e.detail}, e.status_code)
+PADRAO = {404: "Rota não encontrada. Veja /docs.", 405: "Método não permitido: a API é só de leitura (GET)."}
+MOTIVOS = {"int_parsing": "deve ser um número inteiro", "bool_parsing": "deve ser true ou false", "greater_than_equal": "deve ser no mínimo {ge}",
+           "less_than_equal": "deve ser no máximo {le}", "literal_error": "valores aceitos: {expected}", "missing": "é obrigatório"}
+
+
+@app.exception_handler(ErroHTTP)  # a do Starlette cobre também rota inexistente e método errado
+async def erro_http(_, e: ErroHTTP):
+    return JSONResponse({"detalhe": PADRAO.get(e.status_code, e.detail) if type(e) is ErroHTTP else e.detail}, e.status_code, e.headers)
+
+
+def _motivo(x: dict) -> str:
+    texto = MOTIVOS.get(x["type"], "valor inválido").format(**x.get("ctx", {})).replace(" or ", " ou ")
+    return f"{'.'.join(map(str, x['loc'][1:]))}: {texto}"
 
 
 @app.exception_handler(RequestValidationError)
 async def erro_parametro(_, e: RequestValidationError):
-    return JSONResponse({"detalhe": "; ".join(f"{'.'.join(map(str, x['loc'][1:]))}: {x['msg']}" for x in e.errors())}, 422)
+    return JSONResponse({"detalhe": "; ".join(map(_motivo, e.errors()))}, 422)
 
 
 @app.exception_handler(ValidationError)
@@ -54,21 +71,37 @@ def _temporada(ano: int) -> dict:
     return t
 
 
-def _clube(nome: str) -> str | None:
-    """Nome oficial do clube, sem diferenciar maiúsculas."""
-    return next((c for c in _nomes() if c.lower() == nome.lower()), None)
+def _chave(texto: str) -> str:
+    """Compara nomes sem diferenciar acento nem maiúscula: "gremio" acha "Grêmio"."""
+    return "".join(c for c in unicodedata.normalize("NFKD", texto) if not unicodedata.combining(c)).casefold().strip()
 
 
 def _nomes() -> list[str]:
-    return sorted({l["clube"] for a in dados.temporadas() for l in dados.temporada(a)["tabelaFinal"]})
+    return sorted({l["clube"] for a in dados.temporadas() for l in dados.temporada(a)["tabelaFinal"]}, key=_chave)
+
+
+def _clube(nome: str) -> str:
+    """Nome oficial do clube; 404 com sugestões se não existir, em vez de uma lista vazia que parece resposta."""
+    chave = _chave(nome)
+    nomes = _nomes()
+    oficial = next((c for c in nomes if _chave(c) == chave), None)
+    if oficial is None:
+        parecidos = [c for c in nomes if chave and chave in _chave(c)] or get_close_matches(nome, nomes, 3)
+        raise HTTPException(404, f"Clube {nome} não encontrado." + (f" Você quis dizer: {', '.join(parecidos)}?" if parecidos else " Veja a lista em /v1/clubes."))
+    return oficial
+
+
+def _pagina(lista: list, clube: str | None, atleta: str | None, limite: int, inicio: int) -> dict:
+    if clube:
+        oficial = _clube(clube)
+        lista = [e for e in lista if e["clube"] == oficial]
+    if atleta:
+        chave = _chave(atleta)
+        lista = [e for e in lista if chave in _chave(e["atleta"] or "")]
+    return _fatia(lista, limite, inicio)
 
 
 def _fatia(lista: list, limite: int, inicio: int) -> dict:
-    return {"total": len(lista), "itens": lista[inicio:inicio + limite]}
-
-
-def _pagina(lista: list, clube: str | None, campo_clube: str, atleta: str | None, campo_atleta: str, limite: int, inicio: int) -> dict:
-    lista = [e for e in lista if (not clube or clube.lower() in e[campo_clube].lower()) and (not atleta or atleta.lower() in (e[campo_atleta] or "").lower())]
     return {"total": len(lista), "itens": lista[inicio:inicio + limite]}
 
 
@@ -89,16 +122,18 @@ def tabela(ano: int, primeiros: int | None = Query(None, ge=1, le=40, descriptio
     linhas = _temporada(ano)["tabelaFinal"]
     if primeiros:
         linhas = linhas[:primeiros]
-    return [LinhaTabela(**l, jogos=l["vitorias"] + l["empates"] + l["derrotas"]) for l in linhas]
+    vagas = {v["clube"]: v for v in (dados.complemento(ano) or {}).get("vagas", [])}
+    return [{**l, **vagas.get(l["clube"], {}), "jogos": l["vitorias"] + l["empates"] + l["derrotas"]} for l in linhas]
 
 
-def classificar(jogos: list[dict], ate: int) -> list[dict]:
-    """Tabela com os jogos da rodada 1 até `ate`. Desempate: pontos, vitórias, saldo, gols pró (sem confronto direto)."""
+def classificar(jogos: list[dict], ate: int, mando: str | None = None) -> list[dict]:
+    """Tabela com os jogos da rodada 1 até `ate`. Desempate: pontos, vitórias, saldo, gols pró (sem confronto direto nem cartões)."""
     t: dict[str, dict] = {}
     for j in jogos:
         if j["rodada"] > ate:
             continue
-        for clube, pro, contra in ((j["mandante"], j["golsMandante"], j["golsVisitante"]), (j["visitante"], j["golsVisitante"], j["golsMandante"])):
+        lados = ((j["mandante"], j["golsMandante"], j["golsVisitante"]), (j["visitante"], j["golsVisitante"], j["golsMandante"]))
+        for clube, pro, contra in lados[:1] if mando == "casa" else lados[1:] if mando == "fora" else lados:
             l = t.setdefault(clube, dict(clube=clube, jogos=0, pontos=0, vitorias=0, empates=0, derrotas=0, golsPro=0, golsContra=0))
             l["jogos"] += 1
             l["golsPro"] += pro
@@ -113,22 +148,24 @@ def classificar(jogos: list[dict], ate: int) -> list[dict]:
 
 
 @api.get("/temporadas/{ano}/rodadas/{rodada}", response_model=list[LinhaRodada], responses={404: {"model": Erro}})
-def tabela_na_rodada(ano: int, rodada: int):
+def tabela_na_rodada(ano: int, rodada: int, mando: Literal["casa", "fora"] | None = Query(None, description="Só jogos em casa ou só fora")):
+    """Só o que aconteceu em campo: pontos dados ou tirados pelo STJD aparecem apenas na tabela final."""
     t = _temporada(ano)
     if not 1 <= rodada <= t["rodadas"]:
         raise HTTPException(404, f"A temporada {ano} tem rodadas de 1 a {t['rodadas']}.")
-    return classificar(t["jogos"], rodada)
+    return classificar(t["jogos"], rodada, mando)
 
 
-@api.get("/temporadas/{ano}/jogos", response_model=PaginaJogos, responses={404: {"model": Erro}})
+@api.get("/temporadas/{ano}/jogos", response_model=Pagina[Jogo], responses={404: {"model": Erro}})
 def jogos(ano: int,
-          clube: str | None = Query(None, description="Mandante ou visitante, sem diferenciar maiúsculas"),
+          clube: str | None = Query(None, description="Mandante ou visitante, sem diferenciar acentos nem maiúsculas"),
           rodada: int | None = Query(None, ge=1, le=46),
           limite: int = Query(100, ge=1, le=500),
           inicio: int = Query(0, ge=0)):
+    oficial = _clube(clube) if clube else None
     lista = [j for j in _temporada(ano)["jogos"]
-             if (rodada is None or j["rodada"] == rodada) and (not clube or clube.lower() in (j["mandante"].lower(), j["visitante"].lower()))]
-    return PaginaJogos(total=len(lista), itens=lista[inicio:inicio + limite])
+             if (rodada is None or j["rodada"] == rodada) and (oficial is None or oficial in (j["mandante"], j["visitante"]))]
+    return _fatia(lista, limite, inicio)
 
 
 @api.get("/temporadas/{ano}/jogos/{id}", response_model=JogoCompleto, responses={404: {"model": Erro}})
@@ -142,42 +179,38 @@ def jogo(ano: int, id: int):
                    arbitragem=[o for o in t["arbitragem"] if o["jogo"] == id])
 
 
-def _eventos(ano: int, chave: str, clube: str | None, atleta: str | None, limite: int, inicio: int) -> dict:
-    lista = [e for e in _temporada(ano)[chave]
-             if (not clube or e["clube"].lower() == clube.lower()) and (not atleta or atleta.lower() in (e["atleta"] or "").lower())]
-    return {"total": len(lista), "itens": lista[inicio:inicio + limite]}
-
-
-@api.get("/temporadas/{ano}/gols", response_model=PaginaGols, responses={404: {"model": Erro}})
+@api.get("/temporadas/{ano}/gols", response_model=Pagina[Gol], responses={404: {"model": Erro}})
 def gols(ano: int, clube: str | None = None, atleta: str | None = Query(None, description="Parte do nome"),
          limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
-    return _eventos(ano, "gols", clube, atleta, limite, inicio)
+    return _pagina(_temporada(ano)["gols"], clube, atleta, limite, inicio)
 
 
-@api.get("/temporadas/{ano}/cartoes", response_model=PaginaCartoes, responses={404: {"model": Erro}})
+@api.get("/temporadas/{ano}/cartoes", response_model=Pagina[Cartao], responses={404: {"model": Erro}})
 def cartoes(ano: int, clube: str | None = None, atleta: str | None = Query(None, description="Parte do nome"),
             limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
-    return _eventos(ano, "cartoes", clube, atleta, limite, inicio)
+    return _pagina(_temporada(ano)["cartoes"], clube, atleta, limite, inicio)
 
 
-@api.get("/temporadas/{ano}/escalacoes", response_model=PaginaEscalacoes, responses={404: {"model": Erro}})
+@api.get("/temporadas/{ano}/escalacoes", response_model=Pagina[Escalacao], responses={404: {"model": Erro}})
 def escalacoes(ano: int, jogo: int | None = None, clube: str | None = None, atleta: str | None = Query(None, description="Parte do nome"),
                limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
     """Quem jogou e quem começou jogando. Só de 2024 em diante."""
     lista = [e for e in _temporada(ano)["escalacoes"] if jogo is None or e["jogo"] == jogo]
-    return _pagina(lista, clube, "clube", atleta, "atleta", limite, inicio)
+    return _pagina(lista, clube, atleta, limite, inicio)
 
 
-@api.get("/temporadas/{ano}/cartola", response_model=PaginaScoutsTemporada, responses={404: {"model": Erro}})
+@api.get("/temporadas/{ano}/cartola", response_model=Pagina[ScoutTemporada], responses={404: {"model": Erro}})
 def cartola(ano: int, clube: str | None = None, atleta: str | None = Query(None, description="Parte do nome"),
             limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
-    """Scouts do Cartola FC somados na temporada (repositório caRtola). De 2014 a 2025, sem 2021."""
-    return _pagina(_temporada(ano)["cartola"], clube, "clube", atleta, "atleta", limite, inicio)
+    """Scouts do Cartola FC somados na temporada (caRtola e, em 2026, API do Cartola FC). De 2014 em diante, sem 2021."""
+    return _pagina(_temporada(ano)["cartola"], clube, atleta, limite, inicio)
 
 
 @api.get("/temporadas/{ano}/artilheiros", response_model=list[Artilheiro], responses={404: {"model": Erro}})
 def artilheiros(ano: int, primeiros: int = Query(10, ge=1, le=100)):
-    """Gols contra não contam. A fonte só lista gols a partir de 2014."""
+    """Gols contra não contam. Antes de 2014 não há lista de gols: vêm só os primeiros colocados, da Wikipédia."""
+    if not _temporada(ano)["gols"]:
+        return (dados.complemento(ano) or {}).get("artilheiros", [])[:primeiros]
     total: dict[tuple, list] = {}
     for g in _temporada(ano)["gols"]:
         if g["tipo"] != "Gol Contra" and g["atleta"]:
@@ -188,15 +221,42 @@ def artilheiros(ano: int, primeiros: int = Query(10, ge=1, le=100)):
     return [Artilheiro(atleta=a, clube=c, gols=n, penaltis=p) for (a, c), (n, p) in ordem]
 
 
+@api.get("/temporadas/{ano}/publico", response_model=Publico, responses={404: {"model": Erro}})
+def publico(ano: int):
+    """De 2018 em diante, pagantes dos boletins da CBF. Antes, total da Wikipédia, com média por clube em 2005 e de 2010 a 2014."""
+    por_clube: dict[str, list[int]] = {}
+    for j in _temporada(ano)["jogos"]:
+        if j["publico"]:
+            por_clube.setdefault(j["mandante"], []).append(j["publico"])
+    if por_clube:
+        todos = [p for ps in por_clube.values() for p in ps]
+        total, jogos, fonte = sum(todos), len(todos), "boletins financeiros da CBF"
+        medias = [{"clube": c, "media": round(sum(ps) / len(ps))} for c, ps in por_clube.items()]
+    else:
+        w = dados.complemento(ano) or {}
+        total, jogos, medias, fonte = w.get("publicoTotal"), w.get("publicoJogos"), w.get("publicoPorClube", []), "Wikipédia (CC BY-SA 4.0)"
+    return {"temporada": ano, "total": total, "jogos": jogos, "media": round(total / jogos) if total and jogos else None, "fonte": fonte,
+            "clubes": sorted(medias, key=lambda c: -c["media"])}
+
+
+@api.get("/temporadas/{ano}/tecnicos", response_model=list[TrocaTecnico], responses={404: {"model": Erro}})
+def trocas_de_tecnico(ano: int, clube: str | None = None):
+    """Trocas de técnico durante a temporada, da Wikipédia. Sem 2005, 2006 e 2007."""
+    _temporada(ano)
+    oficial = _clube(clube) if clube else None
+    return [t for t in (dados.complemento(ano) or {}).get("trocas", []) if oficial is None or t["clube"] == oficial]
+
+
 @api.get("/temporadas/{ano}/chances", response_model=list[SerieChance] | list[ChanceNaRodada], responses={404: {"model": Erro}})
 def chances(ano: int,
-            clube: str | None = Query(None, description="Nome do clube, sem diferenciar maiúsculas"),
-            tipo: Literal["titulo", "rebaixamento"] | None = None,
+            clube: str | None = Query(None, description="Nome do clube, sem diferenciar acentos nem maiúsculas"),
+            tipo: Literal["titulo", "g4", "g6", "rebaixamento"] | None = None,
             rodada: int | None = Query(None, ge=0, le=46, description="Se informada, devolve só o valor naquela rodada")):
     t = _temporada(ano)
     if rodada is not None and rodada > t["rodadas"]:
         raise HTTPException(404, f"A temporada {ano} tem rodadas de 0 a {t['rodadas']}.")
-    series = [s for s in t["chances"]["series"] if (not clube or s["clube"].lower() == clube.lower()) and (not tipo or s["tipo"] == tipo)]
+    oficial = _clube(clube) if clube else None
+    series = [s for s in t["chances"]["series"] if (oficial is None or s["clube"] == oficial) and (not tipo or s["tipo"] == tipo)]
     if rodada is None:
         return series
     return [ChanceNaRodada(clube=s["clube"], tipo=s["tipo"], rodada=rodada, chance=s["porRodada"][rodada]) for s in series]
@@ -207,21 +267,20 @@ def avaliacao(ano: int, versao: Literal["Modelo", "Mercado", "Combinado", "Ingê
     return [l for l in _temporada(ano)["avaliacaoModelo"] if not versao or l["versao"] == versao]
 
 
-@api.get("/arbitros", response_model=PaginaArbitros)
+@api.get("/arbitros", response_model=Pagina[Arbitro])
 def arbitros(nome: str | None = Query(None, description="Parte do nome"), fifa: bool | None = None,
              limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
     """Oficiais de arbitragem da Série A de 2018 em diante (súmulas da CBF), com os jogos mais apitados primeiro."""
-    lista = [a for a in dados.arbitros() if (not nome or nome.lower() in a["nome"].lower()) and (fifa is None or a["fifa"] == fifa)]
+    lista = [a for a in dados.arbitros() if (not nome or _chave(nome) in _chave(a["nome"])) and (fifa is None or a["fifa"] == fifa)]
     return _fatia(sorted(lista, key=lambda a: (-a["jogosComoArbitro"], a["nome"])), limite, inicio)
 
 
-@api.get("/elencos", response_model=PaginaElencos)
+@api.get("/elencos", response_model=Pagina[Jogador])
 def elencos(clube: str | None = None, atleta: str | None = Query(None, description="Parte do nome"), posicao: str | None = None,
             limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
     """Jogadores da Série A com valor de mercado do Transfermarkt (dcaribou/transfermarkt-datasets), mais valiosos primeiro."""
-    lista = [j for j in dados.elencos() if (not clube or j["clube"].lower() == clube.lower())
-             and (not atleta or atleta.lower() in j["atleta"].lower()) and (not posicao or (j["posicao"] or "").lower() == posicao.lower())]
-    return _fatia(sorted(lista, key=lambda j: -j["valorAtual"]), limite, inicio)
+    lista = [j for j in dados.elencos() if not posicao or _chave(j["posicao"] or "") == _chave(posicao)]
+    return _pagina(sorted(lista, key=lambda j: -j["valorAtual"]), clube, atleta, limite, inicio)
 
 
 @api.get("/elencos/{id}", response_model=Jogador, responses={404: {"model": Erro}})
@@ -232,6 +291,27 @@ def jogador(id: int):
     return j
 
 
+@api.get("/estadios", response_model=Pagina[Estadio])
+def estadios(nome: str | None = Query(None, description="Parte de qualquer nome ou apelido"), uf: str | None = None,
+             limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
+    """Estádios que receberam jogos da Série A desde 2003, com coordenadas (Wikidata)."""
+    lista = [e for e in dados.estadios() if (not uf or _chave(uf) == _chave(e["uf"] or ""))
+             and (not nome or any(_chave(nome) in _chave(n) for n in [e["nome"], *e["nomes"]]))]
+    return _fatia(lista, limite, inicio)
+
+
+@api.get("/confrontos", response_model=Confronto, responses={404: {"model": Erro}})
+def confrontos(clube: str, adversario: str, mando: Literal["casa", "fora"] | None = Query(None, description="Mando do primeiro clube")):
+    """Retrospecto entre dois clubes na Série A desde 2003, com todas as partidas."""
+    a, b = _clube(clube), _clube(adversario)
+    if a == b:
+        raise HTTPException(422, "Escolha dois clubes diferentes.")
+    partidas = [dict(j, temporada=ano) for ano in dados.temporadas() for j in dados.temporada(ano)["jogos"]
+                if (mando != "fora" and (j["mandante"], j["visitante"]) == (a, b)) or (mando != "casa" and (j["mandante"], j["visitante"]) == (b, a))]
+    resumo = next((l for l in classificar(partidas, 99) if l["clube"] == a), dict.fromkeys(("jogos", "vitorias", "empates", "derrotas", "golsPro", "golsContra"), 0))
+    return {**resumo, "clube": a, "adversario": b, "partidas": partidas}
+
+
 @api.get("/clubes", response_model=list[ClubeResumo])
 def clubes():
     return [_resumo(c) for c in _nomes()]
@@ -239,14 +319,12 @@ def clubes():
 
 def _resumo(clube: str) -> ClubeResumo:
     anos = [a for a in dados.temporadas() if any(l["clube"] == clube for l in dados.temporada(a)["tabelaFinal"])]
-    return ClubeResumo(clube=clube, temporadas=len(anos), titulos=sum(dados.temporada(a)["tabelaFinal"][0]["clube"] == clube for a in anos))
+    return ClubeResumo(**dados.clubes().get(clube, {"clube": clube}), temporadas=len(anos), titulos=sum(dados.temporada(a)["tabelaFinal"][0]["clube"] == clube for a in anos))
 
 
 @api.get("/clubes/{nome}", response_model=ClubeHistorico, responses={404: {"model": Erro}})
 def clube(nome: str):
     oficial = _clube(nome)
-    if oficial is None:
-        raise HTTPException(404, f"Clube {nome} não encontrado.")
     historico = []
     for ano in dados.temporadas():
         t = dados.temporada(ano)
@@ -269,18 +347,39 @@ def _privado(ano: int) -> dict:
 privado = APIRouter(prefix="/privado/temporadas/{ano}", tags=["privado"])
 
 
-@privado.get("/jogadores", response_model=PaginaJogadoresJogo, responses={404: {"model": Erro}})
+@privado.get("/jogadores", response_model=Pagina[JogadorJogo], responses={404: {"model": Erro}})
 def jogadores_fotmob(ano: int, clube: str | None = Query(None, description="Parte do nome, como o FotMob escreve"), atleta: str | None = None,
                      limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
     """Estatística por jogador e jogo (FotMob). Só com BRASILEIRAO_DADOS_PRIVADOS."""
-    return _pagina(_privado(ano)["jogadoresJogo"], clube, "time", atleta, "nome", limite, inicio)
+    lista = [j for j in _privado(ano)["jogadoresJogo"] if _chave(clube or "") in _chave(j["time"]) and _chave(atleta or "") in _chave(j["nome"])]
+    return _fatia(lista, limite, inicio)
 
 
-@privado.get("/scouts", response_model=PaginaScouts, responses={404: {"model": Erro}})
+@privado.get("/scouts", response_model=Pagina[ScoutTemporada], responses={404: {"model": Erro}})
 def scouts_cartola(ano: int, clube: str | None = None, atleta: str | None = None,
                    limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
     """Scouts da temporada por jogador (Cartola FC). Só com BRASILEIRAO_DADOS_PRIVADOS."""
-    return _pagina(_privado(ano)["cartola"], clube, "clube", atleta, "atleta", limite, inicio)
+    return _pagina(_privado(ano)["cartola"], clube, atleta, limite, inicio)
+
+
+def _rota_privada(rota: str, chave: str, modelo, descricao: str) -> None:
+    @privado.get(rota, response_model=Pagina[modelo], responses={404: {"model": Erro}}, name=chave, description=descricao)
+    def listar(ano: int, jogo: int | None = Query(None, description="Identificação do jogo no FotMob"), clube: str | None = None,
+               atleta: str | None = Query(None, description="Parte do nome"), limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
+        oficial = _clube(clube) if clube else None
+        lista = [e for e in _privado(ano)[chave]
+                 if (jogo is None or e.get("jogo") == jogo) and (oficial is None or oficial in (e.get("clube"), e.get("mandante"), e.get("visitante")))
+                 and (not atleta or _chave(atleta) in _chave(e.get("nome") or e.get("apelido") or ""))]
+        return _fatia(lista, limite, inicio)
+
+
+for r in (("/jogos", "jogosFotmob", m.JogoFotmob, "Jogos do FotMob com xG e estatística por time; `jogoApi` é o id nos endpoints públicos."),
+          ("/chutes", "chutes", m.Chute, "Mapa de chutes com xG."),
+          ("/posicoes", "posicoesTitulares", m.PosicaoTitular, "Onde cada titular jogou."),
+          ("/eventos", "eventos", m.EventoFotmob, "Gols, cartões, substituições e VAR."),
+          ("/situacao", "statusCartola", m.StatusCartola, "Provável, dúvida, suspenso ou contundido antes de cada rodada (Cartola FC)."),
+          ("/lesionados", "lesionados", m.Lesionado, "Lesionados em cada dia de coleta (Transfermarkt).")):
+    _rota_privada(*r)
 
 
 @app.get("/saude")
@@ -290,4 +389,4 @@ def saude() -> dict:
 
 app.include_router(api, prefix="/v1")
 app.include_router(privado, prefix="/v1")
-app.include_router(api, deprecated=True)  # ponytail: rotas antigas até alguém precisar remover
+app.include_router(api, deprecated=True)  # shortcut: rotas antigas até alguém precisar remover

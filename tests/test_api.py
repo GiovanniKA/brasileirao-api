@@ -20,12 +20,12 @@ class Leitura(unittest.TestCase):
         self.assertEqual((t[2026]["campeao"], t[2026]["rodadas"]), ("Flamengo", 38))
         self.assertEqual((t[2003]["campeao"], t[2003]["rodadas"]), ("Cruzeiro", 46))
 
-    def test_temporada_antiga_so_tem_tabela(self):
+    def test_temporada_antiga(self):
         tabela = cliente.get("/temporadas/2016/tabela").json()
         self.assertEqual((len(tabela), tabela[0]["clube"], tabela[0]["pontos"]), (20, "Palmeiras", 80))
         self.assertTrue(all(l["pontos"] == 3 * l["vitorias"] + l["empates"] for l in tabela))
-        self.assertEqual(cliente.get("/temporadas/2016/chances").json(), [])
-        self.assertEqual(cliente.get("/temporadas/2016/avaliacao").json(), [])
+        self.assertEqual(cliente.get("/temporadas/2003/chances").json(), [])
+        self.assertEqual(cliente.get("/temporadas/2003/avaliacao").json(), [])
 
     def test_tabela_completa_e_consistente(self):
         r = cliente.get("/temporadas/2026/tabela")
@@ -48,11 +48,11 @@ class Leitura(unittest.TestCase):
         series = cliente.get("/temporadas/2026/chances?clube=palmeiras&tipo=titulo").json()
         self.assertEqual(len(series), 1)
         self.assertEqual(len(series[0]["porRodada"]), 39)
-        ponto = cliente.get("/temporadas/2026/chances?clube=Palmeiras&rodada=21").json()
-        self.assertEqual(ponto, [{"clube": "Palmeiras", "tipo": "titulo", "rodada": 21, "chance": 80.2}])
+        ponto = cliente.get("/temporadas/2026/chances?clube=Palmeiras&tipo=titulo&rodada=21").json()
+        self.assertEqual(ponto, [{"clube": "Palmeiras", "tipo": "titulo", "rodada": 21, "chance": 80.0}])
         self.assertEqual(cliente.get("/temporadas/2026/chances?clube=Corinthians&rodada=38").json()[0]["chance"], 0)
         self.assertEqual(cliente.get("/temporadas/2026/chances?rodada=39").status_code, 404)
-        self.assertEqual(cliente.get("/temporadas/2026/chances?tipo=rebaixamento").json().__len__(), 3)
+        self.assertEqual(len(cliente.get("/temporadas/2026/chances?tipo=rebaixamento").json()), 20)
 
     def test_avaliacao_filtra_por_versao(self):
         linhas = cliente.get("/temporadas/2026/avaliacao?versao=Mercado").json()

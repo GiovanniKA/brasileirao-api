@@ -1,33 +1,37 @@
 # brasileirao-api
 
-API de leitura sobre o Brasileirão Série A de 2003 a 2026: tabelas, jogos, gols, cartões, escalações, arbitragem, valores de mercado e, do projeto de estatística, chance de título e de rebaixamento rodada a rodada e avaliação do modelo contra o mercado de apostas. Python, FastAPI e Docker.
+API de leitura sobre o Brasileirão Série A de 2003 a 2026: tabelas, jogos, gols, cartões, escalações, arbitragem, estádios, clima, público, valores de mercado e, com modelo próprio, a chance de título, G4 e rebaixamento depois de cada rodada. Python, FastAPI e Docker.
 
 | Rota (prefixo `/v1`) | O que devolve |
 |---|---|
 | `GET /saude` | estado, versão e temporadas disponíveis (sem prefixo) |
 | `GET /temporadas` | temporadas, campeão e fonte |
-| `GET /temporadas/{ano}/tabela?primeiros=N` | classificação final |
-| `GET /temporadas/{ano}/rodadas/{n}` | classificação depois da rodada n, de 2003 a 2026 |
-| `GET /temporadas/{ano}/jogos?clube=&rodada=&limite=&inicio=` | placar, arena, técnicos, estatísticas dos clubes, público e Elo antes do jogo, paginados |
+| `GET /temporadas/{ano}/tabela?primeiros=N` | classificação final, com os pontos do STJD, vagas e rebaixados |
+| `GET /temporadas/{ano}/rodadas/{n}?mando=` | classificação depois da rodada n, geral, só em casa ou só fora |
+| `GET /temporadas/{ano}/jogos?clube=&rodada=&limite=&inicio=` | placar, arena, técnicos, estatísticas dos clubes, público, clima e Elo antes do jogo, paginados |
 | `GET /temporadas/{ano}/jogos/{id}` | um jogo com gols, cartões, escalação e arbitragem |
 | `GET /temporadas/{ano}/gols` e `/cartoes` | gols e cartões por jogador, com filtro por clube e nome (a partir de 2014) |
 | `GET /temporadas/{ano}/escalacoes?jogo=&clube=&atleta=` | quem jogou e quem foi titular (2024 em diante) |
 | `GET /temporadas/{ano}/cartola?clube=&atleta=` | scouts do Cartola FC somados na temporada (2014 a 2026, sem 2021) |
-| `GET /temporadas/{ano}/artilheiros?primeiros=N` | artilheiros da temporada, sem gols contra |
-| `GET /temporadas/{ano}/chances?clube=&tipo=&rodada=` | chance em % por rodada (só 2026) |
-| `GET /temporadas/{ano}/avaliacao?versao=` | perda logarítmica, Brier e acerto do favorito (só 2026) |
+| `GET /temporadas/{ano}/artilheiros?primeiros=N` | artilheiros da temporada, sem gols contra (antes de 2014, só os primeiros) |
+| `GET /temporadas/{ano}/publico` | total, média e média por mandante |
+| `GET /temporadas/{ano}/tecnicos?clube=` | trocas de técnico (sem 2005 a 2007) |
+| `GET /temporadas/{ano}/chances?clube=&tipo=&rodada=` | chance em % por rodada: `titulo`, `g4`, `g6` ou `rebaixamento` (2006 em diante) |
+| `GET /temporadas/{ano}/avaliacao?versao=` | perda logarítmica, Brier e acerto do favorito (2006 em diante) |
 | `GET /arbitros` | árbitros de 2018 em diante, com jogos e cartões; a arbitragem de cada jogo vem em `/jogos/{id}` |
 | `GET /elencos` e `GET /elencos/{id}` | jogadores da Série A com valor de mercado e histórico de valores |
-| `GET /clubes` e `GET /clubes/{nome}` | títulos e posição, pontos e Elo final em cada temporada |
+| `GET /clubes` e `GET /clubes/{nome}` | cidade, fundação, títulos e posição, pontos e Elo final em cada temporada |
+| `GET /confrontos?clube=&adversario=&mando=` | retrospecto entre dois clubes, com todas as partidas |
+| `GET /estadios?nome=&uf=` | cidade, coordenadas, capacidade e apelidos de cada estádio |
 
 ```bash
-curl "localhost:8000/v1/temporadas/2026/chances?clube=Palmeiras&rodada=21"
-# [{"clube":"Palmeiras","tipo":"titulo","rodada":21,"chance":80.2}]
+curl "localhost:8000/v1/temporadas/2009/chances?clube=flamengo&tipo=titulo&rodada=30"
+# [{"clube":"Flamengo","tipo":"titulo","rodada":30,"chance":3.5}]   e foi campeão
 ```
 
-A documentação interativa fica em `/docs`. Os erros vêm em português, no formato `{"detalhe": "..."}`, com o código HTTP certo. As rotas sem `/v1` seguem funcionando, mas estão obsoletas.
+A documentação interativa fica em `/docs`. Nomes podem vir sem acento (`clube=gremio`), e um clube que não existe dá 404 com sugestões. Os erros vêm em português, no formato `{"detalhe": "..."}`, com o código HTTP certo. As rotas sem `/v1` seguem funcionando, mas estão obsoletas.
 
-Respostas têm `ETag` (o `If-None-Match` devolve 304), cabeçalhos de segurança e `X-Request-Id`, e cada pedido é registrado no log. O limite padrão é de 120 pedidos por minuto por IP; mude com `BRASILEIRAO_LIMITE_POR_MINUTO` (0 desliga). O contador fica na memória de um processo.
+Respostas são comprimidas, têm `ETag` (o `If-None-Match` devolve 304), CORS aberto para leitura, cabeçalhos de segurança e `X-Request-Id`, e cada pedido é registrado no log. O limite padrão é de 120 pedidos por minuto por IP; mude com `BRASILEIRAO_LIMITE_POR_MINUTO` (0 desliga). O contador fica na memória de um processo; atrás de um proxy, rode o uvicorn com `--proxy-headers` para ver o IP real.
 
 ## Rodar e testar
 
@@ -39,15 +43,28 @@ pip install -r requirements-dev.txt && coverage run -m unittest discover -s test
 
 A pasta de dados troca com `BRASILEIRAO_DADOS`. A cada envio, o GitHub roda os testes, constrói a imagem, consulta `/saude` no contêiner e roda a [vistoria-publica](https://github.com/GiovanniKA/vistoria-publica).
 
-## Dados privados
+## O modelo
 
-O FotMob autorizou a coleta só para uso pessoal, sem redistribuir. Por isso a estatística por jogador dele não está no repositório nem na imagem. Quem coletou gera uma pasta fora do Git com `scripts/exportar_privado.py` e aponta `BRASILEIRAO_DADOS_PRIVADOS` para ela. Só então existem `GET /v1/privado/temporadas/{ano}/jogadores` (FotMob, por jogo) e `/scouts` (Cartola, coletado direto da API); sem a pasta, respondem 404. A coleta tem limite de 400 jogos por dia e para ao primeiro 403.
+Depois de cada rodada, 10 mil simulações dos jogos que faltam: a diferença de Elo vira média de gols e o Elo muda a cada jogo simulado. A ligação entre Elo e gols é ajustada só com temporadas anteriores. O modelo vence o palpite pelas médias históricas nas 21 temporadas, de 2006 a 2026, e as chances são calibradas:
+
+| Chance dada | Título: aconteceu | Rebaixamento: aconteceu |
+|---|---|---|
+| 10 a 20% | 16% | 15% |
+| 30 a 40% | 35% | 34% |
+| 70 a 80% | 71% | 70% |
+| 90 a 100% | 98% | 98% |
+
+O ritmo do Elo, o mando e a penalidade de quem já caiu foram escolhidos olhando todos os anos, e a força do time em uma rodada pode incluir um jogo de copa disputado logo depois dela. Para refazer: `python scripts/gerar_chances.py` (precisa de numpy).
 
 ## Dados
 
-O formato dos arquivos está em [docs/contrato-dados.md](docs/contrato-dados.md). Tabela final e jogos vão de 2003 a 2026 (gols e cartões desde 2014, estatísticas por clube desde 2015, público e renda desde 2018), e chances e avaliação do modelo existem só em 2026. A API recusa subir se um arquivo fugir do contrato.
+O formato está em [docs/contrato-dados.md](docs/contrato-dados.md), e a API recusa subir se um arquivo fugir dele. Tabela e jogos vão de 2003 a 2026; gols, cartões e técnicos de cada jogo, desde 2014; estatísticas por clube, desde 2015; público, renda e arbitragem de cada jogo, desde 2018. O clima na hora do início (temperatura, chuva, umidade e vento) cobre 99,5% dos jogos e é estimado por modelo para o local do estádio, não medido nele. As fontes e licenças de cada parte estão em [docs/creditos.md](docs/creditos.md).
 
-Jogos, gols, cartões, estatísticas por clube, arena, técnicos e público vêm do [Brasileirao_Dataset](https://github.com/adaoduque/Brasileirao_Dataset), sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br), com os nomes dos clubes padronizados. Escalações, scouts do Cartola e valores de mercado vêm de outros repositórios abertos, listados em [docs/creditos.md](docs/creditos.md). Elo e chances são do modelo próprio. A tabela rodada a rodada fecha com a classificação final em todas as temporadas.
+A tabela final segue a oficial, com os pontos que o STJD deu ou tirou em `ajustePontos` (como em 2013, quando a Portuguesa caiu no lugar do Fluminense). A tabela por rodada e as chances contam só o que aconteceu em campo.
+
+## Dados privados
+
+Estatística detalhada por jogador (FotMob), situação antes da rodada (Cartola FC) e lesionados (Transfermarkt) são só para uso pessoal, sem redistribuir, e não estão no repositório nem na imagem. Quem tem os arquivos gera uma pasta fora do Git com `scripts/exportar_privado.py` e aponta `BRASILEIRAO_DADOS_PRIVADOS` para ela. Só então respondem as rotas `/v1/privado/temporadas/{ano}/`: `jogadores`, `scouts`, `jogos` (com xG), `chutes`, `posicoes`, `eventos`, `situacao` e `lesionados`.
 
 ## Licença
 

@@ -22,8 +22,8 @@ class Rotas(unittest.TestCase):
         divergentes = []
         for ano in dados.temporadas():
             t = dados.temporada(ano)
-            calculada = [(l["clube"], l["pontos"], l["saldoGols"]) for l in classificar(t["jogos"], t["rodadas"])]
-            if calculada != [(l["clube"], l["pontos"], l["saldoGols"]) for l in t["tabelaFinal"]]:
+            calculada = {l["clube"]: (l["pontos"], l["saldoGols"]) for l in classificar(t["jogos"], t["rodadas"])}
+            if calculada != {l["clube"]: (l["pontos"] - l["ajustePontos"], l["saldoGols"]) for l in t["tabelaFinal"]}:
                 divergentes.append(ano)
         self.assertEqual(divergentes, [])
 
@@ -122,10 +122,6 @@ class Contrato(unittest.TestCase):
                 dados.PASTA = antigo
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Privado(unittest.TestCase):
     def test_sem_pasta_privada_da_404_e_com_pasta_serve_sem_cache_publico(self):
         self.assertEqual(cliente.get("/v1/privado/temporadas/2026/jogadores").status_code, 404)
@@ -133,13 +129,20 @@ class Privado(unittest.TestCase):
             (Path(tmp) / "privado_2026.json").write_text(json.dumps({
                 "temporada": 2026,
                 "jogadoresJogo": [{"jogo": 1, "rodada": 1, "data": "2026-01-28", "nome": "Fulano", "time": "Vasco da Gama", "goals": 1.0}],
-                "cartola": [{"atleta": "Fulano", "clube": "Vasco", "desarmes": 3.0}]}))
+                "cartola": [{"atleta": "Fulano", "clube": "Vasco", "desarmes": 3.0}],
+                "jogosFotmob": [{"jogo": 1, "jogoApi": 9170, "rodada": 1, "data": "2026-01-28", "mandante": "Vasco", "visitante": "Santos"}],
+                "chutes": [{"jogo": 1, "clube": "Vasco", "nome": "João", "x": 90.0, "y": 34.0, "xg": 0.3}],
+                "statusCartola": [{"rodada": 2, "atletaId": 7, "apelido": "Zé", "clube": "Santos"}]}))
             antigo, dados.PRIVADA = dados.PRIVADA, tmp
             try:
                 r = cliente.get("/v1/privado/temporadas/2026/jogadores?clube=vasco&atleta=ful")
                 self.assertEqual((r.json()["total"], r.headers["cache-control"]), (1, "private, no-store"))
                 self.assertEqual(cliente.get("/v1/privado/temporadas/2026/scouts?clube=flamengo").json()["total"], 0)
                 self.assertEqual(cliente.get("/v1/privado/temporadas/2025/scouts").status_code, 404)
+                self.assertNotIn("access-control-allow-origin", r.headers)
+                totais = {u: cliente.get(f"/v1/privado/temporadas/2026/{u}").json()["total"] for u in
+                          ("jogos?clube=santos", "chutes?atleta=joao&jogo=1", "chutes?clube=santos", "situacao?atleta=ze", "eventos", "posicoes", "lesionados")}
+                self.assertEqual(list(totais.values()), [1, 1, 0, 1, 0, 0, 0])
             finally:
                 dados.PRIVADA = antigo
 
@@ -182,3 +185,7 @@ class Elencos(unittest.TestCase):
         um = cliente.get(f"/v1/elencos/{e['itens'][0]['id']}").json()
         self.assertTrue(um["valores"] and um["valorMaximo"] >= um["valorAtual"])
         self.assertEqual(cliente.get("/v1/elencos/1").status_code, 404)
+
+
+if __name__ == "__main__":
+    unittest.main()
