@@ -82,6 +82,9 @@ class Jogo(BaseModel):
     golsMandante: int
     golsVisitante: int
     arena: str | None = None
+    arbitro: str | None = None
+    placarIntervaloMandante: int | None = None
+    placarIntervaloVisitante: int | None = None
     tecnicoMandante: str | None = None
     tecnicoVisitante: str | None = None
     formacaoMandante: str | None = None
@@ -133,6 +136,52 @@ class ScoutTemporada(BaseModel):
     impedimentos: float | None = None
 
 
+class Oficial(BaseModel):
+    jogo: int
+    funcao: str = Field(description="arbitro, assistente, assistente_adicional, quarto_arbitro, quinto_arbitro, var, avar, suporte_var ou avaliacao")
+    nome: str
+
+
+class Arbitro(BaseModel):
+    id: int
+    nome: str
+    uf: str | None = None
+    fifa: bool
+    jogos: int = Field(description="Em qualquer função")
+    jogosComoArbitro: int
+    primeiraTemporada: int
+    ultimaTemporada: int
+    amarelos: int
+    vermelhos: int
+    vitoriasMandante: int
+    empates: int
+    vitoriasVisitante: int
+
+
+class PaginaArbitros(BaseModel):
+    total: int
+    itens: list[Arbitro]
+
+
+class Jogador(BaseModel):
+    id: int = Field(description="Código do Transfermarkt")
+    atleta: str
+    clube: str
+    posicao: str | None = None
+    subPosicao: str | None = None
+    nacionalidade: str | None = None
+    pe: str | None = None
+    alturaCm: int | None = None
+    valorAtual: int = Field(description="Euros")
+    valorMaximo: int | None = None
+    valores: list[tuple[str, int]] = Field(description="Histórico: [data, euros]")
+
+
+class PaginaElencos(BaseModel):
+    total: int
+    itens: list[Jogador]
+
+
 class PaginaEscalacoes(BaseModel):
     total: int
     itens: list[Escalacao]
@@ -162,6 +211,7 @@ class JogoCompleto(Jogo):
     gols: list[Gol]
     cartoes: list[Cartao]
     escalacoes: list[Escalacao]
+    arbitragem: list[Oficial]
 
 
 class Artilheiro(BaseModel):
@@ -226,6 +276,7 @@ class ArquivoTemporada(BaseModel):
     cartoes: list[Cartao]
     escalacoes: list[Escalacao] = []
     cartola: list[ScoutTemporada] = []
+    arbitragem: list[Oficial] = []
 
     @model_validator(mode="after")
     def _contrato(self):
@@ -234,7 +285,7 @@ class ArquivoTemporada(BaseModel):
         assert [l.posicao for l in self.tabelaFinal] == list(range(1, len(self.tabelaFinal) + 1)), "posições fora de ordem"
         ids = {j.id for j in self.jogos}
         assert len(ids) == len(self.jogos), "ids de jogos repetidos"
-        assert all(e.jogo in ids for e in self.gols + self.cartoes + self.escalacoes), "gol, cartão ou escalação de um jogo que não existe"
+        assert all(e.jogo in ids for e in self.gols + self.cartoes + self.escalacoes + self.arbitragem), "gol, cartão ou escalação de um jogo que não existe"
         return self
 
 

@@ -4,7 +4,9 @@ import os
 from functools import lru_cache
 from pathlib import Path
 
-from .modelos import ArquivoPrivado, ArquivoTemporada
+from pydantic import TypeAdapter
+
+from .modelos import Arbitro, ArquivoPrivado, ArquivoTemporada, Jogador
 
 PRIVADA = os.environ.get("BRASILEIRAO_DADOS_PRIVADOS")  # pasta fora do Git, só na máquina de quem coletou
 PASTA = Path(os.environ.get("BRASILEIRAO_DADOS", Path(__file__).resolve().parent.parent / "dados"))
@@ -36,7 +38,26 @@ def temporada(ano: int) -> dict | None:
     return _ler(str(arquivo), arquivo.stat().st_mtime)
 
 
+def _lista(nome: str, modelo) -> list[dict]:
+    arquivo = PASTA / nome
+    return _ler_lista(str(arquivo), arquivo.stat().st_mtime, modelo) if arquivo.exists() else []
+
+
+@lru_cache(maxsize=None)
+def _ler_lista(arquivo: str, modificado: float, modelo) -> list[dict]:
+    return TypeAdapter(list[modelo]).validate_json(Path(arquivo).read_text(encoding="utf-8"))
+
+
+def arbitros() -> list[dict]:
+    return [a.model_dump() for a in _lista("arbitros.json", Arbitro)]
+
+
+def elencos() -> list[dict]:
+    return [j.model_dump() for j in _lista("elencos.json", Jogador)]
+
+
 def validar_tudo() -> None:
     """Na subida: um arquivo fora do contrato derruba o serviço em vez de dar erro só quando alguém pedir."""
     for ano in temporadas():
         temporada(ano)
+    arbitros(), elencos()

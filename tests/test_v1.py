@@ -19,14 +19,13 @@ class Rotas(unittest.TestCase):
         self.assertTrue(cliente.get("/openapi.json").json()["paths"]["/temporadas"]["get"]["deprecated"])
 
     def test_tabela_por_rodada_fecha_com_a_tabela_final(self):
-        # 2003 (um placar difere entre as fontes) e 2005 (jogos anulados e refeitos) não fecham: estão em docs/contrato-dados.md
         divergentes = []
         for ano in dados.temporadas():
             t = dados.temporada(ano)
             calculada = [(l["clube"], l["pontos"], l["saldoGols"]) for l in classificar(t["jogos"], t["rodadas"])]
             if calculada != [(l["clube"], l["pontos"], l["saldoGols"]) for l in t["tabelaFinal"]]:
                 divergentes.append(ano)
-        self.assertEqual(divergentes, [2003, 2005])
+        self.assertEqual(divergentes, [])
 
     def test_jogo_com_gols_e_cartoes(self):
         j = cliente.get("/v1/temporadas/2026/jogos?rodada=1").json()["itens"][0]
@@ -157,5 +156,29 @@ class Complementos(unittest.TestCase):
 
     def test_cartola_publico_ate_2025(self):
         self.assertTrue(cliente.get("/v1/temporadas/2018/cartola?clube=flamengo").json()["total"] > 10)
-        self.assertEqual(cliente.get("/v1/temporadas/2026/cartola").json()["total"], 0)  # 2026 vem da API da Globo: fica só no privado
+        self.assertTrue(cliente.get("/v1/temporadas/2026/cartola").json()["total"] > 0)
         self.assertEqual(cliente.get("/v1/temporadas/2021/cartola").json()["total"], 0)
+
+
+class Arbitragem(unittest.TestCase):
+    def test_jogo_traz_a_arbitragem_e_a_lista_de_arbitros(self):
+        j = cliente.get("/v1/temporadas/2025/jogos?rodada=1").json()["itens"][0]
+        d = cliente.get(f"/v1/temporadas/2025/jogos/{j['id']}").json()
+        self.assertTrue(j["arbitro"] and "arbitro" in {o["funcao"] for o in d["arbitragem"]})
+        a = cliente.get("/v1/arbitros?limite=2").json()
+        self.assertTrue(a["total"] > 100 and a["itens"][0]["jogosComoArbitro"] >= a["itens"][1]["jogosComoArbitro"])
+        self.assertEqual(cliente.get("/v1/arbitros?nome=zzzz").json()["total"], 0)
+
+    def test_placar_corrigido_de_2005(self):
+        j = [j for j in cliente.get("/v1/temporadas/2005/jogos?clube=vasco&rodada=1").json()["itens"] if j["visitante"] == "Vasco"][0]
+        self.assertEqual((j["golsMandante"], j["golsVisitante"]), (2, 2))
+
+
+class Elencos(unittest.TestCase):
+    def test_elencos_filtros_e_historico(self):
+        e = cliente.get("/v1/elencos?clube=flamengo&limite=3").json()
+        self.assertTrue(e["total"] > 10 and all(j["clube"] == "Flamengo" for j in e["itens"]))
+        self.assertGreaterEqual(e["itens"][0]["valorAtual"], e["itens"][1]["valorAtual"])
+        um = cliente.get(f"/v1/elencos/{e['itens'][0]['id']}").json()
+        self.assertTrue(um["valores"] and um["valorMaximo"] >= um["valorAtual"])
+        self.assertEqual(cliente.get("/v1/elencos/1").status_code, 404)

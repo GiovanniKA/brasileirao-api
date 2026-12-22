@@ -9,7 +9,7 @@ from fastapi.responses import JSONResponse
 from pydantic import ValidationError
 
 from . import dados
-from .modelos import (Artilheiro, Avaliacao, ChanceNaRodada, ClubeHistorico, ClubeResumo, ClubeTemporada, Erro, JogoCompleto,
+from .modelos import (Artilheiro, Jogador, PaginaArbitros, PaginaElencos, Avaliacao, ChanceNaRodada, ClubeHistorico, ClubeResumo, ClubeTemporada, Erro, JogoCompleto,
                       LinhaRodada, LinhaTabela, PaginaCartoes, PaginaEscalacoes, PaginaScoutsTemporada, PaginaGols, PaginaJogadoresJogo, PaginaJogos, PaginaScouts, SerieChance, TemporadaResumo)
 from .protecao import protecao
 
@@ -61,6 +61,10 @@ def _clube(nome: str) -> str | None:
 
 def _nomes() -> list[str]:
     return sorted({l["clube"] for a in dados.temporadas() for l in dados.temporada(a)["tabelaFinal"]})
+
+
+def _fatia(lista: list, limite: int, inicio: int) -> dict:
+    return {"total": len(lista), "itens": lista[inicio:inicio + limite]}
 
 
 def _pagina(lista: list, clube: str | None, campo_clube: str, atleta: str | None, campo_atleta: str, limite: int, inicio: int) -> dict:
@@ -134,7 +138,8 @@ def jogo(ano: int, id: int):
     if j is None:
         raise HTTPException(404, f"Não há o jogo {id} na temporada {ano}.")
     return dict(j, gols=[g for g in t["gols"] if g["jogo"] == id], cartoes=[c for c in t["cartoes"] if c["jogo"] == id],
-                   escalacoes=[e for e in t["escalacoes"] if e["jogo"] == id])
+                   escalacoes=[e for e in t["escalacoes"] if e["jogo"] == id],
+                   arbitragem=[o for o in t["arbitragem"] if o["jogo"] == id])
 
 
 def _eventos(ano: int, chave: str, clube: str | None, atleta: str | None, limite: int, inicio: int) -> dict:
@@ -200,6 +205,31 @@ def chances(ano: int,
 @api.get("/temporadas/{ano}/avaliacao", response_model=list[Avaliacao], responses={404: {"model": Erro}})
 def avaliacao(ano: int, versao: Literal["Modelo", "Mercado", "Combinado", "Ingênuo"] | None = None):
     return [l for l in _temporada(ano)["avaliacaoModelo"] if not versao or l["versao"] == versao]
+
+
+@api.get("/arbitros", response_model=PaginaArbitros)
+def arbitros(nome: str | None = Query(None, description="Parte do nome"), fifa: bool | None = None,
+             limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
+    """Oficiais de arbitragem da Série A de 2018 em diante (súmulas da CBF), com os jogos mais apitados primeiro."""
+    lista = [a for a in dados.arbitros() if (not nome or nome.lower() in a["nome"].lower()) and (fifa is None or a["fifa"] == fifa)]
+    return _fatia(sorted(lista, key=lambda a: (-a["jogosComoArbitro"], a["nome"])), limite, inicio)
+
+
+@api.get("/elencos", response_model=PaginaElencos)
+def elencos(clube: str | None = None, atleta: str | None = Query(None, description="Parte do nome"), posicao: str | None = None,
+            limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
+    """Jogadores da Série A com valor de mercado do Transfermarkt (dcaribou/transfermarkt-datasets), mais valiosos primeiro."""
+    lista = [j for j in dados.elencos() if (not clube or j["clube"].lower() == clube.lower())
+             and (not atleta or atleta.lower() in j["atleta"].lower()) and (not posicao or (j["posicao"] or "").lower() == posicao.lower())]
+    return _fatia(sorted(lista, key=lambda j: -j["valorAtual"]), limite, inicio)
+
+
+@api.get("/elencos/{id}", response_model=Jogador, responses={404: {"model": Erro}})
+def jogador(id: int):
+    j = next((j for j in dados.elencos() if j["id"] == id), None)
+    if j is None:
+        raise HTTPException(404, f"Não há o jogador {id} nos elencos.")
+    return j
 
 
 @api.get("/clubes", response_model=list[ClubeResumo])

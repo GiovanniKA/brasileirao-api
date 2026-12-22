@@ -2,11 +2,12 @@
 
 | Fonte | Licença | O que entra |
 |---|---|---|
-| [adaoduque/Brasileirao_Dataset](https://github.com/adaoduque/Brasileirao_Dataset) | CC BY 4.0 | jogos, gols, cartões, estatísticas por clube, arena, técnicos, público e renda (dados da CBF e de ge.globo.com) |
+| [adaoduque/Brasileirao_Dataset](https://github.com/adaoduque/Brasileirao_Dataset) | CC BY 4.0 | jogos, gols, cartões, estatísticas por clube, arena, técnicos, público e renda, súmulas e arbitragem (dados da CBF e de ge.globo.com) |
 | [leeofernandes1980/brasileirao-dataset](https://github.com/leeofernandes1980/brasileirao-dataset) | sem licença declarada; uso confirmado pelo autor deste repositório | escalações de 2024 a 2026 (origem: Sofascore) |
-| [henriquepgomide/caRtola](https://github.com/henriquepgomide/caRtola) | MIT, texto abaixo | scouts do Cartola FC por jogador e temporada, 2014 a 2025 (origem: API do Cartola FC) |
+| [henriquepgomide/caRtola](https://github.com/henriquepgomide/caRtola) | MIT, texto abaixo | scouts do Cartola FC por jogador e temporada, 2014 a 2025 (origem: API do Cartola FC); 2026 vem da própria API do Cartola FC |
+| [dcaribou/transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) | CC0 | jogadores da Série A, valor de mercado e histórico (origem: Transfermarkt) |
 
-Os nomes dos clubes foram padronizados e os scouts, somados por temporada. Os dados do Cartola FC de 2026, do FotMob e do Transfermarkt não entram no repositório.
+Os nomes dos clubes foram padronizados e os scouts, somados por temporada. Dois placares foram corrigidos com outras fontes (Brasiliense 2 x 2 Vasco em 2005, conforme Estadão e NetVasco) e o saldo de Athletico-PR e Criciúma em 2003 segue o 5 x 2 registrado pela BeSoccer. Dados do FotMob não entram no repositório: ficam na camada privada.
 
 ## Licença do caRtola
 

@@ -1,8 +1,7 @@
-"""Acrescenta escalações (2024 a 2026) e scouts do Cartola FC por temporada (2014 a 2025) aos arquivos de dados.
+"""Acrescenta escalações (2024 a 2026) e scouts do Cartola FC por temporada (2014 a 2026) aos arquivos de dados.
 
 Uso: python scripts/exportar_complementos.py escalacoes.parquet cartola_temporada.csv brasileirao.db
-Precisa de pandas e pyarrow. Créditos em docs/creditos.md. O Cartola de 2026 vem direto da API da Globo, que não
-permite redistribuir, e por isso não entra.
+Precisa de pandas e pyarrow. Créditos em docs/creditos.md. O Cartola de 2026 vem da API do Cartola FC.
 """
 import json
 import sqlite3
@@ -15,7 +14,7 @@ from nomes import NOMES
 
 DADOS = Path(__file__).resolve().parent.parent / "dados"
 nome = lambda c: NOMES.get(c, c)
-ANO_MAX_CARTOLA = 2025
+ANO_MAX_CARTOLA = 2026
 CARTOLA = {"DS": "desarmes", "FS": "faltasSofridas", "FC": "faltasCometidas", "FD": "defesasDificeis", "FF": "finalizacoesFora",
            "FT": "trave", "DE": "defesas", "PE": "passesErrados", "I": "impedimentos"}
 

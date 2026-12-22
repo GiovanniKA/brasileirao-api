@@ -1,6 +1,6 @@
 # brasileirao-api
 
-API de leitura com o que o projeto de estatística do Brasileirão produz: classificação, chance de título e de rebaixamento rodada a rodada e avaliação do modelo contra o mercado de apostas. Python, FastAPI e Docker.
+API de leitura sobre o Brasileirão Série A de 2003 a 2026: tabelas, jogos, gols, cartões, escalações, arbitragem, valores de mercado e, do projeto de estatística, chance de título e de rebaixamento rodada a rodada e avaliação do modelo contra o mercado de apostas. Python, FastAPI e Docker.
 
 | Rota (prefixo `/v1`) | O que devolve |
 |---|---|
@@ -9,13 +9,15 @@ API de leitura com o que o projeto de estatística do Brasileirão produz: class
 | `GET /temporadas/{ano}/tabela?primeiros=N` | classificação final |
 | `GET /temporadas/{ano}/rodadas/{n}` | classificação depois da rodada n, de 2003 a 2026 |
 | `GET /temporadas/{ano}/jogos?clube=&rodada=&limite=&inicio=` | placar, arena, técnicos, estatísticas dos clubes, público e Elo antes do jogo, paginados |
-| `GET /temporadas/{ano}/jogos/{id}` | um jogo com seus gols e cartões |
+| `GET /temporadas/{ano}/jogos/{id}` | um jogo com gols, cartões, escalação e arbitragem |
 | `GET /temporadas/{ano}/gols` e `/cartoes` | gols e cartões por jogador, com filtro por clube e nome (a partir de 2014) |
 | `GET /temporadas/{ano}/escalacoes?jogo=&clube=&atleta=` | quem jogou e quem foi titular (2024 em diante) |
-| `GET /temporadas/{ano}/cartola?clube=&atleta=` | scouts do Cartola FC somados na temporada (2014 a 2025, sem 2021) |
+| `GET /temporadas/{ano}/cartola?clube=&atleta=` | scouts do Cartola FC somados na temporada (2014 a 2026, sem 2021) |
 | `GET /temporadas/{ano}/artilheiros?primeiros=N` | artilheiros da temporada, sem gols contra |
 | `GET /temporadas/{ano}/chances?clube=&tipo=&rodada=` | chance em % por rodada (só 2026) |
 | `GET /temporadas/{ano}/avaliacao?versao=` | perda logarítmica, Brier e acerto do favorito (só 2026) |
+| `GET /arbitros` | árbitros de 2018 em diante, com jogos e cartões; a arbitragem de cada jogo vem em `/jogos/{id}` |
+| `GET /elencos` e `GET /elencos/{id}` | jogadores da Série A com valor de mercado e histórico de valores |
 | `GET /clubes` e `GET /clubes/{nome}` | títulos e posição, pontos e Elo final em cada temporada |
 
 ```bash
@@ -39,16 +41,16 @@ A pasta de dados troca com `BRASILEIRAO_DADOS`. A cada envio, o GitHub roda os t
 
 ## Dados privados
 
-FotMob, Cartola FC e Transfermarkt autorizaram a coleta só para uso pessoal, sem redistribuir. Por isso a estatística por jogador deles não está no repositório nem na imagem. Quem coletou gera uma pasta fora do Git com `scripts/exportar_privado.py` e aponta `BRASILEIRAO_DADOS_PRIVADOS` para ela. Só então existem `GET /v1/privado/temporadas/{ano}/jogadores` (FotMob, por jogo) e `/scouts` (Cartola, por temporada); sem a pasta, respondem 404. A coleta tem limite de 400 jogos por dia e para ao primeiro 403.
+O FotMob autorizou a coleta só para uso pessoal, sem redistribuir. Por isso a estatística por jogador dele não está no repositório nem na imagem. Quem coletou gera uma pasta fora do Git com `scripts/exportar_privado.py` e aponta `BRASILEIRAO_DADOS_PRIVADOS` para ela. Só então existem `GET /v1/privado/temporadas/{ano}/jogadores` (FotMob, por jogo) e `/scouts` (Cartola, coletado direto da API); sem a pasta, respondem 404. A coleta tem limite de 400 jogos por dia e para ao primeiro 403.
 
 ## Dados
 
 O formato dos arquivos está em [docs/contrato-dados.md](docs/contrato-dados.md). Tabela final e jogos vão de 2003 a 2026 (gols e cartões desde 2014, estatísticas por clube desde 2015, público e renda desde 2018), e chances e avaliação do modelo existem só em 2026. A API recusa subir se um arquivo fugir do contrato.
 
-Jogos, gols, cartões, estatísticas por clube, arena, técnicos e público vêm do [Brasileirao_Dataset](https://github.com/adaoduque/Brasileirao_Dataset), sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br), com os nomes dos clubes padronizados. Escalações e scouts do Cartola vêm de outros repositórios abertos, listados em [docs/creditos.md](docs/creditos.md). Elo e chances são do modelo próprio. Na tabela rodada a rodada, 2003 (um placar difere entre fontes) e 2005 (jogos anulados e refeitos) não fecham com a classificação final.
+Jogos, gols, cartões, estatísticas por clube, arena, técnicos e público vêm do [Brasileirao_Dataset](https://github.com/adaoduque/Brasileirao_Dataset), sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br), com os nomes dos clubes padronizados. Escalações, scouts do Cartola e valores de mercado vêm de outros repositórios abertos, listados em [docs/creditos.md](docs/creditos.md). Elo e chances são do modelo próprio. A tabela rodada a rodada fecha com a classificação final em todas as temporadas.
 
 ## Licença
 
-O código é MIT, veja [LICENSE](LICENSE). Os dados do Brasileirao_Dataset seguem a licença acima.
+O código é MIT, veja [LICENSE](LICENSE). Os dados seguem as licenças das fontes, em [docs/creditos.md](docs/creditos.md).
 
 Feito em conjunto com o [Claude Code](https://claude.com/claude-code), usado como ferramenta de desenvolvimento.
