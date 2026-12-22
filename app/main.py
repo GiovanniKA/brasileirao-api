@@ -10,7 +10,7 @@ from pydantic import ValidationError
 
 from . import dados
 from .modelos import (Artilheiro, Avaliacao, ChanceNaRodada, ClubeHistorico, ClubeResumo, ClubeTemporada, Erro, JogoCompleto,
-                      LinhaRodada, LinhaTabela, PaginaCartoes, PaginaGols, PaginaJogadoresJogo, PaginaJogos, PaginaScouts, SerieChance, TemporadaResumo)
+                      LinhaRodada, LinhaTabela, PaginaCartoes, PaginaEscalacoes, PaginaScoutsTemporada, PaginaGols, PaginaJogadoresJogo, PaginaJogos, PaginaScouts, SerieChance, TemporadaResumo)
 from .protecao import protecao
 
 VERSAO = "1.0.0"
@@ -61,6 +61,11 @@ def _clube(nome: str) -> str | None:
 
 def _nomes() -> list[str]:
     return sorted({l["clube"] for a in dados.temporadas() for l in dados.temporada(a)["tabelaFinal"]})
+
+
+def _pagina(lista: list, clube: str | None, campo_clube: str, atleta: str | None, campo_atleta: str, limite: int, inicio: int) -> dict:
+    lista = [e for e in lista if (not clube or clube.lower() in e[campo_clube].lower()) and (not atleta or atleta.lower() in (e[campo_atleta] or "").lower())]
+    return {"total": len(lista), "itens": lista[inicio:inicio + limite]}
 
 
 api = APIRouter()
@@ -128,7 +133,8 @@ def jogo(ano: int, id: int):
     j = next((j for j in t["jogos"] if j["id"] == id), None)
     if j is None:
         raise HTTPException(404, f"Não há o jogo {id} na temporada {ano}.")
-    return dict(j, gols=[g for g in t["gols"] if g["jogo"] == id], cartoes=[c for c in t["cartoes"] if c["jogo"] == id])
+    return dict(j, gols=[g for g in t["gols"] if g["jogo"] == id], cartoes=[c for c in t["cartoes"] if c["jogo"] == id],
+                   escalacoes=[e for e in t["escalacoes"] if e["jogo"] == id])
 
 
 def _eventos(ano: int, chave: str, clube: str | None, atleta: str | None, limite: int, inicio: int) -> dict:
@@ -147,6 +153,21 @@ def gols(ano: int, clube: str | None = None, atleta: str | None = Query(None, de
 def cartoes(ano: int, clube: str | None = None, atleta: str | None = Query(None, description="Parte do nome"),
             limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
     return _eventos(ano, "cartoes", clube, atleta, limite, inicio)
+
+
+@api.get("/temporadas/{ano}/escalacoes", response_model=PaginaEscalacoes, responses={404: {"model": Erro}})
+def escalacoes(ano: int, jogo: int | None = None, clube: str | None = None, atleta: str | None = Query(None, description="Parte do nome"),
+               limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
+    """Quem jogou e quem começou jogando. Só de 2024 em diante."""
+    lista = [e for e in _temporada(ano)["escalacoes"] if jogo is None or e["jogo"] == jogo]
+    return _pagina(lista, clube, "clube", atleta, "atleta", limite, inicio)
+
+
+@api.get("/temporadas/{ano}/cartola", response_model=PaginaScoutsTemporada, responses={404: {"model": Erro}})
+def cartola(ano: int, clube: str | None = None, atleta: str | None = Query(None, description="Parte do nome"),
+            limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
+    """Scouts do Cartola FC somados na temporada (repositório caRtola). De 2014 a 2025, sem 2021."""
+    return _pagina(_temporada(ano)["cartola"], clube, "clube", atleta, "atleta", limite, inicio)
 
 
 @api.get("/temporadas/{ano}/artilheiros", response_model=list[Artilheiro], responses={404: {"model": Erro}})
@@ -213,11 +234,6 @@ def _privado(ano: int) -> dict:
     if p is None:
         raise HTTPException(404, f"Sem dados privados da temporada {ano}. Eles só existem na máquina de quem coletou.")
     return p
-
-
-def _pagina(lista: list, clube: str | None, campo_clube: str, atleta: str | None, campo_atleta: str, limite: int, inicio: int) -> dict:
-    lista = [e for e in lista if (not clube or clube.lower() in e[campo_clube].lower()) and (not atleta or atleta.lower() in (e[campo_atleta] or "").lower())]
-    return {"total": len(lista), "itens": lista[inicio:inicio + limite]}
 
 
 privado = APIRouter(prefix="/privado/temporadas/{ano}", tags=["privado"])

@@ -11,6 +11,8 @@ API de leitura com o que o projeto de estatística do Brasileirão produz: class
 | `GET /temporadas/{ano}/jogos?clube=&rodada=&limite=&inicio=` | placar, arena, técnicos, estatísticas dos clubes, público e Elo antes do jogo, paginados |
 | `GET /temporadas/{ano}/jogos/{id}` | um jogo com seus gols e cartões |
 | `GET /temporadas/{ano}/gols` e `/cartoes` | gols e cartões por jogador, com filtro por clube e nome (a partir de 2014) |
+| `GET /temporadas/{ano}/escalacoes?jogo=&clube=&atleta=` | quem jogou e quem foi titular (2024 em diante) |
+| `GET /temporadas/{ano}/cartola?clube=&atleta=` | scouts do Cartola FC somados na temporada (2014 a 2025, sem 2021) |
 | `GET /temporadas/{ano}/artilheiros?primeiros=N` | artilheiros da temporada, sem gols contra |
 | `GET /temporadas/{ano}/chances?clube=&tipo=&rodada=` | chance em % por rodada (só 2026) |
 | `GET /temporadas/{ano}/avaliacao?versao=` | perda logarítmica, Brier e acerto do favorito (só 2026) |
@@ -43,7 +45,7 @@ FotMob, Cartola FC e Transfermarkt autorizaram a coleta só para uso pessoal, se
 
 O formato dos arquivos está em [docs/contrato-dados.md](docs/contrato-dados.md). Tabela final e jogos vão de 2003 a 2026 (gols e cartões desde 2014, estatísticas por clube desde 2015, público e renda desde 2018), e chances e avaliação do modelo existem só em 2026. A API recusa subir se um arquivo fugir do contrato.
 
-Jogos, gols, cartões, estatísticas por clube, arena, técnicos e público vêm do [Brasileirao_Dataset](https://github.com/adaoduque/Brasileirao_Dataset), sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br), com os nomes dos clubes padronizados. Elo e chances são do modelo próprio. Na tabela rodada a rodada, 2003 (um placar difere entre fontes) e 2005 (jogos anulados e refeitos) não fecham com a classificação final.
+Jogos, gols, cartões, estatísticas por clube, arena, técnicos e público vêm do [Brasileirao_Dataset](https://github.com/adaoduque/Brasileirao_Dataset), sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br), com os nomes dos clubes padronizados. Escalações e scouts do Cartola vêm de outros repositórios abertos, listados em [docs/creditos.md](docs/creditos.md). Elo e chances são do modelo próprio. Na tabela rodada a rodada, 2003 (um placar difere entre fontes) e 2005 (jogos anulados e refeitos) não fecham com a classificação final.
 
 ## Licença
 

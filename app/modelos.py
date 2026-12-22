@@ -110,6 +110,39 @@ class Cartao(BaseModel):
     cartao: Literal["Amarelo", "Vermelho"]
 
 
+class Escalacao(BaseModel):
+    jogo: int
+    clube: str
+    atleta: str
+    numero: str | None = None
+    posicao: str | None = Field(None, description="G, D, M ou F")
+    titular: bool
+
+
+class ScoutTemporada(BaseModel):
+    atleta: str | None = None
+    clube: str
+    desarmes: float | None = None
+    faltasSofridas: float | None = None
+    faltasCometidas: float | None = None
+    defesasDificeis: float | None = None
+    finalizacoesFora: float | None = None
+    trave: float | None = None
+    defesas: float | None = None
+    passesErrados: float | None = None
+    impedimentos: float | None = None
+
+
+class PaginaEscalacoes(BaseModel):
+    total: int
+    itens: list[Escalacao]
+
+
+class PaginaScoutsTemporada(BaseModel):
+    total: int
+    itens: list[ScoutTemporada]
+
+
 class PaginaJogos(BaseModel):
     total: int
     itens: list[Jogo]
@@ -128,6 +161,7 @@ class PaginaCartoes(BaseModel):
 class JogoCompleto(Jogo):
     gols: list[Gol]
     cartoes: list[Cartao]
+    escalacoes: list[Escalacao]
 
 
 class Artilheiro(BaseModel):
@@ -190,6 +224,8 @@ class ArquivoTemporada(BaseModel):
     jogos: list[Jogo]
     gols: list[Gol]
     cartoes: list[Cartao]
+    escalacoes: list[Escalacao] = []
+    cartola: list[ScoutTemporada] = []
 
     @model_validator(mode="after")
     def _contrato(self):
@@ -198,7 +234,7 @@ class ArquivoTemporada(BaseModel):
         assert [l.posicao for l in self.tabelaFinal] == list(range(1, len(self.tabelaFinal) + 1)), "posições fora de ordem"
         ids = {j.id for j in self.jogos}
         assert len(ids) == len(self.jogos), "ids de jogos repetidos"
-        assert all(e.jogo in ids for e in self.gols + self.cartoes), "gol ou cartão de um jogo que não existe"
+        assert all(e.jogo in ids for e in self.gols + self.cartoes + self.escalacoes), "gol, cartão ou escalação de um jogo que não existe"
         return self
 
 
