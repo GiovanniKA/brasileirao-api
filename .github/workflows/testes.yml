@@ -11,8 +11,8 @@ jobs:
   testes:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
           cache: pip
@@ -24,7 +24,7 @@ jobs:
   imagem:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: docker build -t brasileirao-api .
       - run: |
           docker run -d --name api -p 8000:8000 brasileirao-api
@@ -34,7 +34,7 @@ jobs:
   vistoria:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: GiovanniKA/vistoria-publica@main
