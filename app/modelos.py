@@ -207,6 +207,24 @@ class Artilheiro(BaseModel):
     penaltis: int | None = Field(None, description="Nulo antes de 2014, quando a fonte não separa")
 
 
+class AtletaTemporada(BaseModel):
+    temporada: int
+    clube: str
+    gols: int
+    penaltis: int = Field(description="Já contados em `gols`")
+    amarelos: int
+    vermelhos: int
+
+
+class Atleta(BaseModel):
+    atleta: str
+    gols: int
+    penaltis: int
+    amarelos: int
+    vermelhos: int
+    temporadas: list[AtletaTemporada] = Field(description="Uma linha por temporada e clube em que fez gol ou levou cartão")
+
+
 class ClubeInfo(BaseModel):
     clube: str
     nomeCompleto: str | None = None

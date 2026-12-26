@@ -14,12 +14,12 @@ from starlette.exceptions import HTTPException as ErroHTTP
 
 from . import dados
 from . import modelos as m
-from .modelos import (Arbitro, Artilheiro, Avaliacao, Cartao, ChanceNaRodada, ClubeHistorico, ClubeResumo, ClubeTemporada, Confronto, Erro, Escalacao, Estadio,
+from .modelos import (Arbitro, Artilheiro, Atleta, Avaliacao, Cartao, ChanceNaRodada, ClubeHistorico, ClubeResumo, ClubeTemporada, Confronto, Erro, Escalacao, Estadio,
                       Gol, JogadorJogo, Jogador, Jogo, JogoCompleto, LinhaRodada, LinhaTabela, Pagina, Publico, ScoutTemporada, SerieChance, TemporadaResumo,
                       TrocaTecnico)
 from .protecao import protecao
 
-VERSAO = "1.1.0"
+VERSAO = "1.2.0"
 
 
 @asynccontextmanager
@@ -105,6 +105,7 @@ def _fatia(lista: list, limite: int, inicio: int) -> dict:
     return {"total": len(lista), "itens": lista[inicio:inicio + limite]}
 
 
+TOTAIS = ("gols", "penaltis", "amarelos", "vermelhos")
 api = APIRouter()
 
 
@@ -289,6 +290,26 @@ def jogador(id: int):
     if j is None:
         raise HTTPException(404, f"Não há o jogador {id} nos elencos.")
     return j
+
+
+@api.get("/atletas", response_model=Pagina[Atleta], responses={404: {"model": Erro}})
+def atletas(nome: str | None = Query(None, description="Parte do nome"), clube: str | None = Query(None, description="Só o que fez por este clube"),
+            limite: int = Query(100, ge=1, le=500), inicio: int = Query(0, ge=0)):
+    """Gols e cartões de cada jogador somados de 2014 em diante, maiores artilheiros primeiro. Gols contra não contam.
+    A fonte só traz o nome: quem tem o mesmo nome aparece junto, e `temporadas` ajuda a separar."""
+    chave, oficial = _chave(nome or ""), _clube(clube) if clube else None
+    conta: dict[str, dict[tuple, dict]] = {}
+    for ano in dados.temporadas():
+        t = dados.temporada(ano)
+        for e, campos in [(g, ("gols", "penaltis") if g["tipo"] == "Penalty" else ("gols",)) for g in t["gols"] if g["tipo"] != "Gol Contra"] + \
+                         [(c, ("vermelhos" if c["cartao"] == "Vermelho" else "amarelos",)) for c in t["cartoes"]]:
+            if e["atleta"] and (oficial is None or e["clube"] == oficial):
+                linha = conta.setdefault(e["atleta"], {}).setdefault((ano, e["clube"]), dict.fromkeys(TOTAIS, 0))
+                for campo in campos:
+                    linha[campo] += 1
+    lista = [{"atleta": a, **{k: sum(l[k] for l in linhas.values()) for k in TOTAIS},
+              "temporadas": [{"temporada": ano, "clube": c, **l} for (ano, c), l in linhas.items()]} for a, linhas in conta.items() if chave in _chave(a)]
+    return _fatia(sorted(lista, key=lambda a: (-a["gols"], _chave(a["atleta"]))), limite, inicio)
 
 
 @api.get("/estadios", response_model=Pagina[Estadio])

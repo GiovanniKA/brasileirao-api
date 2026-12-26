@@ -14,6 +14,7 @@ API de leitura sobre o Brasileirão Série A de 2003 a 2026: tabelas, jogos, gol
 | `GET /temporadas/{ano}/escalacoes?jogo=&clube=&atleta=` | quem jogou e quem foi titular (2024 em diante) |
 | `GET /temporadas/{ano}/cartola?clube=&atleta=` | scouts do Cartola FC somados na temporada (2014 a 2026, sem 2021) |
 | `GET /temporadas/{ano}/artilheiros?primeiros=N` | artilheiros da temporada, sem gols contra (antes de 2014, só os primeiros) |
+| `GET /atletas?nome=&clube=` | gols e cartões de cada jogador somados desde 2014, maiores artilheiros primeiro (homônimos vêm juntos) |
 | `GET /temporadas/{ano}/publico` | total, média e média por mandante |
 | `GET /temporadas/{ano}/tecnicos?clube=` | trocas de técnico (sem 2005 a 2007) |
 | `GET /temporadas/{ano}/chances?clube=&tipo=&rodada=` | chance em % por rodada: `titulo`, `g4`, `g6` ou `rebaixamento` (2006 em diante) |
@@ -58,7 +59,7 @@ O ritmo do Elo, o mando e a penalidade de quem já caiu foram escolhidos olhando
 
 ## Dados
 
-O formato está em [docs/contrato-dados.md](docs/contrato-dados.md), e a API recusa subir se um arquivo fugir dele. Tabela e jogos vão de 2003 a 2026; gols, cartões e técnicos de cada jogo, desde 2014; estatísticas por clube, desde 2015; público, renda e arbitragem de cada jogo, desde 2018. O clima na hora do início (temperatura, chuva, umidade e vento) cobre 99,5% dos jogos e é estimado por modelo para o local do estádio, não medido nele. As fontes e licenças de cada parte estão em [docs/creditos.md](docs/creditos.md).
+O formato está em [docs/contrato-dados.md](docs/contrato-dados.md), e a API recusa subir se um arquivo fugir dele. Tabela e jogos vão de 2003 a 2026; gols, cartões e técnicos de cada jogo, desde 2014; estatísticas por clube, desde 2015; público, renda e arbitragem de cada jogo, desde 2018. O clima na hora do início (temperatura, chuva, umidade e vento) existe para todos os jogos menos um e é estimado por modelo para o local do estádio (ou para a cidade, em 48 jogos), não medido nele. As fontes e licenças de cada parte estão em [docs/creditos.md](docs/creditos.md).
 
 A tabela final segue a oficial, com os pontos que o STJD deu ou tirou em `ajustePontos` (como em 2013, quando a Portuguesa caiu no lugar do Fluminense). A tabela por rodada e as chances contam só o que aconteceu em campo.
 
