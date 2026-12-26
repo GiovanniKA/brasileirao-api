@@ -181,6 +181,13 @@ SEM_ID = {
     "Novelli Júnior": "Nenhum item encontrado na consulta ao Wikidata (parece ser em Itu).",
 }
 
+# Sem coordenada no Wikidata: o clima usa o centro da cidade, perto o bastante para a grade do modelo (cerca de 10 km ou mais).
+CIDADES = {
+    "Estádio Municipal Cicero De Souza Marques": (-22.95, -46.54),  # Bragança Paulista-SP
+    "Estádio do Vale": (-29.68, -51.13),  # Novo Hamburgo-RS
+    "Novelli Júnior": (-23.26, -47.30),  # Itu-SP
+}
+
 ALERTAS = {
     "Q14552165": "Antigo Mané Garrincha, demolido; separado do atual pela temporada.",
     "Q3206405": "A ligação de 'Wilson de Barros' com este estádio (nome antigo) não consta nos apelidos do Wikidata.",
@@ -355,8 +362,9 @@ def coletar_clima(temporadas, estadio):
             continue
         for j in d["jogos"]:
             e = estadio(d["temporada"], j["arena"])
-            if e and e["latitude"] is not None and j["hora"] != "00:00":
-                pontos.setdefault((round(e["latitude"], 2), round(e["longitude"], 2)), []).append(
+            ponto = (round(e["latitude"], 2), round(e["longitude"], 2)) if e and e["latitude"] is not None else CIDADES.get(j["arena"])
+            if ponto and j["hora"] != "00:00":
+                pontos.setdefault(ponto, []).append(
                     (instante_utc(j), d["temporada"], j["id"]))
     # Lotes de até 14 dias por local: contam como 1 chamada no limite gratuito.
     lotes = []

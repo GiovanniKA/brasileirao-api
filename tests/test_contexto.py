@@ -62,10 +62,21 @@ class Busca(unittest.TestCase):
 
 
 class Contexto(unittest.TestCase):
+    def test_atletas_somam_o_mesmo_que_as_listas_de_cada_temporada(self):
+        r = pegar("/atletas?nome=gabriel barbosa")["itens"][0]
+        listas = {k: [e for ano in dados.temporadas() for e in dados.temporada(ano)[k] if e["atleta"] == "Gabriel Barbosa"] for k in ("gols", "cartoes")}
+        self.assertEqual(r["gols"], sum(g["tipo"] != "Gol Contra" for g in listas["gols"]))
+        self.assertEqual(r["amarelos"] + r["vermelhos"], len(listas["cartoes"]))
+        self.assertEqual(r["gols"], sum(l["gols"] for l in r["temporadas"]))
+        self.assertEqual({l["clube"] for l in pegar("/atletas?nome=gabriel barbosa&clube=cruzeiro")["itens"][0]["temporadas"]}, {"Cruzeiro"})
+        gols = [a["gols"] for a in pegar("/atletas?limite=50")["itens"]]
+        self.assertEqual(gols, sorted(gols, reverse=True))
+        self.assertEqual(pegar("/atletas?nome=ninguem com esse nome"), {"total": 0, "itens": []})
+
     def test_clima_cobre_quase_todos_os_jogos_com_valores_possiveis(self):
         jogos = [j for ano in dados.temporadas() for j in dados.temporada(ano)["jogos"]]
         climas = [j["clima"] for j in jogos if j["clima"]]
-        self.assertGreater(len(climas) / len(jogos), 0.99)
+        self.assertGreater(len(climas) / len(jogos), 0.999)
         self.assertTrue(all(-5 < c["temperatura"] < 45 and 0 <= c["chuva"] < 100 and 0 <= c["umidade"] <= 100 and 0 <= c["vento"] < 100 for c in climas))
 
     def test_mesmo_nome_aponta_para_o_estadio_da_epoca(self):
